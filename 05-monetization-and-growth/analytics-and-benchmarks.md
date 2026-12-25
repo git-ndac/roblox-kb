@@ -40,8 +40,8 @@ Definitions: [Retention](https://github.com/Roblox/creator-docs/blob/main/conten
 | Same, [via RRQ blog](https://blog.rrqworld.com/roblox-game-retention/) | As above | Median game averages 9.8 min per session; 3.8% of players paid; about $0.70 per paying user | Secondary, **search snippet only** |
 
 **Read these carefully:**
-- 7.28 and 9.8 minutes probably differ because one is across sessions and the other across games. That is an inference.
-- Sources disagree on whether the sample means 1M+ monthly users per game or in total.
+- 7.28 and 9.8 minutes probably differ because one is across sessions and the other across games. That is an inference, but a [third-party research note](https://github.com/VentuZAB1/shall-i-/blob/main/PetsV3/research_notes/Roblox%20simulator%20economy%20progression/roblox_dev_retention_guidance.md) (opened) also labels 9.8 as a per-game median, with 7.3 as its lower quartile.
+- That note describes the sample as games with **1M+ monthly users each**. Other sources are unclear on this. If it is right, these are already-successful games and a new game should expect less.
 - It includes only games using one analytics SDK. Your genre may differ a lot.
 - 3.8% covers a whole reporting period. Roblox's conversion metric is **daily**, so do not compare them.
 - Advice such as "20% D1 is good" describes something close to the top 1% of this sample. Treat it as an ambition, not a pass mark.
