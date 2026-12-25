@@ -1,0 +1,2471 @@
+universe_id,game,trait_id,value,confidence,basis
+994732206,Blox Fruits,persistent_power,1,medium,judgment
+994732206,Blox Fruits,offline_progress,0,medium,judgment
+994732206,Blox Fruits,idle_income,0,medium,judgment
+994732206,Blox Fruits,rebirth,0,medium,judgment
+994732206,Blox Fruits,number_growth,1,high,"judgment, supported by official text 'level cap'"
+994732206,Blox Fruits,collection_chase,1,medium,judgment
+994732206,Blox Fruits,item_variants,0,medium,judgment
+994732206,Blox Fruits,long_endgame,1,medium,judgment
+994732206,Blox Fruits,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+994732206,Blox Fruits,short_rounds,0,medium,judgment
+994732206,Blox Fruits,fail_restart_run,0,medium,judgment
+994732206,Blox Fruits,pvp,1,high,"judgment, supported by official text 'fight'"
+994732206,Blox Fruits,steal_or_loss,0,low,judgment
+994732206,Blox Fruits,coop_need,0,medium,judgment
+994732206,Blox Fruits,chase_threat,0,medium,judgment
+994732206,Blox Fruits,skill_mastery,1,medium,"judgment, supported by official text 'Combo'"
+994732206,Blox Fruits,open_roleplay,0,medium,judgment
+994732206,Blox Fruits,creative_expression,0,medium,judgment
+994732206,Blox Fruits,trading,1,medium,judgment
+994732206,Blox Fruits,show_off,1,medium,judgment
+994732206,Blox Fruits,friend_group_play,0,medium,judgment
+994732206,Blox Fruits,server_moments,1,medium,judgment
+994732206,Blox Fruits,small_server,0,high,rule on Roblox API field or official text
+994732206,Blox Fruits,one_line_premise,0,medium,judgment
+994732206,Blox Fruits,fast_first_reward,1,low,judgment
+994732206,Blox Fruits,one_input_core,0,medium,judgment
+994732206,Blox Fruits,clip_moments,1,low,judgment
+994732206,Blox Fruits,trend_theme,0,medium,judgment
+994732206,Blox Fruits,borrowed_ip,1,medium,judgment
+994732206,Blox Fruits,follow_on,0,medium,judgment
+994732206,Blox Fruits,horror_tension,0,medium,judgment
+994732206,Blox Fruits,live_seasonal_event,1,high,rule on Roblox API field or official text
+994732206,Blox Fruits,limited_items,1,medium,judgment
+994732206,Blox Fruits,redeem_codes,0,high,rule on Roblox API field or official text
+994732206,Blox Fruits,season_pass,0,medium,judgment
+994732206,Blox Fruits,paid_power,1,high,"judgment, supported by official text '2x'"
+994732206,Blox Fruits,cosmetic_led,0,low,judgment; official text contains 'Aura' but not judged to meet the test
+994732206,Blox Fruits,paid_disruption,0,medium,judgment
+1686885941,Brookhaven RP,persistent_power,0,medium,judgment
+1686885941,Brookhaven RP,offline_progress,0,medium,judgment
+1686885941,Brookhaven RP,idle_income,0,medium,judgment
+1686885941,Brookhaven RP,rebirth,0,medium,judgment
+1686885941,Brookhaven RP,number_growth,0,medium,judgment
+1686885941,Brookhaven RP,collection_chase,0,medium,judgment
+1686885941,Brookhaven RP,item_variants,0,medium,judgment
+1686885941,Brookhaven RP,long_endgame,0,medium,judgment
+1686885941,Brookhaven RP,random_rewards,0,medium,judgment
+1686885941,Brookhaven RP,short_rounds,0,medium,judgment
+1686885941,Brookhaven RP,fail_restart_run,0,medium,judgment
+1686885941,Brookhaven RP,pvp,0,medium,judgment
+1686885941,Brookhaven RP,steal_or_loss,0,medium,judgment
+1686885941,Brookhaven RP,coop_need,0,low,judgment; official text contains 'with friends' but not judged to meet the test
+1686885941,Brookhaven RP,chase_threat,0,medium,judgment
+1686885941,Brookhaven RP,skill_mastery,0,medium,judgment
+1686885941,Brookhaven RP,open_roleplay,1,high,"judgment, supported by official text 'RP'"
+1686885941,Brookhaven RP,creative_expression,1,medium,"judgment, supported by official text 'Outfit'"
+1686885941,Brookhaven RP,trading,0,medium,judgment
+1686885941,Brookhaven RP,show_off,1,medium,judgment
+1686885941,Brookhaven RP,friend_group_play,1,medium,judgment
+1686885941,Brookhaven RP,server_moments,0,medium,judgment
+1686885941,Brookhaven RP,small_server,0,high,rule on Roblox API field or official text
+1686885941,Brookhaven RP,one_line_premise,0,medium,judgment
+1686885941,Brookhaven RP,fast_first_reward,1,low,judgment
+1686885941,Brookhaven RP,one_input_core,1,medium,judgment
+1686885941,Brookhaven RP,clip_moments,0,medium,judgment
+1686885941,Brookhaven RP,trend_theme,0,medium,judgment
+1686885941,Brookhaven RP,borrowed_ip,0,medium,judgment
+1686885941,Brookhaven RP,follow_on,0,medium,judgment
+1686885941,Brookhaven RP,horror_tension,0,medium,judgment
+1686885941,Brookhaven RP,live_seasonal_event,1,high,rule on Roblox API field or official text
+1686885941,Brookhaven RP,limited_items,1,low,judgment
+1686885941,Brookhaven RP,redeem_codes,0,high,rule on Roblox API field or official text
+1686885941,Brookhaven RP,season_pass,0,low,judgment; official text contains 'Premium Pass' but not judged to meet the test
+1686885941,Brookhaven RP,paid_power,1,medium,"judgment, supported by official text 'Speed'"
+1686885941,Brookhaven RP,cosmetic_led,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+1686885941,Brookhaven RP,paid_disruption,0,medium,judgment
+5203828273,Dress To Impress,persistent_power,0,low,judgment
+5203828273,Dress To Impress,offline_progress,0,medium,judgment
+5203828273,Dress To Impress,idle_income,0,medium,judgment
+5203828273,Dress To Impress,rebirth,0,medium,judgment
+5203828273,Dress To Impress,number_growth,0,medium,judgment
+5203828273,Dress To Impress,collection_chase,0,medium,judgment
+5203828273,Dress To Impress,item_variants,0,medium,judgment
+5203828273,Dress To Impress,long_endgame,0,medium,judgment
+5203828273,Dress To Impress,random_rewards,0,medium,judgment
+5203828273,Dress To Impress,short_rounds,1,medium,judgment
+5203828273,Dress To Impress,fail_restart_run,0,medium,judgment
+5203828273,Dress To Impress,pvp,0,medium,judgment
+5203828273,Dress To Impress,steal_or_loss,0,medium,judgment
+5203828273,Dress To Impress,coop_need,0,low,judgment; official text contains 'with friends' but not judged to meet the test
+5203828273,Dress To Impress,chase_threat,0,medium,judgment
+5203828273,Dress To Impress,skill_mastery,0,medium,judgment
+5203828273,Dress To Impress,open_roleplay,0,medium,judgment
+5203828273,Dress To Impress,creative_expression,1,high,"judgment, supported by official text 'outfit'"
+5203828273,Dress To Impress,trading,0,medium,judgment
+5203828273,Dress To Impress,show_off,1,medium,judgment
+5203828273,Dress To Impress,friend_group_play,1,low,judgment
+5203828273,Dress To Impress,server_moments,1,medium,judgment
+5203828273,Dress To Impress,small_server,0,high,rule on Roblox API field or official text
+5203828273,Dress To Impress,one_line_premise,1,low,judgment
+5203828273,Dress To Impress,fast_first_reward,1,low,judgment
+5203828273,Dress To Impress,one_input_core,1,low,judgment
+5203828273,Dress To Impress,clip_moments,1,medium,judgment
+5203828273,Dress To Impress,trend_theme,0,medium,judgment
+5203828273,Dress To Impress,borrowed_ip,0,medium,judgment
+5203828273,Dress To Impress,follow_on,0,medium,judgment
+5203828273,Dress To Impress,horror_tension,0,medium,judgment
+5203828273,Dress To Impress,live_seasonal_event,1,high,rule on Roblox API field or official text
+5203828273,Dress To Impress,limited_items,1,medium,judgment
+5203828273,Dress To Impress,redeem_codes,0,high,rule on Roblox API field or official text
+5203828273,Dress To Impress,season_pass,0,medium,judgment
+5203828273,Dress To Impress,paid_power,0,low,judgment; official text contains 'Faster' but not judged to meet the test
+5203828273,Dress To Impress,cosmetic_led,1,high,"judgment, supported by official text 'outfit'"
+5203828273,Dress To Impress,paid_disruption,0,medium,judgment
+66654135,Murder Mystery 2,persistent_power,0,medium,judgment
+66654135,Murder Mystery 2,offline_progress,0,medium,judgment
+66654135,Murder Mystery 2,idle_income,0,medium,judgment
+66654135,Murder Mystery 2,rebirth,0,medium,judgment
+66654135,Murder Mystery 2,number_growth,0,medium,judgment
+66654135,Murder Mystery 2,collection_chase,1,high,"judgment, supported by official text 'Collect'"
+66654135,Murder Mystery 2,item_variants,0,medium,judgment
+66654135,Murder Mystery 2,long_endgame,0,medium,judgment
+66654135,Murder Mystery 2,random_rewards,1,high,"judgment, supported by official text 'Random'"
+66654135,Murder Mystery 2,short_rounds,1,high,"judgment, supported by official text 'round'"
+66654135,Murder Mystery 2,fail_restart_run,0,medium,judgment
+66654135,Murder Mystery 2,pvp,1,high,"judgment, supported by official text 'Murderer'"
+66654135,Murder Mystery 2,steal_or_loss,0,medium,judgment
+66654135,Murder Mystery 2,coop_need,0,medium,judgment
+66654135,Murder Mystery 2,chase_threat,1,high,"judgment, supported by official text 'hide from'"
+66654135,Murder Mystery 2,skill_mastery,1,medium,judgment
+66654135,Murder Mystery 2,open_roleplay,0,medium,judgment
+66654135,Murder Mystery 2,creative_expression,0,medium,judgment
+66654135,Murder Mystery 2,trading,1,high,"judgment, supported by official text 'trade'"
+66654135,Murder Mystery 2,show_off,1,medium,judgment
+66654135,Murder Mystery 2,friend_group_play,0,medium,judgment
+66654135,Murder Mystery 2,server_moments,1,medium,judgment
+66654135,Murder Mystery 2,small_server,0,high,rule on Roblox API field or official text
+66654135,Murder Mystery 2,one_line_premise,1,medium,judgment
+66654135,Murder Mystery 2,fast_first_reward,1,low,judgment
+66654135,Murder Mystery 2,one_input_core,0,medium,judgment
+66654135,Murder Mystery 2,clip_moments,1,low,judgment
+66654135,Murder Mystery 2,trend_theme,0,medium,judgment
+66654135,Murder Mystery 2,borrowed_ip,0,medium,judgment
+66654135,Murder Mystery 2,follow_on,0,medium,judgment
+66654135,Murder Mystery 2,horror_tension,0,low,judgment
+66654135,Murder Mystery 2,live_seasonal_event,0,high,rule on Roblox API field or official text
+66654135,Murder Mystery 2,limited_items,1,medium,judgment
+66654135,Murder Mystery 2,redeem_codes,1,high,rule on Roblox API field or official text
+66654135,Murder Mystery 2,season_pass,1,low,judgment
+66654135,Murder Mystery 2,paid_power,0,low,judgment; official text contains 'x8' but not judged to meet the test
+66654135,Murder Mystery 2,cosmetic_led,1,medium,judgment
+66654135,Murder Mystery 2,paid_disruption,0,medium,judgment
+3808081382,The Strongest Battlegrounds,persistent_power,0,medium,judgment
+3808081382,The Strongest Battlegrounds,offline_progress,0,medium,judgment
+3808081382,The Strongest Battlegrounds,idle_income,0,medium,judgment
+3808081382,The Strongest Battlegrounds,rebirth,0,medium,judgment
+3808081382,The Strongest Battlegrounds,number_growth,0,medium,judgment
+3808081382,The Strongest Battlegrounds,collection_chase,0,medium,judgment
+3808081382,The Strongest Battlegrounds,item_variants,0,medium,judgment
+3808081382,The Strongest Battlegrounds,long_endgame,0,medium,judgment
+3808081382,The Strongest Battlegrounds,random_rewards,1,medium,"judgment, supported by official text 'random'"
+3808081382,The Strongest Battlegrounds,short_rounds,0,medium,judgment
+3808081382,The Strongest Battlegrounds,fail_restart_run,0,medium,judgment
+3808081382,The Strongest Battlegrounds,pvp,1,high,"judgment, supported by official text 'fight'"
+3808081382,The Strongest Battlegrounds,steal_or_loss,0,medium,judgment
+3808081382,The Strongest Battlegrounds,coop_need,0,medium,judgment
+3808081382,The Strongest Battlegrounds,chase_threat,0,medium,judgment
+3808081382,The Strongest Battlegrounds,skill_mastery,1,high,"judgment, supported by official text 'Combo'"
+3808081382,The Strongest Battlegrounds,open_roleplay,0,medium,judgment
+3808081382,The Strongest Battlegrounds,creative_expression,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+3808081382,The Strongest Battlegrounds,trading,0,medium,judgment
+3808081382,The Strongest Battlegrounds,show_off,1,low,judgment
+3808081382,The Strongest Battlegrounds,friend_group_play,1,low,judgment
+3808081382,The Strongest Battlegrounds,server_moments,1,low,judgment
+3808081382,The Strongest Battlegrounds,small_server,0,high,rule on Roblox API field or official text
+3808081382,The Strongest Battlegrounds,one_line_premise,0,medium,judgment
+3808081382,The Strongest Battlegrounds,fast_first_reward,1,medium,judgment
+3808081382,The Strongest Battlegrounds,one_input_core,0,medium,judgment
+3808081382,The Strongest Battlegrounds,clip_moments,1,medium,judgment
+3808081382,The Strongest Battlegrounds,trend_theme,0,medium,judgment
+3808081382,The Strongest Battlegrounds,borrowed_ip,1,medium,judgment
+3808081382,The Strongest Battlegrounds,follow_on,0,medium,judgment
+3808081382,The Strongest Battlegrounds,horror_tension,0,medium,judgment
+3808081382,The Strongest Battlegrounds,live_seasonal_event,0,high,rule on Roblox API field or official text
+3808081382,The Strongest Battlegrounds,limited_items,0,medium,judgment
+3808081382,The Strongest Battlegrounds,redeem_codes,0,high,rule on Roblox API field or official text
+3808081382,The Strongest Battlegrounds,season_pass,0,medium,judgment
+3808081382,The Strongest Battlegrounds,paid_power,0,low,judgment; official text contains 'Double' but not judged to meet the test
+3808081382,The Strongest Battlegrounds,cosmetic_led,1,high,"judgment, supported by official text 'emote'"
+3808081382,The Strongest Battlegrounds,paid_disruption,0,medium,judgment
+3317771874,Pet Simulator 99!,persistent_power,1,medium,judgment
+3317771874,Pet Simulator 99!,offline_progress,1,low,judgment
+3317771874,Pet Simulator 99!,idle_income,1,medium,judgment
+3317771874,Pet Simulator 99!,rebirth,1,medium,judgment
+3317771874,Pet Simulator 99!,number_growth,1,medium,judgment
+3317771874,Pet Simulator 99!,collection_chase,1,high,"judgment, supported by official text 'collect'"
+3317771874,Pet Simulator 99!,item_variants,1,high,"judgment, supported by official text 'Shiny'"
+3317771874,Pet Simulator 99!,long_endgame,1,medium,judgment
+3317771874,Pet Simulator 99!,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+3317771874,Pet Simulator 99!,short_rounds,0,medium,judgment
+3317771874,Pet Simulator 99!,fail_restart_run,0,medium,judgment
+3317771874,Pet Simulator 99!,pvp,0,medium,judgment
+3317771874,Pet Simulator 99!,steal_or_loss,0,medium,judgment
+3317771874,Pet Simulator 99!,coop_need,0,medium,judgment
+3317771874,Pet Simulator 99!,chase_threat,0,medium,judgment
+3317771874,Pet Simulator 99!,skill_mastery,0,medium,judgment
+3317771874,Pet Simulator 99!,open_roleplay,0,medium,judgment
+3317771874,Pet Simulator 99!,creative_expression,0,medium,judgment
+3317771874,Pet Simulator 99!,trading,1,medium,judgment
+3317771874,Pet Simulator 99!,show_off,1,medium,judgment
+3317771874,Pet Simulator 99!,friend_group_play,0,medium,judgment
+3317771874,Pet Simulator 99!,server_moments,1,low,judgment
+3317771874,Pet Simulator 99!,small_server,0,high,rule on Roblox API field or official text
+3317771874,Pet Simulator 99!,one_line_premise,1,medium,judgment
+3317771874,Pet Simulator 99!,fast_first_reward,1,medium,judgment
+3317771874,Pet Simulator 99!,one_input_core,1,medium,judgment
+3317771874,Pet Simulator 99!,clip_moments,0,medium,judgment
+3317771874,Pet Simulator 99!,trend_theme,0,medium,judgment
+3317771874,Pet Simulator 99!,borrowed_ip,0,medium,judgment
+3317771874,Pet Simulator 99!,follow_on,1,low,judgment
+3317771874,Pet Simulator 99!,horror_tension,0,low,judgment; official text contains 'Horror' but not judged to meet the test
+3317771874,Pet Simulator 99!,live_seasonal_event,1,high,rule on Roblox API field or official text
+3317771874,Pet Simulator 99!,limited_items,1,medium,judgment
+3317771874,Pet Simulator 99!,redeem_codes,0,high,rule on Roblox API field or official text
+3317771874,Pet Simulator 99!,season_pass,1,low,judgment
+3317771874,Pet Simulator 99!,paid_power,1,high,"judgment, supported by official text 'Luck'"
+3317771874,Pet Simulator 99!,cosmetic_led,0,low,judgment; official text contains 'Aura' but not judged to meet the test
+3317771874,Pet Simulator 99!,paid_disruption,0,low,judgment; official text contains 'Troll' but not judged to meet the test
+383310974,Adopt Me!,persistent_power,1,medium,judgment
+383310974,Adopt Me!,offline_progress,0,medium,judgment
+383310974,Adopt Me!,idle_income,0,low,judgment
+383310974,Adopt Me!,rebirth,0,medium,judgment
+383310974,Adopt Me!,number_growth,0,medium,judgment
+383310974,Adopt Me!,collection_chase,1,high,"judgment, supported by official text 'collect'"
+383310974,Adopt Me!,item_variants,1,low,judgment
+383310974,Adopt Me!,long_endgame,1,medium,judgment
+383310974,Adopt Me!,random_rewards,1,high,"judgment, supported by official text 'Hatch'"
+383310974,Adopt Me!,short_rounds,0,medium,judgment
+383310974,Adopt Me!,fail_restart_run,0,medium,judgment
+383310974,Adopt Me!,pvp,0,medium,judgment
+383310974,Adopt Me!,steal_or_loss,0,medium,judgment
+383310974,Adopt Me!,coop_need,0,low,judgment; official text contains 'with friends' but not judged to meet the test
+383310974,Adopt Me!,chase_threat,0,medium,judgment
+383310974,Adopt Me!,skill_mastery,0,medium,judgment
+383310974,Adopt Me!,open_roleplay,1,high,"judgment, supported by official text 'roleplay'"
+383310974,Adopt Me!,creative_expression,1,high,"judgment, supported by official text 'build your dream'"
+383310974,Adopt Me!,trading,1,high,"judgment, supported by official text 'trade'"
+383310974,Adopt Me!,show_off,1,medium,judgment
+383310974,Adopt Me!,friend_group_play,0,medium,judgment
+383310974,Adopt Me!,server_moments,0,medium,judgment
+383310974,Adopt Me!,small_server,0,high,rule on Roblox API field or official text
+383310974,Adopt Me!,one_line_premise,1,medium,judgment
+383310974,Adopt Me!,fast_first_reward,1,low,judgment
+383310974,Adopt Me!,one_input_core,1,medium,judgment
+383310974,Adopt Me!,clip_moments,0,medium,judgment
+383310974,Adopt Me!,trend_theme,0,medium,judgment
+383310974,Adopt Me!,borrowed_ip,0,medium,judgment
+383310974,Adopt Me!,follow_on,0,medium,judgment
+383310974,Adopt Me!,horror_tension,0,medium,judgment
+383310974,Adopt Me!,live_seasonal_event,1,high,rule on Roblox API field or official text
+383310974,Adopt Me!,limited_items,1,medium,judgment
+383310974,Adopt Me!,redeem_codes,0,high,rule on Roblox API field or official text
+383310974,Adopt Me!,season_pass,0,medium,judgment
+383310974,Adopt Me!,paid_power,1,medium,"judgment, supported by official text '25x'"
+383310974,Adopt Me!,cosmetic_led,1,low,judgment
+383310974,Adopt Me!,paid_disruption,0,low,judgment; official text contains 'troll' but not judged to meet the test
+3240075297,Berry Avenue RP,persistent_power,0,medium,judgment
+3240075297,Berry Avenue RP,offline_progress,0,medium,judgment
+3240075297,Berry Avenue RP,idle_income,0,medium,judgment
+3240075297,Berry Avenue RP,rebirth,0,medium,judgment
+3240075297,Berry Avenue RP,number_growth,0,medium,judgment
+3240075297,Berry Avenue RP,collection_chase,0,medium,judgment
+3240075297,Berry Avenue RP,item_variants,0,medium,judgment
+3240075297,Berry Avenue RP,long_endgame,0,medium,judgment
+3240075297,Berry Avenue RP,random_rewards,0,medium,judgment
+3240075297,Berry Avenue RP,short_rounds,0,medium,judgment
+3240075297,Berry Avenue RP,fail_restart_run,0,medium,judgment
+3240075297,Berry Avenue RP,pvp,0,medium,judgment
+3240075297,Berry Avenue RP,steal_or_loss,0,low,judgment; official text contains 'Rob' but not judged to meet the test
+3240075297,Berry Avenue RP,coop_need,0,medium,judgment
+3240075297,Berry Avenue RP,chase_threat,0,medium,judgment
+3240075297,Berry Avenue RP,skill_mastery,0,medium,judgment
+3240075297,Berry Avenue RP,open_roleplay,1,high,"judgment, supported by official text 'RP'"
+3240075297,Berry Avenue RP,creative_expression,1,medium,judgment
+3240075297,Berry Avenue RP,trading,0,medium,judgment
+3240075297,Berry Avenue RP,show_off,1,medium,judgment
+3240075297,Berry Avenue RP,friend_group_play,1,low,judgment
+3240075297,Berry Avenue RP,server_moments,0,medium,judgment
+3240075297,Berry Avenue RP,small_server,0,high,rule on Roblox API field or official text
+3240075297,Berry Avenue RP,one_line_premise,0,medium,judgment
+3240075297,Berry Avenue RP,fast_first_reward,1,low,judgment
+3240075297,Berry Avenue RP,one_input_core,1,medium,judgment
+3240075297,Berry Avenue RP,clip_moments,0,medium,judgment
+3240075297,Berry Avenue RP,trend_theme,0,medium,judgment
+3240075297,Berry Avenue RP,borrowed_ip,0,medium,judgment
+3240075297,Berry Avenue RP,follow_on,1,low,judgment
+3240075297,Berry Avenue RP,horror_tension,0,medium,judgment
+3240075297,Berry Avenue RP,live_seasonal_event,0,high,rule on Roblox API field or official text
+3240075297,Berry Avenue RP,limited_items,0,medium,judgment
+3240075297,Berry Avenue RP,redeem_codes,0,high,rule on Roblox API field or official text
+3240075297,Berry Avenue RP,season_pass,0,medium,judgment
+3240075297,Berry Avenue RP,paid_power,0,medium,judgment
+3240075297,Berry Avenue RP,cosmetic_led,1,low,judgment
+3240075297,Berry Avenue RP,paid_disruption,0,medium,judgment
+2440500124,DOORS,persistent_power,0,medium,judgment
+2440500124,DOORS,offline_progress,0,medium,judgment
+2440500124,DOORS,idle_income,0,medium,judgment
+2440500124,DOORS,rebirth,0,medium,judgment
+2440500124,DOORS,number_growth,0,medium,judgment
+2440500124,DOORS,collection_chase,0,medium,judgment
+2440500124,DOORS,item_variants,0,medium,judgment
+2440500124,DOORS,long_endgame,0,medium,judgment
+2440500124,DOORS,random_rewards,0,medium,judgment
+2440500124,DOORS,short_rounds,0,medium,judgment
+2440500124,DOORS,fail_restart_run,1,medium,judgment
+2440500124,DOORS,pvp,0,medium,judgment
+2440500124,DOORS,steal_or_loss,0,medium,judgment
+2440500124,DOORS,coop_need,1,low,judgment
+2440500124,DOORS,chase_threat,1,medium,judgment
+2440500124,DOORS,skill_mastery,0,low,judgment
+2440500124,DOORS,open_roleplay,0,medium,judgment
+2440500124,DOORS,creative_expression,0,medium,judgment
+2440500124,DOORS,trading,0,medium,judgment
+2440500124,DOORS,show_off,0,medium,judgment
+2440500124,DOORS,friend_group_play,1,medium,judgment
+2440500124,DOORS,server_moments,0,medium,judgment
+2440500124,DOORS,small_server,0,high,rule on Roblox API field or official text
+2440500124,DOORS,one_line_premise,1,low,judgment
+2440500124,DOORS,fast_first_reward,0,medium,judgment
+2440500124,DOORS,one_input_core,0,medium,judgment
+2440500124,DOORS,clip_moments,1,medium,judgment
+2440500124,DOORS,trend_theme,0,medium,judgment
+2440500124,DOORS,borrowed_ip,0,medium,judgment
+2440500124,DOORS,follow_on,0,medium,judgment
+2440500124,DOORS,horror_tension,1,high,"judgment, supported by official text 'horror'"
+2440500124,DOORS,live_seasonal_event,0,high,rule on Roblox API field or official text
+2440500124,DOORS,limited_items,1,low,judgment
+2440500124,DOORS,redeem_codes,0,high,rule on Roblox API field or official text
+2440500124,DOORS,season_pass,0,medium,judgment
+2440500124,DOORS,paid_power,1,medium,"judgment, supported by official text '5X'"
+2440500124,DOORS,cosmetic_led,1,low,judgment
+2440500124,DOORS,paid_disruption,1,high,"judgment, supported by official text 'ADMIN PANEL'"
+6035872082,RIVALS,persistent_power,1,low,judgment
+6035872082,RIVALS,offline_progress,0,medium,judgment
+6035872082,RIVALS,idle_income,0,medium,judgment
+6035872082,RIVALS,rebirth,0,medium,judgment
+6035872082,RIVALS,number_growth,0,medium,judgment
+6035872082,RIVALS,collection_chase,1,medium,"judgment, supported by official text 'Rare'"
+6035872082,RIVALS,item_variants,0,medium,judgment
+6035872082,RIVALS,long_endgame,0,medium,judgment
+6035872082,RIVALS,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+6035872082,RIVALS,short_rounds,1,high,"judgment, supported by official text 'duels'"
+6035872082,RIVALS,fail_restart_run,0,medium,judgment
+6035872082,RIVALS,pvp,1,high,"judgment, supported by official text '1v1'"
+6035872082,RIVALS,steal_or_loss,0,medium,judgment
+6035872082,RIVALS,coop_need,0,medium,judgment
+6035872082,RIVALS,chase_threat,0,medium,judgment
+6035872082,RIVALS,skill_mastery,1,high,"judgment, supported by official text 'FPS'"
+6035872082,RIVALS,open_roleplay,0,medium,judgment
+6035872082,RIVALS,creative_expression,0,medium,judgment
+6035872082,RIVALS,trading,0,medium,judgment
+6035872082,RIVALS,show_off,1,low,judgment
+6035872082,RIVALS,friend_group_play,1,medium,judgment
+6035872082,RIVALS,server_moments,0,medium,judgment
+6035872082,RIVALS,small_server,0,high,rule on Roblox API field or official text
+6035872082,RIVALS,one_line_premise,0,medium,judgment
+6035872082,RIVALS,fast_first_reward,1,medium,judgment
+6035872082,RIVALS,one_input_core,0,medium,judgment
+6035872082,RIVALS,clip_moments,1,low,judgment
+6035872082,RIVALS,trend_theme,0,medium,judgment
+6035872082,RIVALS,borrowed_ip,0,medium,judgment
+6035872082,RIVALS,follow_on,0,medium,judgment
+6035872082,RIVALS,horror_tension,0,medium,judgment
+6035872082,RIVALS,live_seasonal_event,1,high,rule on Roblox API field or official text
+6035872082,RIVALS,limited_items,1,medium,judgment
+6035872082,RIVALS,redeem_codes,0,high,rule on Roblox API field or official text
+6035872082,RIVALS,season_pass,1,high,official product list: Season Pass Level products
+6035872082,RIVALS,paid_power,1,medium,"judgment, supported by official text 'Luck'"
+6035872082,RIVALS,cosmetic_led,1,medium,"judgment, supported by official text 'skin'"
+6035872082,RIVALS,paid_disruption,0,medium,judgment
+3508322461,Jujutsu Shenanigans,persistent_power,0,medium,judgment
+3508322461,Jujutsu Shenanigans,offline_progress,0,medium,judgment
+3508322461,Jujutsu Shenanigans,idle_income,0,medium,judgment
+3508322461,Jujutsu Shenanigans,rebirth,0,medium,judgment
+3508322461,Jujutsu Shenanigans,number_growth,0,medium,judgment
+3508322461,Jujutsu Shenanigans,collection_chase,0,medium,judgment
+3508322461,Jujutsu Shenanigans,item_variants,0,medium,judgment
+3508322461,Jujutsu Shenanigans,long_endgame,0,medium,judgment
+3508322461,Jujutsu Shenanigans,random_rewards,0,low,judgment; official text contains 'Random' but not judged to meet the test
+3508322461,Jujutsu Shenanigans,short_rounds,0,medium,judgment
+3508322461,Jujutsu Shenanigans,fail_restart_run,0,medium,judgment
+3508322461,Jujutsu Shenanigans,pvp,1,medium,judgment
+3508322461,Jujutsu Shenanigans,steal_or_loss,0,medium,judgment
+3508322461,Jujutsu Shenanigans,coop_need,0,medium,judgment
+3508322461,Jujutsu Shenanigans,chase_threat,0,low,judgment; official text contains 'escape' but not judged to meet the test
+3508322461,Jujutsu Shenanigans,skill_mastery,1,high,"judgment, supported by official text 'combo'"
+3508322461,Jujutsu Shenanigans,open_roleplay,0,medium,judgment
+3508322461,Jujutsu Shenanigans,creative_expression,1,medium,"judgment, supported by official text 'Outfit'"
+3508322461,Jujutsu Shenanigans,trading,0,medium,judgment
+3508322461,Jujutsu Shenanigans,show_off,1,low,judgment
+3508322461,Jujutsu Shenanigans,friend_group_play,1,low,judgment
+3508322461,Jujutsu Shenanigans,server_moments,1,low,judgment
+3508322461,Jujutsu Shenanigans,small_server,0,high,rule on Roblox API field or official text
+3508322461,Jujutsu Shenanigans,one_line_premise,0,medium,judgment
+3508322461,Jujutsu Shenanigans,fast_first_reward,1,medium,judgment
+3508322461,Jujutsu Shenanigans,one_input_core,0,medium,judgment
+3508322461,Jujutsu Shenanigans,clip_moments,1,medium,judgment
+3508322461,Jujutsu Shenanigans,trend_theme,0,medium,judgment
+3508322461,Jujutsu Shenanigans,borrowed_ip,1,medium,judgment
+3508322461,Jujutsu Shenanigans,follow_on,1,medium,judgment
+3508322461,Jujutsu Shenanigans,horror_tension,0,medium,judgment
+3508322461,Jujutsu Shenanigans,live_seasonal_event,0,high,rule on Roblox API field or official text
+3508322461,Jujutsu Shenanigans,limited_items,0,medium,judgment
+3508322461,Jujutsu Shenanigans,redeem_codes,0,high,rule on Roblox API field or official text
+3508322461,Jujutsu Shenanigans,season_pass,0,medium,judgment
+3508322461,Jujutsu Shenanigans,paid_power,0,medium,judgment
+3508322461,Jujutsu Shenanigans,cosmetic_led,1,high,"judgment, supported by official text 'Outfit'"
+3508322461,Jujutsu Shenanigans,paid_disruption,0,medium,judgment
+5836869368,Anime Defenders,persistent_power,1,medium,judgment
+5836869368,Anime Defenders,offline_progress,0,medium,judgment
+5836869368,Anime Defenders,idle_income,0,medium,judgment
+5836869368,Anime Defenders,rebirth,0,medium,judgment
+5836869368,Anime Defenders,number_growth,1,medium,judgment
+5836869368,Anime Defenders,collection_chase,1,medium,judgment
+5836869368,Anime Defenders,item_variants,1,high,"judgment, supported by official text 'Shiny'"
+5836869368,Anime Defenders,long_endgame,1,medium,judgment
+5836869368,Anime Defenders,random_rewards,1,high,"judgment, supported by official text 'summon'"
+5836869368,Anime Defenders,short_rounds,1,low,judgment
+5836869368,Anime Defenders,fail_restart_run,0,medium,judgment
+5836869368,Anime Defenders,pvp,0,medium,judgment
+5836869368,Anime Defenders,steal_or_loss,0,medium,judgment
+5836869368,Anime Defenders,coop_need,1,low,judgment
+5836869368,Anime Defenders,chase_threat,0,medium,judgment
+5836869368,Anime Defenders,skill_mastery,0,medium,judgment
+5836869368,Anime Defenders,open_roleplay,0,medium,judgment
+5836869368,Anime Defenders,creative_expression,0,medium,judgment
+5836869368,Anime Defenders,trading,1,medium,judgment
+5836869368,Anime Defenders,show_off,1,low,judgment
+5836869368,Anime Defenders,friend_group_play,1,medium,judgment
+5836869368,Anime Defenders,server_moments,0,medium,judgment
+5836869368,Anime Defenders,small_server,0,high,rule on Roblox API field or official text
+5836869368,Anime Defenders,one_line_premise,0,medium,judgment
+5836869368,Anime Defenders,fast_first_reward,1,low,judgment
+5836869368,Anime Defenders,one_input_core,0,medium,judgment
+5836869368,Anime Defenders,clip_moments,0,medium,judgment
+5836869368,Anime Defenders,trend_theme,0,medium,judgment
+5836869368,Anime Defenders,borrowed_ip,1,medium,judgment
+5836869368,Anime Defenders,follow_on,1,medium,judgment
+5836869368,Anime Defenders,horror_tension,0,medium,judgment
+5836869368,Anime Defenders,live_seasonal_event,0,high,rule on Roblox API field or official text
+5836869368,Anime Defenders,limited_items,1,medium,judgment
+5836869368,Anime Defenders,redeem_codes,0,high,rule on Roblox API field or official text
+5836869368,Anime Defenders,season_pass,1,high,"judgment, supported by official text 'Battlepass'"
+5836869368,Anime Defenders,paid_power,1,high,"judgment, supported by official text '3x'"
+5836869368,Anime Defenders,cosmetic_led,0,medium,judgment
+5836869368,Anime Defenders,paid_disruption,0,medium,judgment
+5569032992,Dandy's World,persistent_power,1,medium,judgment
+5569032992,Dandy's World,offline_progress,0,medium,judgment
+5569032992,Dandy's World,idle_income,0,medium,judgment
+5569032992,Dandy's World,rebirth,0,medium,judgment
+5569032992,Dandy's World,number_growth,0,medium,judgment
+5569032992,Dandy's World,collection_chase,1,high,"judgment, supported by official text 'Collect'"
+5569032992,Dandy's World,item_variants,0,medium,judgment
+5569032992,Dandy's World,long_endgame,1,low,judgment
+5569032992,Dandy's World,random_rewards,0,medium,judgment
+5569032992,Dandy's World,short_rounds,0,medium,judgment
+5569032992,Dandy's World,fail_restart_run,1,medium,judgment
+5569032992,Dandy's World,pvp,0,medium,judgment
+5569032992,Dandy's World,steal_or_loss,0,medium,judgment
+5569032992,Dandy's World,coop_need,1,high,"judgment, supported by official text 'team up'"
+5569032992,Dandy's World,chase_threat,1,medium,judgment
+5569032992,Dandy's World,skill_mastery,0,low,judgment
+5569032992,Dandy's World,open_roleplay,0,medium,judgment
+5569032992,Dandy's World,creative_expression,0,medium,judgment
+5569032992,Dandy's World,trading,0,medium,judgment
+5569032992,Dandy's World,show_off,1,low,judgment
+5569032992,Dandy's World,friend_group_play,1,medium,judgment
+5569032992,Dandy's World,server_moments,0,medium,judgment
+5569032992,Dandy's World,small_server,0,high,rule on Roblox API field or official text
+5569032992,Dandy's World,one_line_premise,0,medium,judgment
+5569032992,Dandy's World,fast_first_reward,0,medium,judgment
+5569032992,Dandy's World,one_input_core,0,medium,judgment
+5569032992,Dandy's World,clip_moments,1,low,judgment
+5569032992,Dandy's World,trend_theme,0,medium,judgment
+5569032992,Dandy's World,borrowed_ip,0,medium,judgment
+5569032992,Dandy's World,follow_on,0,medium,judgment
+5569032992,Dandy's World,horror_tension,1,high,"judgment, supported by official text 'Horror'"
+5569032992,Dandy's World,live_seasonal_event,1,high,rule on Roblox API field or official text
+5569032992,Dandy's World,limited_items,1,high,"judgment, supported by official text 'limited'"
+5569032992,Dandy's World,redeem_codes,0,high,rule on Roblox API field or official text
+5569032992,Dandy's World,season_pass,0,medium,judgment
+5569032992,Dandy's World,paid_power,0,medium,judgment
+5569032992,Dandy's World,cosmetic_led,1,high,"judgment, supported by official text 'Skin'"
+5569032992,Dandy's World,paid_disruption,0,medium,judgment
+1451439645,King Legacy,persistent_power,1,medium,judgment
+1451439645,King Legacy,offline_progress,0,medium,judgment
+1451439645,King Legacy,idle_income,0,medium,judgment
+1451439645,King Legacy,rebirth,0,medium,judgment
+1451439645,King Legacy,number_growth,1,high,"judgment, supported by official text 'Level Cap'"
+1451439645,King Legacy,collection_chase,1,medium,judgment
+1451439645,King Legacy,item_variants,0,medium,judgment
+1451439645,King Legacy,long_endgame,1,medium,judgment
+1451439645,King Legacy,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+1451439645,King Legacy,short_rounds,0,medium,judgment
+1451439645,King Legacy,fail_restart_run,0,medium,judgment
+1451439645,King Legacy,pvp,1,medium,judgment
+1451439645,King Legacy,steal_or_loss,0,medium,judgment
+1451439645,King Legacy,coop_need,0,medium,judgment
+1451439645,King Legacy,chase_threat,0,medium,judgment
+1451439645,King Legacy,skill_mastery,1,low,judgment
+1451439645,King Legacy,open_roleplay,0,medium,judgment
+1451439645,King Legacy,creative_expression,0,medium,judgment
+1451439645,King Legacy,trading,1,high,"judgment, supported by official text 'Trade'"
+1451439645,King Legacy,show_off,1,medium,judgment
+1451439645,King Legacy,friend_group_play,0,medium,judgment
+1451439645,King Legacy,server_moments,1,medium,judgment
+1451439645,King Legacy,small_server,0,high,rule on Roblox API field or official text
+1451439645,King Legacy,one_line_premise,0,medium,judgment
+1451439645,King Legacy,fast_first_reward,0,medium,judgment
+1451439645,King Legacy,one_input_core,0,medium,judgment
+1451439645,King Legacy,clip_moments,0,medium,judgment
+1451439645,King Legacy,trend_theme,0,medium,judgment
+1451439645,King Legacy,borrowed_ip,1,medium,judgment
+1451439645,King Legacy,follow_on,1,low,judgment
+1451439645,King Legacy,horror_tension,0,medium,judgment
+1451439645,King Legacy,live_seasonal_event,0,high,rule on Roblox API field or official text
+1451439645,King Legacy,limited_items,1,medium,judgment
+1451439645,King Legacy,redeem_codes,1,high,rule on Roblox API field or official text
+1451439645,King Legacy,season_pass,1,high,official product list: Battlepass named in pass or product list
+1451439645,King Legacy,paid_power,1,high,"judgment, supported by official text 'x2'"
+1451439645,King Legacy,cosmetic_led,0,medium,judgment
+1451439645,King Legacy,paid_disruption,0,medium,judgment
+5750914919,Fisch,persistent_power,1,medium,judgment
+5750914919,Fisch,offline_progress,0,medium,judgment
+5750914919,Fisch,idle_income,0,medium,judgment
+5750914919,Fisch,rebirth,0,medium,judgment
+5750914919,Fisch,number_growth,0,medium,judgment
+5750914919,Fisch,collection_chase,1,high,"judgment, supported by official text 'rare'"
+5750914919,Fisch,item_variants,1,high,"judgment, supported by official text 'variations'"
+5750914919,Fisch,long_endgame,1,medium,judgment
+5750914919,Fisch,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+5750914919,Fisch,short_rounds,0,medium,judgment
+5750914919,Fisch,fail_restart_run,0,medium,judgment
+5750914919,Fisch,pvp,0,medium,judgment
+5750914919,Fisch,steal_or_loss,0,medium,judgment
+5750914919,Fisch,coop_need,0,medium,judgment
+5750914919,Fisch,chase_threat,0,medium,judgment
+5750914919,Fisch,skill_mastery,1,low,judgment
+5750914919,Fisch,open_roleplay,0,medium,judgment
+5750914919,Fisch,creative_expression,0,medium,judgment
+5750914919,Fisch,trading,1,high,"judgment, supported by official text 'Trade'"
+5750914919,Fisch,show_off,1,medium,judgment
+5750914919,Fisch,friend_group_play,0,medium,judgment
+5750914919,Fisch,server_moments,1,medium,judgment
+5750914919,Fisch,small_server,0,high,rule on Roblox API field or official text
+5750914919,Fisch,one_line_premise,1,medium,judgment
+5750914919,Fisch,fast_first_reward,1,medium,judgment
+5750914919,Fisch,one_input_core,1,medium,judgment
+5750914919,Fisch,clip_moments,0,medium,judgment
+5750914919,Fisch,trend_theme,0,medium,judgment
+5750914919,Fisch,borrowed_ip,0,medium,judgment
+5750914919,Fisch,follow_on,0,medium,judgment
+5750914919,Fisch,horror_tension,0,medium,judgment
+5750914919,Fisch,live_seasonal_event,1,high,rule on Roblox API field or official text
+5750914919,Fisch,limited_items,1,high,"judgment, supported by official text 'Limited'"
+5750914919,Fisch,redeem_codes,0,high,rule on Roblox API field or official text
+5750914919,Fisch,season_pass,1,low,judgment
+5750914919,Fisch,paid_power,1,high,"judgment, supported by official text 'faster'"
+5750914919,Fisch,cosmetic_led,0,low,judgment; official text contains 'Emote' but not judged to meet the test
+5750914919,Fisch,paid_disruption,0,medium,judgment
+4778845442,Toilet Tower Defense,persistent_power,1,medium,judgment
+4778845442,Toilet Tower Defense,offline_progress,0,medium,judgment
+4778845442,Toilet Tower Defense,idle_income,0,medium,judgment
+4778845442,Toilet Tower Defense,rebirth,0,medium,judgment
+4778845442,Toilet Tower Defense,number_growth,1,low,judgment
+4778845442,Toilet Tower Defense,collection_chase,1,high,"judgment, supported by official text 'Rare'"
+4778845442,Toilet Tower Defense,item_variants,1,high,"judgment, supported by official text 'Trait'"
+4778845442,Toilet Tower Defense,long_endgame,1,medium,judgment
+4778845442,Toilet Tower Defense,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+4778845442,Toilet Tower Defense,short_rounds,1,medium,"judgment, supported by official text 'match'"
+4778845442,Toilet Tower Defense,fail_restart_run,0,medium,judgment
+4778845442,Toilet Tower Defense,pvp,0,low,judgment; official text contains 'fight' but not judged to meet the test
+4778845442,Toilet Tower Defense,steal_or_loss,0,low,judgment; official text contains 'Raid' but not judged to meet the test
+4778845442,Toilet Tower Defense,coop_need,1,low,judgment
+4778845442,Toilet Tower Defense,chase_threat,0,medium,judgment
+4778845442,Toilet Tower Defense,skill_mastery,0,medium,judgment
+4778845442,Toilet Tower Defense,open_roleplay,0,medium,judgment
+4778845442,Toilet Tower Defense,creative_expression,0,medium,judgment
+4778845442,Toilet Tower Defense,trading,1,medium,judgment
+4778845442,Toilet Tower Defense,show_off,0,medium,judgment
+4778845442,Toilet Tower Defense,friend_group_play,1,medium,judgment
+4778845442,Toilet Tower Defense,server_moments,0,medium,judgment
+4778845442,Toilet Tower Defense,small_server,0,high,rule on Roblox API field or official text
+4778845442,Toilet Tower Defense,one_line_premise,1,medium,judgment
+4778845442,Toilet Tower Defense,fast_first_reward,1,low,judgment
+4778845442,Toilet Tower Defense,one_input_core,0,medium,judgment
+4778845442,Toilet Tower Defense,clip_moments,0,medium,judgment
+4778845442,Toilet Tower Defense,trend_theme,1,medium,judgment
+4778845442,Toilet Tower Defense,borrowed_ip,1,low,judgment
+4778845442,Toilet Tower Defense,follow_on,0,medium,judgment
+4778845442,Toilet Tower Defense,horror_tension,0,medium,judgment
+4778845442,Toilet Tower Defense,live_seasonal_event,1,high,rule on Roblox API field or official text
+4778845442,Toilet Tower Defense,limited_items,1,medium,judgment
+4778845442,Toilet Tower Defense,redeem_codes,0,high,rule on Roblox API field or official text
+4778845442,Toilet Tower Defense,season_pass,1,high,"judgment, supported by official text 'Premium Track'"
+4778845442,Toilet Tower Defense,paid_power,1,high,"judgment, supported by official text '2x'"
+4778845442,Toilet Tower Defense,cosmetic_led,0,medium,judgment
+4778845442,Toilet Tower Defense,paid_disruption,0,medium,judgment
+5479908441,Five Nights TD,persistent_power,1,medium,judgment
+5479908441,Five Nights TD,offline_progress,0,medium,judgment
+5479908441,Five Nights TD,idle_income,0,medium,judgment
+5479908441,Five Nights TD,rebirth,0,medium,judgment
+5479908441,Five Nights TD,number_growth,1,low,judgment
+5479908441,Five Nights TD,collection_chase,1,medium,judgment
+5479908441,Five Nights TD,item_variants,1,high,"judgment, supported by official text 'Shiny'"
+5479908441,Five Nights TD,long_endgame,1,low,judgment
+5479908441,Five Nights TD,random_rewards,1,medium,judgment
+5479908441,Five Nights TD,short_rounds,1,low,judgment
+5479908441,Five Nights TD,fail_restart_run,0,medium,judgment
+5479908441,Five Nights TD,pvp,0,medium,judgment
+5479908441,Five Nights TD,steal_or_loss,0,medium,judgment
+5479908441,Five Nights TD,coop_need,1,low,judgment
+5479908441,Five Nights TD,chase_threat,0,medium,judgment
+5479908441,Five Nights TD,skill_mastery,0,medium,judgment
+5479908441,Five Nights TD,open_roleplay,0,medium,judgment
+5479908441,Five Nights TD,creative_expression,0,medium,judgment
+5479908441,Five Nights TD,trading,1,medium,judgment
+5479908441,Five Nights TD,show_off,0,medium,judgment
+5479908441,Five Nights TD,friend_group_play,1,medium,judgment
+5479908441,Five Nights TD,server_moments,0,medium,judgment
+5479908441,Five Nights TD,small_server,0,high,rule on Roblox API field or official text
+5479908441,Five Nights TD,one_line_premise,1,low,judgment
+5479908441,Five Nights TD,fast_first_reward,1,low,judgment
+5479908441,Five Nights TD,one_input_core,0,medium,judgment
+5479908441,Five Nights TD,clip_moments,0,medium,judgment
+5479908441,Five Nights TD,trend_theme,0,medium,judgment
+5479908441,Five Nights TD,borrowed_ip,1,medium,judgment
+5479908441,Five Nights TD,follow_on,1,medium,judgment
+5479908441,Five Nights TD,horror_tension,0,low,judgment; official text contains 'animatronic' but not judged to meet the test
+5479908441,Five Nights TD,live_seasonal_event,0,high,rule on Roblox API field or official text
+5479908441,Five Nights TD,limited_items,1,medium,judgment
+5479908441,Five Nights TD,redeem_codes,0,high,rule on Roblox API field or official text
+5479908441,Five Nights TD,season_pass,0,medium,judgment
+5479908441,Five Nights TD,paid_power,1,medium,judgment
+5479908441,Five Nights TD,cosmetic_led,0,medium,judgment
+5479908441,Five Nights TD,paid_disruption,0,medium,judgment
+3647333358,Evade,persistent_power,0,medium,judgment
+3647333358,Evade,offline_progress,0,medium,judgment
+3647333358,Evade,idle_income,0,medium,judgment
+3647333358,Evade,rebirth,0,medium,judgment
+3647333358,Evade,number_growth,0,medium,judgment
+3647333358,Evade,collection_chase,0,low,judgment; official text contains 'Collect' but not judged to meet the test
+3647333358,Evade,item_variants,0,medium,judgment
+3647333358,Evade,long_endgame,0,medium,judgment
+3647333358,Evade,random_rewards,0,low,judgment; official text contains 'Lucky' but not judged to meet the test
+3647333358,Evade,short_rounds,1,high,"judgment, supported by official text 'Round'"
+3647333358,Evade,fail_restart_run,0,medium,judgment
+3647333358,Evade,pvp,0,medium,judgment
+3647333358,Evade,steal_or_loss,0,medium,judgment
+3647333358,Evade,coop_need,1,low,judgment
+3647333358,Evade,chase_threat,1,medium,judgment
+3647333358,Evade,skill_mastery,1,medium,judgment
+3647333358,Evade,open_roleplay,0,medium,judgment
+3647333358,Evade,creative_expression,0,medium,judgment
+3647333358,Evade,trading,0,medium,judgment
+3647333358,Evade,show_off,1,medium,judgment
+3647333358,Evade,friend_group_play,1,low,judgment
+3647333358,Evade,server_moments,1,medium,judgment
+3647333358,Evade,small_server,0,high,rule on Roblox API field or official text
+3647333358,Evade,one_line_premise,1,medium,judgment
+3647333358,Evade,fast_first_reward,1,low,judgment
+3647333358,Evade,one_input_core,0,medium,judgment
+3647333358,Evade,clip_moments,1,medium,judgment
+3647333358,Evade,trend_theme,1,low,judgment
+3647333358,Evade,borrowed_ip,1,low,judgment
+3647333358,Evade,follow_on,0,medium,judgment
+3647333358,Evade,horror_tension,1,low,judgment
+3647333358,Evade,live_seasonal_event,1,high,rule on Roblox API field or official text
+3647333358,Evade,limited_items,1,high,"judgment, supported by official text 'LIMITED'"
+3647333358,Evade,redeem_codes,0,high,rule on Roblox API field or official text
+3647333358,Evade,season_pass,1,high,"judgment, supported by official text 'battlepass'"
+3647333358,Evade,paid_power,0,low,judgment; official text contains 'speed' but not judged to meet the test
+3647333358,Evade,cosmetic_led,1,high,"judgment, supported by official text 'cosmetic'"
+3647333358,Evade,paid_disruption,0,medium,judgment
+601130232,Bee Swarm Simulator,persistent_power,1,medium,judgment
+601130232,Bee Swarm Simulator,offline_progress,1,low,judgment
+601130232,Bee Swarm Simulator,idle_income,1,low,judgment
+601130232,Bee Swarm Simulator,rebirth,0,medium,judgment
+601130232,Bee Swarm Simulator,number_growth,1,medium,judgment
+601130232,Bee Swarm Simulator,collection_chase,1,high,"judgment, supported by official text 'collect'"
+601130232,Bee Swarm Simulator,item_variants,1,high,"judgment, supported by official text 'trait'"
+601130232,Bee Swarm Simulator,long_endgame,1,medium,judgment
+601130232,Bee Swarm Simulator,random_rewards,1,medium,judgment
+601130232,Bee Swarm Simulator,short_rounds,0,medium,judgment
+601130232,Bee Swarm Simulator,fail_restart_run,0,medium,judgment
+601130232,Bee Swarm Simulator,pvp,0,medium,judgment
+601130232,Bee Swarm Simulator,steal_or_loss,0,medium,judgment
+601130232,Bee Swarm Simulator,coop_need,0,medium,judgment
+601130232,Bee Swarm Simulator,chase_threat,0,medium,judgment
+601130232,Bee Swarm Simulator,skill_mastery,0,medium,judgment
+601130232,Bee Swarm Simulator,open_roleplay,0,medium,judgment
+601130232,Bee Swarm Simulator,creative_expression,0,medium,judgment
+601130232,Bee Swarm Simulator,trading,0,low,judgment
+601130232,Bee Swarm Simulator,show_off,1,medium,judgment
+601130232,Bee Swarm Simulator,friend_group_play,0,medium,judgment
+601130232,Bee Swarm Simulator,server_moments,1,low,judgment
+601130232,Bee Swarm Simulator,small_server,1,high,rule on Roblox API field or official text
+601130232,Bee Swarm Simulator,one_line_premise,1,low,judgment
+601130232,Bee Swarm Simulator,fast_first_reward,1,medium,judgment
+601130232,Bee Swarm Simulator,one_input_core,1,medium,judgment
+601130232,Bee Swarm Simulator,clip_moments,0,medium,judgment
+601130232,Bee Swarm Simulator,trend_theme,0,medium,judgment
+601130232,Bee Swarm Simulator,borrowed_ip,0,medium,judgment
+601130232,Bee Swarm Simulator,follow_on,0,medium,judgment
+601130232,Bee Swarm Simulator,horror_tension,0,medium,judgment
+601130232,Bee Swarm Simulator,live_seasonal_event,0,high,rule on Roblox API field or official text
+601130232,Bee Swarm Simulator,limited_items,1,medium,judgment
+601130232,Bee Swarm Simulator,redeem_codes,0,high,rule on Roblox API field or official text
+601130232,Bee Swarm Simulator,season_pass,0,medium,judgment
+601130232,Bee Swarm Simulator,paid_power,1,high,"judgment, supported by official text 'x2'"
+601130232,Bee Swarm Simulator,cosmetic_led,0,medium,judgment
+601130232,Bee Swarm Simulator,paid_disruption,0,medium,judgment
+3990106548,Baddies,persistent_power,1,low,judgment
+3990106548,Baddies,offline_progress,0,medium,judgment
+3990106548,Baddies,idle_income,0,medium,judgment
+3990106548,Baddies,rebirth,0,medium,judgment
+3990106548,Baddies,number_growth,0,low,judgment; official text contains 'cash' but not judged to meet the test
+3990106548,Baddies,collection_chase,0,low,judgment; official text contains 'collect' but not judged to meet the test
+3990106548,Baddies,item_variants,0,medium,judgment
+3990106548,Baddies,long_endgame,0,medium,judgment
+3990106548,Baddies,random_rewards,1,high,official product list: Spin and Crate products
+3990106548,Baddies,short_rounds,0,medium,judgment
+3990106548,Baddies,fail_restart_run,0,medium,judgment
+3990106548,Baddies,pvp,1,high,"judgment, supported by official text 'Fight'"
+3990106548,Baddies,steal_or_loss,1,low,judgment
+3990106548,Baddies,coop_need,0,medium,judgment
+3990106548,Baddies,chase_threat,0,low,judgment; official text contains 'Killer' but not judged to meet the test
+3990106548,Baddies,skill_mastery,0,medium,judgment
+3990106548,Baddies,open_roleplay,1,low,judgment
+3990106548,Baddies,creative_expression,0,medium,judgment
+3990106548,Baddies,trading,0,medium,judgment
+3990106548,Baddies,show_off,1,medium,judgment
+3990106548,Baddies,friend_group_play,0,low,judgment
+3990106548,Baddies,server_moments,0,medium,judgment
+3990106548,Baddies,small_server,0,high,rule on Roblox API field or official text
+3990106548,Baddies,one_line_premise,0,medium,judgment
+3990106548,Baddies,fast_first_reward,1,medium,judgment
+3990106548,Baddies,one_input_core,0,medium,judgment
+3990106548,Baddies,clip_moments,1,medium,judgment
+3990106548,Baddies,trend_theme,0,medium,judgment
+3990106548,Baddies,borrowed_ip,0,medium,judgment
+3990106548,Baddies,follow_on,0,medium,judgment
+3990106548,Baddies,horror_tension,0,low,judgment; official text contains 'Horror' but not judged to meet the test
+3990106548,Baddies,live_seasonal_event,0,high,rule on Roblox API field or official text
+3990106548,Baddies,limited_items,1,medium,"judgment, supported by official text 'Limited'"
+3990106548,Baddies,redeem_codes,0,high,rule on Roblox API field or official text
+3990106548,Baddies,season_pass,0,medium,judgment
+3990106548,Baddies,paid_power,1,medium,"judgment, supported by official text 'x2'"
+3990106548,Baddies,cosmetic_led,1,medium,"judgment, supported by official text 'Emote'"
+3990106548,Baddies,paid_disruption,0,medium,judgment
+1782832995,A Universal Time,persistent_power,1,medium,judgment
+1782832995,A Universal Time,offline_progress,0,medium,judgment
+1782832995,A Universal Time,idle_income,0,medium,judgment
+1782832995,A Universal Time,rebirth,0,medium,judgment
+1782832995,A Universal Time,number_growth,1,high,"judgment, supported by official text 'EXP'"
+1782832995,A Universal Time,collection_chase,1,medium,judgment
+1782832995,A Universal Time,item_variants,1,high,official product list: Trait named in pass list
+1782832995,A Universal Time,long_endgame,1,medium,judgment
+1782832995,A Universal Time,random_rewards,1,medium,judgment
+1782832995,A Universal Time,short_rounds,0,medium,judgment
+1782832995,A Universal Time,fail_restart_run,0,medium,judgment
+1782832995,A Universal Time,pvp,1,high,"judgment, supported by official text 'fight'"
+1782832995,A Universal Time,steal_or_loss,0,medium,judgment
+1782832995,A Universal Time,coop_need,0,medium,judgment
+1782832995,A Universal Time,chase_threat,0,medium,judgment
+1782832995,A Universal Time,skill_mastery,1,low,judgment
+1782832995,A Universal Time,open_roleplay,0,medium,judgment
+1782832995,A Universal Time,creative_expression,0,medium,judgment
+1782832995,A Universal Time,trading,1,medium,judgment
+1782832995,A Universal Time,show_off,1,low,judgment
+1782832995,A Universal Time,friend_group_play,0,medium,judgment
+1782832995,A Universal Time,server_moments,0,medium,judgment
+1782832995,A Universal Time,small_server,1,high,rule on Roblox API field or official text
+1782832995,A Universal Time,one_line_premise,0,medium,judgment
+1782832995,A Universal Time,fast_first_reward,0,medium,judgment
+1782832995,A Universal Time,one_input_core,0,medium,judgment
+1782832995,A Universal Time,clip_moments,0,medium,judgment
+1782832995,A Universal Time,trend_theme,0,medium,judgment
+1782832995,A Universal Time,borrowed_ip,1,medium,judgment
+1782832995,A Universal Time,follow_on,0,medium,judgment
+1782832995,A Universal Time,horror_tension,0,medium,judgment
+1782832995,A Universal Time,live_seasonal_event,0,high,rule on Roblox API field or official text
+1782832995,A Universal Time,limited_items,1,low,judgment
+1782832995,A Universal Time,redeem_codes,0,high,rule on Roblox API field or official text
+1782832995,A Universal Time,season_pass,0,medium,judgment
+1782832995,A Universal Time,paid_power,1,medium,"judgment, supported by official text 'Multiplier'"
+1782832995,A Universal Time,cosmetic_led,1,medium,"judgment, supported by official text 'Emote'"
+1782832995,A Universal Time,paid_disruption,0,medium,judgment
+1415710834,Banana Eats,persistent_power,0,medium,judgment
+1415710834,Banana Eats,offline_progress,0,medium,judgment
+1415710834,Banana Eats,idle_income,0,medium,judgment
+1415710834,Banana Eats,rebirth,0,medium,judgment
+1415710834,Banana Eats,number_growth,0,medium,judgment
+1415710834,Banana Eats,collection_chase,1,medium,judgment
+1415710834,Banana Eats,item_variants,0,medium,judgment
+1415710834,Banana Eats,long_endgame,0,medium,judgment
+1415710834,Banana Eats,random_rewards,0,medium,judgment
+1415710834,Banana Eats,short_rounds,1,medium,judgment
+1415710834,Banana Eats,fail_restart_run,0,medium,judgment
+1415710834,Banana Eats,pvp,1,medium,"judgment, supported by official text 'killer'"
+1415710834,Banana Eats,steal_or_loss,0,medium,judgment
+1415710834,Banana Eats,coop_need,1,low,judgment
+1415710834,Banana Eats,chase_threat,1,high,"judgment, supported by official text 'Hide from'"
+1415710834,Banana Eats,skill_mastery,0,medium,judgment
+1415710834,Banana Eats,open_roleplay,0,medium,judgment
+1415710834,Banana Eats,creative_expression,0,medium,judgment
+1415710834,Banana Eats,trading,0,medium,judgment
+1415710834,Banana Eats,show_off,1,medium,judgment
+1415710834,Banana Eats,friend_group_play,1,low,judgment
+1415710834,Banana Eats,server_moments,1,medium,judgment
+1415710834,Banana Eats,small_server,0,high,rule on Roblox API field or official text
+1415710834,Banana Eats,one_line_premise,0,medium,judgment
+1415710834,Banana Eats,fast_first_reward,0,medium,judgment
+1415710834,Banana Eats,one_input_core,0,medium,judgment
+1415710834,Banana Eats,clip_moments,1,low,judgment
+1415710834,Banana Eats,trend_theme,0,medium,judgment
+1415710834,Banana Eats,borrowed_ip,0,medium,judgment
+1415710834,Banana Eats,follow_on,0,medium,judgment
+1415710834,Banana Eats,horror_tension,1,low,judgment
+1415710834,Banana Eats,live_seasonal_event,1,high,rule on Roblox API field or official text
+1415710834,Banana Eats,limited_items,1,medium,judgment
+1415710834,Banana Eats,redeem_codes,1,high,rule on Roblox API field or official text
+1415710834,Banana Eats,season_pass,1,medium,judgment
+1415710834,Banana Eats,paid_power,0,low,judgment; official text contains 'x2' but not judged to meet the test
+1415710834,Banana Eats,cosmetic_led,1,high,"judgment, supported by official text 'skin'"
+1415710834,Banana Eats,paid_disruption,0,medium,judgment
+3457700596,Fruit Battlegrounds,persistent_power,1,medium,judgment
+3457700596,Fruit Battlegrounds,offline_progress,0,medium,judgment
+3457700596,Fruit Battlegrounds,idle_income,0,medium,judgment
+3457700596,Fruit Battlegrounds,rebirth,0,medium,judgment
+3457700596,Fruit Battlegrounds,number_growth,1,high,"judgment, supported by official text 'EXP'"
+3457700596,Fruit Battlegrounds,collection_chase,1,low,judgment
+3457700596,Fruit Battlegrounds,item_variants,0,medium,judgment
+3457700596,Fruit Battlegrounds,long_endgame,1,medium,judgment
+3457700596,Fruit Battlegrounds,random_rewards,1,high,"judgment, supported by official text 'spin'"
+3457700596,Fruit Battlegrounds,short_rounds,0,medium,judgment
+3457700596,Fruit Battlegrounds,fail_restart_run,0,medium,judgment
+3457700596,Fruit Battlegrounds,pvp,1,high,"judgment, supported by official text 'fight'"
+3457700596,Fruit Battlegrounds,steal_or_loss,0,medium,judgment
+3457700596,Fruit Battlegrounds,coop_need,0,medium,judgment
+3457700596,Fruit Battlegrounds,chase_threat,0,medium,judgment
+3457700596,Fruit Battlegrounds,skill_mastery,1,medium,judgment
+3457700596,Fruit Battlegrounds,open_roleplay,0,medium,judgment
+3457700596,Fruit Battlegrounds,creative_expression,0,medium,judgment
+3457700596,Fruit Battlegrounds,trading,0,medium,judgment
+3457700596,Fruit Battlegrounds,show_off,1,low,judgment
+3457700596,Fruit Battlegrounds,friend_group_play,0,medium,judgment
+3457700596,Fruit Battlegrounds,server_moments,0,medium,judgment
+3457700596,Fruit Battlegrounds,small_server,0,high,rule on Roblox API field or official text
+3457700596,Fruit Battlegrounds,one_line_premise,0,medium,judgment
+3457700596,Fruit Battlegrounds,fast_first_reward,1,low,judgment
+3457700596,Fruit Battlegrounds,one_input_core,0,medium,judgment
+3457700596,Fruit Battlegrounds,clip_moments,0,medium,judgment
+3457700596,Fruit Battlegrounds,trend_theme,0,medium,judgment
+3457700596,Fruit Battlegrounds,borrowed_ip,1,medium,judgment
+3457700596,Fruit Battlegrounds,follow_on,1,low,judgment
+3457700596,Fruit Battlegrounds,horror_tension,0,medium,judgment
+3457700596,Fruit Battlegrounds,live_seasonal_event,1,high,rule on Roblox API field or official text
+3457700596,Fruit Battlegrounds,limited_items,1,low,judgment
+3457700596,Fruit Battlegrounds,redeem_codes,1,high,rule on Roblox API field or official text
+3457700596,Fruit Battlegrounds,season_pass,0,medium,judgment
+3457700596,Fruit Battlegrounds,paid_power,1,high,"judgment, supported by official text 'luck'"
+3457700596,Fruit Battlegrounds,cosmetic_led,0,medium,judgment
+3457700596,Fruit Battlegrounds,paid_disruption,0,medium,judgment
+578392296,ABA,persistent_power,1,low,judgment
+578392296,ABA,offline_progress,0,medium,judgment
+578392296,ABA,idle_income,0,medium,judgment
+578392296,ABA,rebirth,0,medium,judgment
+578392296,ABA,number_growth,0,medium,judgment
+578392296,ABA,collection_chase,0,medium,judgment
+578392296,ABA,item_variants,0,medium,judgment
+578392296,ABA,long_endgame,0,medium,judgment
+578392296,ABA,random_rewards,0,low,judgment; official text contains 'Random' but not judged to meet the test
+578392296,ABA,short_rounds,1,low,judgment
+578392296,ABA,fail_restart_run,0,medium,judgment
+578392296,ABA,pvp,1,medium,judgment
+578392296,ABA,steal_or_loss,0,medium,judgment
+578392296,ABA,coop_need,0,medium,judgment
+578392296,ABA,chase_threat,0,medium,judgment
+578392296,ABA,skill_mastery,1,high,"judgment, supported by official text 'combo'"
+578392296,ABA,open_roleplay,0,medium,judgment
+578392296,ABA,creative_expression,0,medium,judgment
+578392296,ABA,trading,0,medium,judgment
+578392296,ABA,show_off,0,medium,judgment
+578392296,ABA,friend_group_play,1,low,judgment
+578392296,ABA,server_moments,0,medium,judgment
+578392296,ABA,small_server,0,high,rule on Roblox API field or official text
+578392296,ABA,one_line_premise,1,low,judgment
+578392296,ABA,fast_first_reward,1,low,judgment
+578392296,ABA,one_input_core,0,medium,judgment
+578392296,ABA,clip_moments,0,medium,judgment
+578392296,ABA,trend_theme,0,medium,judgment
+578392296,ABA,borrowed_ip,1,medium,judgment
+578392296,ABA,follow_on,0,medium,judgment
+578392296,ABA,horror_tension,0,medium,judgment
+578392296,ABA,live_seasonal_event,0,high,rule on Roblox API field or official text
+578392296,ABA,limited_items,0,medium,judgment
+578392296,ABA,redeem_codes,0,high,rule on Roblox API field or official text
+578392296,ABA,season_pass,0,medium,judgment
+578392296,ABA,paid_power,0,low,judgment; official text contains 'DOUBLE' but not judged to meet the test
+578392296,ABA,cosmetic_led,1,medium,"judgment, supported by official text 'Emote'"
+578392296,ABA,paid_disruption,0,medium,judgment
+245662005,Jailbreak,persistent_power,1,medium,judgment
+245662005,Jailbreak,offline_progress,0,medium,judgment
+245662005,Jailbreak,idle_income,0,medium,judgment
+245662005,Jailbreak,rebirth,0,medium,judgment
+245662005,Jailbreak,number_growth,0,low,judgment; official text contains 'cash' but not judged to meet the test
+245662005,Jailbreak,collection_chase,1,medium,judgment
+245662005,Jailbreak,item_variants,0,medium,judgment
+245662005,Jailbreak,long_endgame,1,low,judgment
+245662005,Jailbreak,random_rewards,0,medium,judgment
+245662005,Jailbreak,short_rounds,0,medium,judgment
+245662005,Jailbreak,fail_restart_run,0,medium,judgment
+245662005,Jailbreak,pvp,1,medium,judgment
+245662005,Jailbreak,steal_or_loss,1,low,judgment
+245662005,Jailbreak,coop_need,0,medium,judgment
+245662005,Jailbreak,chase_threat,1,medium,judgment
+245662005,Jailbreak,skill_mastery,1,low,judgment
+245662005,Jailbreak,open_roleplay,0,medium,judgment
+245662005,Jailbreak,creative_expression,0,medium,judgment
+245662005,Jailbreak,trading,1,high,"judgment, supported by official text 'Trading'"
+245662005,Jailbreak,show_off,1,medium,judgment
+245662005,Jailbreak,friend_group_play,1,low,judgment
+245662005,Jailbreak,server_moments,1,low,judgment
+245662005,Jailbreak,small_server,0,high,rule on Roblox API field or official text
+245662005,Jailbreak,one_line_premise,1,medium,judgment
+245662005,Jailbreak,fast_first_reward,1,low,judgment
+245662005,Jailbreak,one_input_core,0,medium,judgment
+245662005,Jailbreak,clip_moments,1,low,judgment
+245662005,Jailbreak,trend_theme,0,medium,judgment
+245662005,Jailbreak,borrowed_ip,0,medium,judgment
+245662005,Jailbreak,follow_on,0,medium,judgment
+245662005,Jailbreak,horror_tension,0,medium,judgment
+245662005,Jailbreak,live_seasonal_event,1,high,rule on Roblox API field or official text
+245662005,Jailbreak,limited_items,1,high,"judgment, supported by official text 'LIMITED'"
+245662005,Jailbreak,redeem_codes,1,high,rule on Roblox API field or official text
+245662005,Jailbreak,season_pass,1,high,"judgment, supported by official text 'Season Pass'"
+245662005,Jailbreak,paid_power,1,medium,"judgment, supported by official text '2x'"
+245662005,Jailbreak,cosmetic_led,1,low,judgment
+245662005,Jailbreak,paid_disruption,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,persistent_power,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,offline_progress,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,idle_income,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,rebirth,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,number_growth,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,collection_chase,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,item_variants,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,long_endgame,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,random_rewards,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,short_rounds,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,fail_restart_run,1,low,judgment
+3310460039,BARRY'S PRISON RUN!,pvp,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,steal_or_loss,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,coop_need,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,chase_threat,1,high,"judgment, supported by official text 'escape'"
+3310460039,BARRY'S PRISON RUN!,skill_mastery,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,open_roleplay,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,creative_expression,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,trading,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,show_off,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,friend_group_play,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,server_moments,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,small_server,0,high,rule on Roblox API field or official text
+3310460039,BARRY'S PRISON RUN!,one_line_premise,1,medium,judgment
+3310460039,BARRY'S PRISON RUN!,fast_first_reward,1,low,judgment
+3310460039,BARRY'S PRISON RUN!,one_input_core,1,medium,judgment
+3310460039,BARRY'S PRISON RUN!,clip_moments,1,low,judgment
+3310460039,BARRY'S PRISON RUN!,trend_theme,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,borrowed_ip,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,follow_on,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,horror_tension,1,low,judgment
+3310460039,BARRY'S PRISON RUN!,live_seasonal_event,0,high,rule on Roblox API field or official text
+3310460039,BARRY'S PRISON RUN!,limited_items,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,redeem_codes,0,high,rule on Roblox API field or official text
+3310460039,BARRY'S PRISON RUN!,season_pass,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,paid_power,1,high,"judgment, supported by official text 'DOUBLE'"
+3310460039,BARRY'S PRISON RUN!,cosmetic_led,0,medium,judgment
+3310460039,BARRY'S PRISON RUN!,paid_disruption,1,medium,"judgment, supported by official text 'PLAYER VACUUM'"
+3405618667,Sonic Speed Simulator,persistent_power,1,medium,judgment
+3405618667,Sonic Speed Simulator,offline_progress,0,medium,judgment
+3405618667,Sonic Speed Simulator,idle_income,1,low,judgment
+3405618667,Sonic Speed Simulator,rebirth,1,medium,judgment
+3405618667,Sonic Speed Simulator,number_growth,1,medium,judgment
+3405618667,Sonic Speed Simulator,collection_chase,1,high,"judgment, supported by official text 'COLLECT'"
+3405618667,Sonic Speed Simulator,item_variants,0,medium,judgment
+3405618667,Sonic Speed Simulator,long_endgame,1,medium,judgment
+3405618667,Sonic Speed Simulator,random_rewards,1,high,"judgment, supported by official text 'Hatch'"
+3405618667,Sonic Speed Simulator,short_rounds,0,medium,judgment
+3405618667,Sonic Speed Simulator,fail_restart_run,0,medium,judgment
+3405618667,Sonic Speed Simulator,pvp,0,medium,judgment
+3405618667,Sonic Speed Simulator,steal_or_loss,0,low,judgment; official text contains 'Steal' but not judged to meet the test
+3405618667,Sonic Speed Simulator,coop_need,0,medium,judgment
+3405618667,Sonic Speed Simulator,chase_threat,0,medium,judgment
+3405618667,Sonic Speed Simulator,skill_mastery,0,medium,judgment
+3405618667,Sonic Speed Simulator,open_roleplay,0,medium,judgment
+3405618667,Sonic Speed Simulator,creative_expression,0,medium,judgment
+3405618667,Sonic Speed Simulator,trading,1,low,judgment
+3405618667,Sonic Speed Simulator,show_off,1,medium,judgment
+3405618667,Sonic Speed Simulator,friend_group_play,0,medium,judgment
+3405618667,Sonic Speed Simulator,server_moments,1,low,judgment
+3405618667,Sonic Speed Simulator,small_server,0,high,rule on Roblox API field or official text
+3405618667,Sonic Speed Simulator,one_line_premise,1,medium,judgment
+3405618667,Sonic Speed Simulator,fast_first_reward,1,medium,judgment
+3405618667,Sonic Speed Simulator,one_input_core,1,medium,judgment
+3405618667,Sonic Speed Simulator,clip_moments,0,medium,judgment
+3405618667,Sonic Speed Simulator,trend_theme,0,medium,judgment
+3405618667,Sonic Speed Simulator,borrowed_ip,1,medium,judgment
+3405618667,Sonic Speed Simulator,follow_on,0,medium,judgment
+3405618667,Sonic Speed Simulator,horror_tension,0,medium,judgment
+3405618667,Sonic Speed Simulator,live_seasonal_event,1,high,rule on Roblox API field or official text
+3405618667,Sonic Speed Simulator,limited_items,1,medium,judgment
+3405618667,Sonic Speed Simulator,redeem_codes,0,high,rule on Roblox API field or official text
+3405618667,Sonic Speed Simulator,season_pass,1,high,"judgment, supported by official text 'FASTPASS'"
+3405618667,Sonic Speed Simulator,paid_power,1,high,"judgment, supported by official text 'Speed'"
+3405618667,Sonic Speed Simulator,cosmetic_led,0,low,judgment; official text contains 'SKIN' but not judged to meet the test
+3405618667,Sonic Speed Simulator,paid_disruption,0,medium,judgment
+1526814825,War Tycoon,persistent_power,1,medium,judgment
+1526814825,War Tycoon,offline_progress,0,medium,judgment
+1526814825,War Tycoon,idle_income,1,medium,judgment
+1526814825,War Tycoon,rebirth,1,high,"judgment, supported by official text 'Rebirth'"
+1526814825,War Tycoon,number_growth,1,high,"judgment, supported by official text 'CASH'"
+1526814825,War Tycoon,collection_chase,0,low,judgment; official text contains 'Collect' but not judged to meet the test
+1526814825,War Tycoon,item_variants,0,medium,judgment
+1526814825,War Tycoon,long_endgame,1,low,judgment
+1526814825,War Tycoon,random_rewards,1,high,official product list: Elite Crate and Holiday Crate products
+1526814825,War Tycoon,short_rounds,0,medium,judgment
+1526814825,War Tycoon,fail_restart_run,0,medium,judgment
+1526814825,War Tycoon,pvp,1,high,"judgment, supported by official text 'Raid'"
+1526814825,War Tycoon,steal_or_loss,1,medium,"judgment, supported by official text 'Raid'"
+1526814825,War Tycoon,coop_need,0,medium,judgment
+1526814825,War Tycoon,chase_threat,0,medium,judgment
+1526814825,War Tycoon,skill_mastery,1,low,judgment
+1526814825,War Tycoon,open_roleplay,0,medium,judgment
+1526814825,War Tycoon,creative_expression,0,medium,judgment
+1526814825,War Tycoon,trading,0,medium,judgment
+1526814825,War Tycoon,show_off,1,medium,judgment
+1526814825,War Tycoon,friend_group_play,1,low,judgment
+1526814825,War Tycoon,server_moments,1,low,judgment
+1526814825,War Tycoon,small_server,0,high,rule on Roblox API field or official text
+1526814825,War Tycoon,one_line_premise,1,medium,judgment
+1526814825,War Tycoon,fast_first_reward,1,medium,judgment
+1526814825,War Tycoon,one_input_core,0,medium,judgment
+1526814825,War Tycoon,clip_moments,0,medium,judgment
+1526814825,War Tycoon,trend_theme,0,medium,judgment
+1526814825,War Tycoon,borrowed_ip,0,medium,judgment
+1526814825,War Tycoon,follow_on,0,medium,judgment
+1526814825,War Tycoon,horror_tension,0,medium,judgment
+1526814825,War Tycoon,live_seasonal_event,0,high,rule on Roblox API field or official text
+1526814825,War Tycoon,limited_items,1,high,"judgment, supported by official text 'Limited'"
+1526814825,War Tycoon,redeem_codes,1,high,rule on Roblox API field or official text
+1526814825,War Tycoon,season_pass,1,high,official product list: Battlepass named in pass or product list
+1526814825,War Tycoon,paid_power,1,high,"judgment, supported by official text '2X'"
+1526814825,War Tycoon,cosmetic_led,0,low,judgment; official text contains 'Skin' but not judged to meet the test
+1526814825,War Tycoon,paid_disruption,0,medium,judgment
+2729513759,Speed Draw!,persistent_power,0,medium,judgment
+2729513759,Speed Draw!,offline_progress,0,medium,judgment
+2729513759,Speed Draw!,idle_income,0,medium,judgment
+2729513759,Speed Draw!,rebirth,0,medium,judgment
+2729513759,Speed Draw!,number_growth,0,medium,judgment
+2729513759,Speed Draw!,collection_chase,0,medium,judgment
+2729513759,Speed Draw!,item_variants,0,medium,judgment
+2729513759,Speed Draw!,long_endgame,0,medium,judgment
+2729513759,Speed Draw!,random_rewards,0,medium,judgment
+2729513759,Speed Draw!,short_rounds,1,high,"judgment, supported by official text 'round'"
+2729513759,Speed Draw!,fail_restart_run,0,medium,judgment
+2729513759,Speed Draw!,pvp,0,medium,judgment
+2729513759,Speed Draw!,steal_or_loss,0,medium,judgment
+2729513759,Speed Draw!,coop_need,0,medium,judgment
+2729513759,Speed Draw!,chase_threat,0,medium,judgment
+2729513759,Speed Draw!,skill_mastery,0,low,judgment
+2729513759,Speed Draw!,open_roleplay,0,medium,judgment
+2729513759,Speed Draw!,creative_expression,1,high,"judgment, supported by official text 'Draw'"
+2729513759,Speed Draw!,trading,0,medium,judgment
+2729513759,Speed Draw!,show_off,1,medium,judgment
+2729513759,Speed Draw!,friend_group_play,1,low,judgment
+2729513759,Speed Draw!,server_moments,1,medium,judgment
+2729513759,Speed Draw!,small_server,0,high,rule on Roblox API field or official text
+2729513759,Speed Draw!,one_line_premise,1,medium,judgment
+2729513759,Speed Draw!,fast_first_reward,0,medium,judgment
+2729513759,Speed Draw!,one_input_core,0,medium,judgment
+2729513759,Speed Draw!,clip_moments,1,low,judgment
+2729513759,Speed Draw!,trend_theme,0,medium,judgment
+2729513759,Speed Draw!,borrowed_ip,0,medium,judgment
+2729513759,Speed Draw!,follow_on,0,medium,judgment
+2729513759,Speed Draw!,horror_tension,0,medium,judgment
+2729513759,Speed Draw!,live_seasonal_event,0,high,rule on Roblox API field or official text
+2729513759,Speed Draw!,limited_items,0,medium,judgment
+2729513759,Speed Draw!,redeem_codes,0,high,rule on Roblox API field or official text
+2729513759,Speed Draw!,season_pass,0,medium,judgment
+2729513759,Speed Draw!,paid_power,1,medium,"judgment, supported by official text 'Speed'"
+2729513759,Speed Draw!,cosmetic_led,1,low,judgment
+2729513759,Speed Draw!,paid_disruption,0,medium,judgment
+65241,Natural Disaster Survival,persistent_power,0,medium,judgment
+65241,Natural Disaster Survival,offline_progress,0,medium,judgment
+65241,Natural Disaster Survival,idle_income,0,medium,judgment
+65241,Natural Disaster Survival,rebirth,0,medium,judgment
+65241,Natural Disaster Survival,number_growth,0,medium,judgment
+65241,Natural Disaster Survival,collection_chase,0,medium,judgment
+65241,Natural Disaster Survival,item_variants,0,medium,judgment
+65241,Natural Disaster Survival,long_endgame,0,medium,judgment
+65241,Natural Disaster Survival,random_rewards,0,medium,judgment
+65241,Natural Disaster Survival,short_rounds,1,medium,judgment
+65241,Natural Disaster Survival,fail_restart_run,1,low,judgment
+65241,Natural Disaster Survival,pvp,0,medium,judgment
+65241,Natural Disaster Survival,steal_or_loss,0,medium,judgment
+65241,Natural Disaster Survival,coop_need,0,medium,judgment
+65241,Natural Disaster Survival,chase_threat,1,medium,judgment
+65241,Natural Disaster Survival,skill_mastery,0,medium,judgment
+65241,Natural Disaster Survival,open_roleplay,0,medium,judgment
+65241,Natural Disaster Survival,creative_expression,0,medium,judgment
+65241,Natural Disaster Survival,trading,0,medium,judgment
+65241,Natural Disaster Survival,show_off,0,medium,judgment
+65241,Natural Disaster Survival,friend_group_play,0,medium,judgment
+65241,Natural Disaster Survival,server_moments,1,medium,judgment
+65241,Natural Disaster Survival,small_server,0,high,rule on Roblox API field or official text
+65241,Natural Disaster Survival,one_line_premise,1,medium,judgment
+65241,Natural Disaster Survival,fast_first_reward,1,low,judgment
+65241,Natural Disaster Survival,one_input_core,1,medium,judgment
+65241,Natural Disaster Survival,clip_moments,1,medium,judgment
+65241,Natural Disaster Survival,trend_theme,0,medium,judgment
+65241,Natural Disaster Survival,borrowed_ip,0,medium,judgment
+65241,Natural Disaster Survival,follow_on,0,medium,judgment
+65241,Natural Disaster Survival,horror_tension,0,medium,judgment
+65241,Natural Disaster Survival,live_seasonal_event,0,high,rule on Roblox API field or official text
+65241,Natural Disaster Survival,limited_items,0,medium,judgment
+65241,Natural Disaster Survival,redeem_codes,0,high,rule on Roblox API field or official text
+65241,Natural Disaster Survival,season_pass,0,medium,judgment
+65241,Natural Disaster Survival,paid_power,0,medium,judgment
+65241,Natural Disaster Survival,cosmetic_led,1,low,judgment
+65241,Natural Disaster Survival,paid_disruption,0,medium,judgment
+2274830359,Escape Running Head,persistent_power,0,medium,judgment
+2274830359,Escape Running Head,offline_progress,0,medium,judgment
+2274830359,Escape Running Head,idle_income,0,medium,judgment
+2274830359,Escape Running Head,rebirth,0,medium,judgment
+2274830359,Escape Running Head,number_growth,0,medium,judgment
+2274830359,Escape Running Head,collection_chase,0,medium,judgment
+2274830359,Escape Running Head,item_variants,0,medium,judgment
+2274830359,Escape Running Head,long_endgame,0,medium,judgment
+2274830359,Escape Running Head,random_rewards,0,medium,judgment
+2274830359,Escape Running Head,short_rounds,0,medium,judgment
+2274830359,Escape Running Head,fail_restart_run,1,low,judgment
+2274830359,Escape Running Head,pvp,0,medium,judgment
+2274830359,Escape Running Head,steal_or_loss,0,medium,judgment
+2274830359,Escape Running Head,coop_need,0,medium,judgment
+2274830359,Escape Running Head,chase_threat,1,high,"judgment, supported by official text 'Escape'"
+2274830359,Escape Running Head,skill_mastery,0,medium,judgment
+2274830359,Escape Running Head,open_roleplay,0,medium,judgment
+2274830359,Escape Running Head,creative_expression,0,medium,judgment
+2274830359,Escape Running Head,trading,0,medium,judgment
+2274830359,Escape Running Head,show_off,0,medium,judgment
+2274830359,Escape Running Head,friend_group_play,0,medium,judgment
+2274830359,Escape Running Head,server_moments,0,medium,judgment
+2274830359,Escape Running Head,small_server,1,high,rule on Roblox API field or official text
+2274830359,Escape Running Head,one_line_premise,1,medium,judgment
+2274830359,Escape Running Head,fast_first_reward,0,medium,judgment
+2274830359,Escape Running Head,one_input_core,1,medium,judgment
+2274830359,Escape Running Head,clip_moments,1,medium,judgment
+2274830359,Escape Running Head,trend_theme,1,low,judgment
+2274830359,Escape Running Head,borrowed_ip,0,medium,judgment
+2274830359,Escape Running Head,follow_on,0,medium,judgment
+2274830359,Escape Running Head,horror_tension,1,low,judgment
+2274830359,Escape Running Head,live_seasonal_event,0,high,rule on Roblox API field or official text
+2274830359,Escape Running Head,limited_items,0,medium,judgment
+2274830359,Escape Running Head,redeem_codes,0,high,rule on Roblox API field or official text
+2274830359,Escape Running Head,season_pass,0,medium,judgment
+2274830359,Escape Running Head,paid_power,1,high,"judgment, supported by official text 'Double'"
+2274830359,Escape Running Head,cosmetic_led,0,low,judgment; official text contains 'Trail' but not judged to meet the test
+2274830359,Escape Running Head,paid_disruption,0,medium,judgment
+4730278139,untitled boxing game,persistent_power,0,medium,judgment
+4730278139,untitled boxing game,offline_progress,0,medium,judgment
+4730278139,untitled boxing game,idle_income,0,medium,judgment
+4730278139,untitled boxing game,rebirth,0,medium,judgment
+4730278139,untitled boxing game,number_growth,0,low,judgment; official text contains 'Cash' but not judged to meet the test
+4730278139,untitled boxing game,collection_chase,0,medium,judgment
+4730278139,untitled boxing game,item_variants,0,medium,judgment
+4730278139,untitled boxing game,long_endgame,0,medium,judgment
+4730278139,untitled boxing game,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+4730278139,untitled boxing game,short_rounds,1,low,judgment
+4730278139,untitled boxing game,fail_restart_run,0,medium,judgment
+4730278139,untitled boxing game,pvp,1,high,"judgment, supported by official text 'fight'"
+4730278139,untitled boxing game,steal_or_loss,0,medium,judgment
+4730278139,untitled boxing game,coop_need,0,medium,judgment
+4730278139,untitled boxing game,chase_threat,0,medium,judgment
+4730278139,untitled boxing game,skill_mastery,1,high,"judgment, supported by official text 'Feint'"
+4730278139,untitled boxing game,open_roleplay,0,medium,judgment
+4730278139,untitled boxing game,creative_expression,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+4730278139,untitled boxing game,trading,0,medium,judgment
+4730278139,untitled boxing game,show_off,1,low,judgment
+4730278139,untitled boxing game,friend_group_play,1,low,judgment
+4730278139,untitled boxing game,server_moments,0,medium,judgment
+4730278139,untitled boxing game,small_server,0,high,rule on Roblox API field or official text
+4730278139,untitled boxing game,one_line_premise,1,medium,judgment
+4730278139,untitled boxing game,fast_first_reward,1,low,judgment
+4730278139,untitled boxing game,one_input_core,0,medium,judgment
+4730278139,untitled boxing game,clip_moments,1,low,judgment
+4730278139,untitled boxing game,trend_theme,0,medium,judgment
+4730278139,untitled boxing game,borrowed_ip,1,low,judgment
+4730278139,untitled boxing game,follow_on,0,medium,judgment
+4730278139,untitled boxing game,horror_tension,0,medium,judgment
+4730278139,untitled boxing game,live_seasonal_event,1,high,rule on Roblox API field or official text
+4730278139,untitled boxing game,limited_items,0,medium,judgment
+4730278139,untitled boxing game,redeem_codes,0,high,rule on Roblox API field or official text
+4730278139,untitled boxing game,season_pass,0,medium,judgment
+4730278139,untitled boxing game,paid_power,0,low,judgment; official text contains 'Faster' but not judged to meet the test
+4730278139,untitled boxing game,cosmetic_led,1,medium,"judgment, supported by official text 'Outfit'"
+4730278139,untitled boxing game,paid_disruption,0,medium,judgment
+5265857965,Legends Battlegrounds,persistent_power,0,medium,judgment
+5265857965,Legends Battlegrounds,offline_progress,0,medium,judgment
+5265857965,Legends Battlegrounds,idle_income,0,medium,judgment
+5265857965,Legends Battlegrounds,rebirth,0,medium,judgment
+5265857965,Legends Battlegrounds,number_growth,0,medium,judgment
+5265857965,Legends Battlegrounds,collection_chase,0,medium,judgment
+5265857965,Legends Battlegrounds,item_variants,0,medium,judgment
+5265857965,Legends Battlegrounds,long_endgame,0,medium,judgment
+5265857965,Legends Battlegrounds,random_rewards,0,medium,judgment
+5265857965,Legends Battlegrounds,short_rounds,0,medium,judgment
+5265857965,Legends Battlegrounds,fail_restart_run,0,medium,judgment
+5265857965,Legends Battlegrounds,pvp,1,high,"judgment, supported by official text 'Fight'"
+5265857965,Legends Battlegrounds,steal_or_loss,0,medium,judgment
+5265857965,Legends Battlegrounds,coop_need,0,medium,judgment
+5265857965,Legends Battlegrounds,chase_threat,0,medium,judgment
+5265857965,Legends Battlegrounds,skill_mastery,1,medium,judgment
+5265857965,Legends Battlegrounds,open_roleplay,0,medium,judgment
+5265857965,Legends Battlegrounds,creative_expression,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+5265857965,Legends Battlegrounds,trading,0,medium,judgment
+5265857965,Legends Battlegrounds,show_off,1,low,judgment
+5265857965,Legends Battlegrounds,friend_group_play,1,low,judgment
+5265857965,Legends Battlegrounds,server_moments,0,medium,judgment
+5265857965,Legends Battlegrounds,small_server,0,high,rule on Roblox API field or official text
+5265857965,Legends Battlegrounds,one_line_premise,0,medium,judgment
+5265857965,Legends Battlegrounds,fast_first_reward,1,medium,judgment
+5265857965,Legends Battlegrounds,one_input_core,0,medium,judgment
+5265857965,Legends Battlegrounds,clip_moments,1,low,judgment
+5265857965,Legends Battlegrounds,trend_theme,0,medium,judgment
+5265857965,Legends Battlegrounds,borrowed_ip,1,medium,judgment
+5265857965,Legends Battlegrounds,follow_on,1,medium,judgment
+5265857965,Legends Battlegrounds,horror_tension,0,medium,judgment
+5265857965,Legends Battlegrounds,live_seasonal_event,0,high,rule on Roblox API field or official text
+5265857965,Legends Battlegrounds,limited_items,0,medium,judgment
+5265857965,Legends Battlegrounds,redeem_codes,0,high,rule on Roblox API field or official text
+5265857965,Legends Battlegrounds,season_pass,1,high,official product list: Season Pass named in pass or product list
+5265857965,Legends Battlegrounds,paid_power,0,medium,judgment
+5265857965,Legends Battlegrounds,cosmetic_led,1,high,"judgment, supported by official text 'Emote'"
+5265857965,Legends Battlegrounds,paid_disruption,0,medium,judgment
+7709344486,Steal a Brainrot,persistent_power,1,medium,judgment
+7709344486,Steal a Brainrot,offline_progress,1,low,judgment
+7709344486,Steal a Brainrot,idle_income,1,high,"judgment, supported by official text 'Generate money'"
+7709344486,Steal a Brainrot,rebirth,1,high,"judgment, supported by official text 'Rebirth'"
+7709344486,Steal a Brainrot,number_growth,1,high,"judgment, supported by official text 'Generate money'"
+7709344486,Steal a Brainrot,collection_chase,1,medium,judgment
+7709344486,Steal a Brainrot,item_variants,1,medium,judgment
+7709344486,Steal a Brainrot,long_endgame,1,medium,judgment
+7709344486,Steal a Brainrot,random_rewards,1,medium,"judgment, supported by official text 'Spin'"
+7709344486,Steal a Brainrot,short_rounds,0,medium,judgment
+7709344486,Steal a Brainrot,fail_restart_run,0,medium,judgment
+7709344486,Steal a Brainrot,pvp,1,low,judgment
+7709344486,Steal a Brainrot,steal_or_loss,1,high,"judgment, supported by official text 'Steal'"
+7709344486,Steal a Brainrot,coop_need,0,medium,judgment
+7709344486,Steal a Brainrot,chase_threat,1,low,judgment
+7709344486,Steal a Brainrot,skill_mastery,0,medium,judgment
+7709344486,Steal a Brainrot,open_roleplay,0,medium,judgment
+7709344486,Steal a Brainrot,creative_expression,0,medium,judgment
+7709344486,Steal a Brainrot,trading,1,low,judgment
+7709344486,Steal a Brainrot,show_off,1,medium,judgment
+7709344486,Steal a Brainrot,friend_group_play,0,medium,judgment
+7709344486,Steal a Brainrot,server_moments,1,medium,judgment
+7709344486,Steal a Brainrot,small_server,1,high,rule on Roblox API field or official text
+7709344486,Steal a Brainrot,one_line_premise,1,medium,judgment
+7709344486,Steal a Brainrot,fast_first_reward,1,medium,judgment
+7709344486,Steal a Brainrot,one_input_core,1,medium,judgment
+7709344486,Steal a Brainrot,clip_moments,1,medium,judgment
+7709344486,Steal a Brainrot,trend_theme,1,medium,judgment
+7709344486,Steal a Brainrot,borrowed_ip,0,medium,judgment
+7709344486,Steal a Brainrot,follow_on,0,medium,judgment
+7709344486,Steal a Brainrot,horror_tension,0,medium,judgment
+7709344486,Steal a Brainrot,live_seasonal_event,0,high,rule on Roblox API field or official text
+7709344486,Steal a Brainrot,limited_items,1,medium,judgment
+7709344486,Steal a Brainrot,redeem_codes,0,high,rule on Roblox API field or official text
+7709344486,Steal a Brainrot,season_pass,0,medium,judgment
+7709344486,Steal a Brainrot,paid_power,1,high,"judgment, supported by official text '2x'"
+7709344486,Steal a Brainrot,cosmetic_led,0,medium,judgment
+7709344486,Steal a Brainrot,paid_disruption,1,high,"judgment, supported by official text 'troll'"
+7436755782,Grow a Garden,persistent_power,1,medium,judgment
+7436755782,Grow a Garden,offline_progress,1,high,"judgment, supported by official text 'offline'"
+7436755782,Grow a Garden,idle_income,1,low,judgment
+7436755782,Grow a Garden,rebirth,0,medium,judgment
+7436755782,Grow a Garden,number_growth,1,low,judgment
+7436755782,Grow a Garden,collection_chase,1,high,"judgment, supported by official text 'collect'"
+7436755782,Grow a Garden,item_variants,1,high,"judgment, supported by official text 'Mutation'"
+7436755782,Grow a Garden,long_endgame,1,medium,judgment
+7436755782,Grow a Garden,random_rewards,1,high,"judgment, supported by official text 'Crate'"
+7436755782,Grow a Garden,short_rounds,0,medium,judgment
+7436755782,Grow a Garden,fail_restart_run,0,medium,judgment
+7436755782,Grow a Garden,pvp,0,medium,judgment
+7436755782,Grow a Garden,steal_or_loss,1,low,judgment
+7436755782,Grow a Garden,coop_need,0,medium,judgment
+7436755782,Grow a Garden,chase_threat,0,medium,judgment
+7436755782,Grow a Garden,skill_mastery,0,medium,judgment
+7436755782,Grow a Garden,open_roleplay,0,medium,judgment
+7436755782,Grow a Garden,creative_expression,0,medium,judgment
+7436755782,Grow a Garden,trading,1,high,"judgment, supported by official text 'Trade'"
+7436755782,Grow a Garden,show_off,1,medium,judgment
+7436755782,Grow a Garden,friend_group_play,0,medium,judgment
+7436755782,Grow a Garden,server_moments,1,medium,judgment
+7436755782,Grow a Garden,small_server,1,high,rule on Roblox API field or official text
+7436755782,Grow a Garden,one_line_premise,1,medium,judgment
+7436755782,Grow a Garden,fast_first_reward,1,medium,judgment
+7436755782,Grow a Garden,one_input_core,1,medium,judgment
+7436755782,Grow a Garden,clip_moments,1,low,judgment
+7436755782,Grow a Garden,trend_theme,0,medium,judgment
+7436755782,Grow a Garden,borrowed_ip,0,medium,judgment
+7436755782,Grow a Garden,follow_on,0,medium,judgment
+7436755782,Grow a Garden,horror_tension,0,medium,judgment
+7436755782,Grow a Garden,live_seasonal_event,1,high,rule on Roblox API field or official text
+7436755782,Grow a Garden,limited_items,1,medium,judgment
+7436755782,Grow a Garden,redeem_codes,0,high,rule on Roblox API field or official text
+7436755782,Grow a Garden,season_pass,1,low,judgment
+7436755782,Grow a Garden,paid_power,1,medium,judgment
+7436755782,Grow a Garden,cosmetic_led,0,low,judgment; official text contains 'Cosmetic' but not judged to meet the test
+7436755782,Grow a Garden,paid_disruption,0,medium,judgment
+7326934954,99 Nights in the Forest,persistent_power,0,low,judgment
+7326934954,99 Nights in the Forest,offline_progress,0,medium,judgment
+7326934954,99 Nights in the Forest,idle_income,0,medium,judgment
+7326934954,99 Nights in the Forest,rebirth,0,medium,judgment
+7326934954,99 Nights in the Forest,number_growth,0,medium,judgment
+7326934954,99 Nights in the Forest,collection_chase,1,low,judgment
+7326934954,99 Nights in the Forest,item_variants,0,medium,judgment
+7326934954,99 Nights in the Forest,long_endgame,0,medium,judgment
+7326934954,99 Nights in the Forest,random_rewards,0,medium,judgment
+7326934954,99 Nights in the Forest,short_rounds,0,medium,judgment
+7326934954,99 Nights in the Forest,fail_restart_run,1,medium,judgment
+7326934954,99 Nights in the Forest,pvp,0,medium,judgment
+7326934954,99 Nights in the Forest,steal_or_loss,0,medium,judgment
+7326934954,99 Nights in the Forest,coop_need,1,high,"judgment, supported by official text 'with friends'"
+7326934954,99 Nights in the Forest,chase_threat,1,medium,judgment
+7326934954,99 Nights in the Forest,skill_mastery,0,medium,judgment
+7326934954,99 Nights in the Forest,open_roleplay,0,medium,judgment
+7326934954,99 Nights in the Forest,creative_expression,0,low,judgment; official text contains 'Decorat' but not judged to meet the test
+7326934954,99 Nights in the Forest,trading,0,medium,judgment
+7326934954,99 Nights in the Forest,show_off,0,medium,judgment
+7326934954,99 Nights in the Forest,friend_group_play,1,medium,judgment
+7326934954,99 Nights in the Forest,server_moments,1,medium,judgment
+7326934954,99 Nights in the Forest,small_server,0,high,rule on Roblox API field or official text
+7326934954,99 Nights in the Forest,one_line_premise,1,medium,judgment
+7326934954,99 Nights in the Forest,fast_first_reward,1,low,judgment
+7326934954,99 Nights in the Forest,one_input_core,0,medium,judgment
+7326934954,99 Nights in the Forest,clip_moments,1,medium,judgment
+7326934954,99 Nights in the Forest,trend_theme,0,medium,judgment
+7326934954,99 Nights in the Forest,borrowed_ip,0,medium,judgment
+7326934954,99 Nights in the Forest,follow_on,0,medium,judgment
+7326934954,99 Nights in the Forest,horror_tension,1,medium,judgment
+7326934954,99 Nights in the Forest,live_seasonal_event,0,high,rule on Roblox API field or official text
+7326934954,99 Nights in the Forest,limited_items,1,low,judgment
+7326934954,99 Nights in the Forest,redeem_codes,0,high,rule on Roblox API field or official text
+7326934954,99 Nights in the Forest,season_pass,0,medium,judgment
+7326934954,99 Nights in the Forest,paid_power,1,low,judgment
+7326934954,99 Nights in the Forest,cosmetic_led,0,medium,judgment
+7326934954,99 Nights in the Forest,paid_disruption,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,persistent_power,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,offline_progress,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,idle_income,0,low,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,rebirth,1,high,"judgment, supported by official text 'Rebirth'"
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,number_growth,1,high,"judgment, supported by official text '+1 Speed'"
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,collection_chase,1,medium,"judgment, supported by official text 'Rare'"
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,item_variants,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,long_endgame,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,random_rewards,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,short_rounds,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,fail_restart_run,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,pvp,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,steal_or_loss,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,coop_need,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,chase_threat,0,low,judgment; official text contains 'Escape' but not judged to meet the test
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,skill_mastery,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,open_roleplay,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,creative_expression,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,trading,1,high,official product list: Premium Trade Booth product
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,show_off,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,friend_group_play,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,server_moments,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,small_server,0,high,rule on Roblox API field or official text
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,one_line_premise,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,fast_first_reward,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,one_input_core,1,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,clip_moments,1,low,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,trend_theme,1,low,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,borrowed_ip,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,follow_on,1,low,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,horror_tension,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,live_seasonal_event,0,high,rule on Roblox API field or official text
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,limited_items,1,low,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,redeem_codes,0,high,rule on Roblox API field or official text
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,season_pass,0,medium,judgment
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,paid_power,1,high,"judgment, supported by official text 'Speed'"
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,cosmetic_led,1,medium,"judgment, supported by official text 'Trail'"
+9584852943,+1 Speed Keyboard Escape | Candy & Chocolate,paid_disruption,0,medium,judgment
+7018190066,Dead Rails,persistent_power,0,medium,judgment
+7018190066,Dead Rails,offline_progress,0,medium,judgment
+7018190066,Dead Rails,idle_income,0,medium,judgment
+7018190066,Dead Rails,rebirth,0,medium,judgment
+7018190066,Dead Rails,number_growth,0,medium,judgment
+7018190066,Dead Rails,collection_chase,0,medium,judgment
+7018190066,Dead Rails,item_variants,0,medium,judgment
+7018190066,Dead Rails,long_endgame,0,medium,judgment
+7018190066,Dead Rails,random_rewards,1,low,judgment
+7018190066,Dead Rails,short_rounds,0,medium,judgment
+7018190066,Dead Rails,fail_restart_run,1,medium,judgment
+7018190066,Dead Rails,pvp,0,low,judgment; official text contains 'fight' but not judged to meet the test
+7018190066,Dead Rails,steal_or_loss,0,medium,judgment
+7018190066,Dead Rails,coop_need,1,medium,judgment
+7018190066,Dead Rails,chase_threat,1,low,judgment
+7018190066,Dead Rails,skill_mastery,1,low,judgment
+7018190066,Dead Rails,open_roleplay,0,medium,judgment
+7018190066,Dead Rails,creative_expression,0,medium,judgment
+7018190066,Dead Rails,trading,0,medium,judgment
+7018190066,Dead Rails,show_off,0,medium,judgment
+7018190066,Dead Rails,friend_group_play,1,medium,judgment
+7018190066,Dead Rails,server_moments,0,medium,judgment
+7018190066,Dead Rails,small_server,0,high,rule on Roblox API field or official text
+7018190066,Dead Rails,one_line_premise,1,low,judgment
+7018190066,Dead Rails,fast_first_reward,0,medium,judgment
+7018190066,Dead Rails,one_input_core,0,medium,judgment
+7018190066,Dead Rails,clip_moments,1,medium,judgment
+7018190066,Dead Rails,trend_theme,0,medium,judgment
+7018190066,Dead Rails,borrowed_ip,0,medium,judgment
+7018190066,Dead Rails,follow_on,0,medium,judgment
+7018190066,Dead Rails,horror_tension,1,medium,"judgment, supported by official text 'Zombie'"
+7018190066,Dead Rails,live_seasonal_event,1,high,rule on Roblox API field or official text
+7018190066,Dead Rails,limited_items,1,low,judgment
+7018190066,Dead Rails,redeem_codes,0,high,rule on Roblox API field or official text
+7018190066,Dead Rails,season_pass,0,medium,judgment
+7018190066,Dead Rails,paid_power,1,low,judgment
+7018190066,Dead Rails,cosmetic_led,0,medium,judgment
+7018190066,Dead Rails,paid_disruption,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,persistent_power,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,offline_progress,1,low,judgment
+9363735110,Escape Tsunami For Brainrots!,idle_income,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,rebirth,1,high,official product list: Skip Rebirth product
+9363735110,Escape Tsunami For Brainrots!,number_growth,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,collection_chase,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,item_variants,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,long_endgame,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,random_rewards,1,high,"judgment, supported by official text 'roll'"
+9363735110,Escape Tsunami For Brainrots!,short_rounds,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,fail_restart_run,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,pvp,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,steal_or_loss,1,high,official product list: Steal and Steal Celestial products
+9363735110,Escape Tsunami For Brainrots!,coop_need,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,chase_threat,1,high,"judgment, supported by official text 'Escape'"
+9363735110,Escape Tsunami For Brainrots!,skill_mastery,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,open_roleplay,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,creative_expression,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,trading,1,high,official product list: Trade Token products
+9363735110,Escape Tsunami For Brainrots!,show_off,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,friend_group_play,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,server_moments,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,small_server,1,high,rule on Roblox API field or official text
+9363735110,Escape Tsunami For Brainrots!,one_line_premise,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,fast_first_reward,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,one_input_core,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,clip_moments,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,trend_theme,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,borrowed_ip,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,follow_on,1,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,horror_tension,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,live_seasonal_event,1,high,rule on Roblox API field or official text
+9363735110,Escape Tsunami For Brainrots!,limited_items,1,high,"judgment, supported by official text 'Limited'"
+9363735110,Escape Tsunami For Brainrots!,redeem_codes,0,high,rule on Roblox API field or official text
+9363735110,Escape Tsunami For Brainrots!,season_pass,0,medium,judgment
+9363735110,Escape Tsunami For Brainrots!,paid_power,1,high,"judgment, supported by official text 'Luck'"
+9363735110,Escape Tsunami For Brainrots!,cosmetic_led,0,low,judgment; official text contains 'Skin' but not judged to meet the test
+9363735110,Escape Tsunami For Brainrots!,paid_disruption,1,low,judgment
+6701277882,Fish It!,persistent_power,1,medium,judgment
+6701277882,Fish It!,offline_progress,0,medium,judgment
+6701277882,Fish It!,idle_income,0,medium,judgment
+6701277882,Fish It!,rebirth,0,medium,judgment
+6701277882,Fish It!,number_growth,1,low,judgment
+6701277882,Fish It!,collection_chase,1,high,"judgment, supported by official text 'Collect'"
+6701277882,Fish It!,item_variants,1,high,"judgment, supported by official text 'MUTATION'"
+6701277882,Fish It!,long_endgame,1,medium,judgment
+6701277882,Fish It!,random_rewards,1,high,"judgment, supported by official text 'Crate'"
+6701277882,Fish It!,short_rounds,0,medium,judgment
+6701277882,Fish It!,fail_restart_run,0,medium,judgment
+6701277882,Fish It!,pvp,0,medium,judgment
+6701277882,Fish It!,steal_or_loss,0,medium,judgment
+6701277882,Fish It!,coop_need,0,medium,judgment
+6701277882,Fish It!,chase_threat,0,medium,judgment
+6701277882,Fish It!,skill_mastery,0,medium,judgment
+6701277882,Fish It!,open_roleplay,0,medium,judgment
+6701277882,Fish It!,creative_expression,0,medium,judgment
+6701277882,Fish It!,trading,1,high,"judgment, supported by official text 'Trade'"
+6701277882,Fish It!,show_off,1,medium,judgment
+6701277882,Fish It!,friend_group_play,0,medium,judgment
+6701277882,Fish It!,server_moments,1,medium,judgment
+6701277882,Fish It!,small_server,0,high,rule on Roblox API field or official text
+6701277882,Fish It!,one_line_premise,1,medium,judgment
+6701277882,Fish It!,fast_first_reward,1,medium,judgment
+6701277882,Fish It!,one_input_core,1,medium,judgment
+6701277882,Fish It!,clip_moments,0,medium,judgment
+6701277882,Fish It!,trend_theme,0,medium,judgment
+6701277882,Fish It!,borrowed_ip,0,medium,judgment
+6701277882,Fish It!,follow_on,1,medium,judgment
+6701277882,Fish It!,horror_tension,0,medium,judgment
+6701277882,Fish It!,live_seasonal_event,1,high,rule on Roblox API field or official text
+6701277882,Fish It!,limited_items,1,high,"judgment, supported by official text 'LIMITED'"
+6701277882,Fish It!,redeem_codes,0,high,rule on Roblox API field or official text
+6701277882,Fish It!,season_pass,1,high,"judgment, supported by official text 'BATTLEPASS'"
+6701277882,Fish It!,paid_power,1,high,"judgment, supported by official text 'Luck'"
+6701277882,Fish It!,cosmetic_led,0,low,judgment; official text contains 'SKIN' but not judged to meet the test
+6701277882,Fish It!,paid_disruption,0,medium,judgment
+8316902627,Plants & Brainrots,persistent_power,1,medium,judgment
+8316902627,Plants & Brainrots,offline_progress,1,low,judgment
+8316902627,Plants & Brainrots,idle_income,1,high,"judgment, supported by official text 'generate money'"
+8316902627,Plants & Brainrots,rebirth,1,medium,judgment
+8316902627,Plants & Brainrots,number_growth,1,high,"judgment, supported by official text 'generate money'"
+8316902627,Plants & Brainrots,collection_chase,1,medium,judgment
+8316902627,Plants & Brainrots,item_variants,1,medium,judgment
+8316902627,Plants & Brainrots,long_endgame,1,low,judgment
+8316902627,Plants & Brainrots,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+8316902627,Plants & Brainrots,short_rounds,0,medium,judgment
+8316902627,Plants & Brainrots,fail_restart_run,0,medium,judgment
+8316902627,Plants & Brainrots,pvp,0,low,judgment; official text contains 'fight' but not judged to meet the test
+8316902627,Plants & Brainrots,steal_or_loss,0,medium,judgment
+8316902627,Plants & Brainrots,coop_need,0,medium,judgment
+8316902627,Plants & Brainrots,chase_threat,0,medium,judgment
+8316902627,Plants & Brainrots,skill_mastery,0,medium,judgment
+8316902627,Plants & Brainrots,open_roleplay,0,medium,judgment
+8316902627,Plants & Brainrots,creative_expression,0,medium,judgment
+8316902627,Plants & Brainrots,trading,1,low,judgment
+8316902627,Plants & Brainrots,show_off,1,medium,judgment
+8316902627,Plants & Brainrots,friend_group_play,0,medium,judgment
+8316902627,Plants & Brainrots,server_moments,1,medium,judgment
+8316902627,Plants & Brainrots,small_server,1,high,rule on Roblox API field or official text
+8316902627,Plants & Brainrots,one_line_premise,1,low,judgment
+8316902627,Plants & Brainrots,fast_first_reward,1,medium,judgment
+8316902627,Plants & Brainrots,one_input_core,1,medium,judgment
+8316902627,Plants & Brainrots,clip_moments,0,medium,judgment
+8316902627,Plants & Brainrots,trend_theme,1,medium,judgment
+8316902627,Plants & Brainrots,borrowed_ip,1,low,judgment
+8316902627,Plants & Brainrots,follow_on,1,medium,judgment
+8316902627,Plants & Brainrots,horror_tension,0,medium,judgment
+8316902627,Plants & Brainrots,live_seasonal_event,1,high,rule on Roblox API field or official text
+8316902627,Plants & Brainrots,limited_items,1,medium,judgment
+8316902627,Plants & Brainrots,redeem_codes,0,high,rule on Roblox API field or official text
+8316902627,Plants & Brainrots,season_pass,0,low,judgment; official text contains 'Premium Pass' but not judged to meet the test
+8316902627,Plants & Brainrots,paid_power,1,high,"judgment, supported by official text '2x'"
+8316902627,Plants & Brainrots,cosmetic_led,0,medium,judgment
+8316902627,Plants & Brainrots,paid_disruption,0,medium,judgment
+6931042565,Volleyball Legends,persistent_power,1,low,judgment
+6931042565,Volleyball Legends,offline_progress,0,medium,judgment
+6931042565,Volleyball Legends,idle_income,0,medium,judgment
+6931042565,Volleyball Legends,rebirth,0,low,judgment; official text contains 'Rebirth' but not judged to meet the test
+6931042565,Volleyball Legends,number_growth,0,medium,judgment
+6931042565,Volleyball Legends,collection_chase,1,low,judgment
+6931042565,Volleyball Legends,item_variants,0,medium,judgment
+6931042565,Volleyball Legends,long_endgame,0,medium,judgment
+6931042565,Volleyball Legends,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+6931042565,Volleyball Legends,short_rounds,1,high,"judgment, supported by official text 'match'"
+6931042565,Volleyball Legends,fail_restart_run,0,medium,judgment
+6931042565,Volleyball Legends,pvp,1,high,"judgment, supported by official text '6v6'"
+6931042565,Volleyball Legends,steal_or_loss,0,medium,judgment
+6931042565,Volleyball Legends,coop_need,0,low,judgment; official text contains 'with friends' but not judged to meet the test
+6931042565,Volleyball Legends,chase_threat,0,medium,judgment
+6931042565,Volleyball Legends,skill_mastery,1,high,"judgment, supported by official text 'RANKED'"
+6931042565,Volleyball Legends,open_roleplay,0,medium,judgment
+6931042565,Volleyball Legends,creative_expression,0,medium,judgment
+6931042565,Volleyball Legends,trading,0,medium,judgment
+6931042565,Volleyball Legends,show_off,0,medium,judgment
+6931042565,Volleyball Legends,friend_group_play,1,medium,judgment
+6931042565,Volleyball Legends,server_moments,0,medium,judgment
+6931042565,Volleyball Legends,small_server,0,high,rule on Roblox API field or official text
+6931042565,Volleyball Legends,one_line_premise,1,medium,judgment
+6931042565,Volleyball Legends,fast_first_reward,0,medium,judgment
+6931042565,Volleyball Legends,one_input_core,0,medium,judgment
+6931042565,Volleyball Legends,clip_moments,1,low,judgment
+6931042565,Volleyball Legends,trend_theme,0,medium,judgment
+6931042565,Volleyball Legends,borrowed_ip,1,medium,judgment
+6931042565,Volleyball Legends,follow_on,1,low,judgment
+6931042565,Volleyball Legends,horror_tension,0,medium,judgment
+6931042565,Volleyball Legends,live_seasonal_event,0,high,rule on Roblox API field or official text
+6931042565,Volleyball Legends,limited_items,1,medium,judgment
+6931042565,Volleyball Legends,redeem_codes,0,high,rule on Roblox API field or official text
+6931042565,Volleyball Legends,season_pass,1,medium,"judgment, supported by official text 'Premium Pass'"
+6931042565,Volleyball Legends,paid_power,1,medium,"judgment, supported by official text '2x'"
+6931042565,Volleyball Legends,cosmetic_led,1,medium,"judgment, supported by official text 'Emote'"
+6931042565,Volleyball Legends,paid_disruption,0,medium,judgment
+7008097940,Ink Game,persistent_power,0,medium,judgment
+7008097940,Ink Game,offline_progress,0,medium,judgment
+7008097940,Ink Game,idle_income,0,medium,judgment
+7008097940,Ink Game,rebirth,0,medium,judgment
+7008097940,Ink Game,number_growth,0,medium,judgment
+7008097940,Ink Game,collection_chase,0,medium,judgment
+7008097940,Ink Game,item_variants,0,medium,judgment
+7008097940,Ink Game,long_endgame,0,medium,judgment
+7008097940,Ink Game,random_rewards,1,medium,"judgment, supported by official text 'Roll'"
+7008097940,Ink Game,short_rounds,1,medium,judgment
+7008097940,Ink Game,fail_restart_run,1,medium,judgment
+7008097940,Ink Game,pvp,1,high,"judgment, supported by official text 'FIGHT'"
+7008097940,Ink Game,steal_or_loss,0,medium,judgment
+7008097940,Ink Game,coop_need,0,medium,judgment
+7008097940,Ink Game,chase_threat,1,medium,"judgment, supported by official text 'escape'"
+7008097940,Ink Game,skill_mastery,1,low,judgment
+7008097940,Ink Game,open_roleplay,0,medium,judgment
+7008097940,Ink Game,creative_expression,0,medium,judgment
+7008097940,Ink Game,trading,1,high,"judgment, supported by official text 'TRADING'"
+7008097940,Ink Game,show_off,1,low,judgment
+7008097940,Ink Game,friend_group_play,1,low,judgment
+7008097940,Ink Game,server_moments,1,medium,judgment
+7008097940,Ink Game,small_server,0,high,rule on Roblox API field or official text
+7008097940,Ink Game,one_line_premise,0,medium,judgment
+7008097940,Ink Game,fast_first_reward,0,medium,judgment
+7008097940,Ink Game,one_input_core,0,medium,judgment
+7008097940,Ink Game,clip_moments,1,medium,judgment
+7008097940,Ink Game,trend_theme,1,medium,judgment
+7008097940,Ink Game,borrowed_ip,1,medium,judgment
+7008097940,Ink Game,follow_on,0,medium,judgment
+7008097940,Ink Game,horror_tension,1,low,judgment
+7008097940,Ink Game,live_seasonal_event,1,high,rule on Roblox API field or official text
+7008097940,Ink Game,limited_items,1,medium,judgment
+7008097940,Ink Game,redeem_codes,0,high,rule on Roblox API field or official text
+7008097940,Ink Game,season_pass,0,medium,judgment
+7008097940,Ink Game,paid_power,1,medium,"judgment, supported by official text '2x'"
+7008097940,Ink Game,cosmetic_led,1,medium,"judgment, supported by official text 'COSMETIC'"
+7008097940,Ink Game,paid_disruption,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,persistent_power,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,offline_progress,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,idle_income,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,rebirth,0,low,judgment; official text contains 'Prestige' but not judged to meet the test
+7219654364,[DUELS] Murderers VS Sheriffs,number_growth,0,low,judgment; official text contains 'Cash' but not judged to meet the test
+7219654364,[DUELS] Murderers VS Sheriffs,collection_chase,1,low,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,item_variants,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,long_endgame,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,random_rewards,1,medium,"judgment, supported by official text 'Crate'"
+7219654364,[DUELS] Murderers VS Sheriffs,short_rounds,1,high,"judgment, supported by official text 'DUELS'"
+7219654364,[DUELS] Murderers VS Sheriffs,fail_restart_run,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,pvp,1,high,"judgment, supported by official text 'Murderer'"
+7219654364,[DUELS] Murderers VS Sheriffs,steal_or_loss,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,coop_need,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,chase_threat,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,skill_mastery,1,high,"judgment, supported by official text 'aim'"
+7219654364,[DUELS] Murderers VS Sheriffs,open_roleplay,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,creative_expression,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,trading,1,low,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,show_off,1,low,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,friend_group_play,1,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,server_moments,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,small_server,0,high,rule on Roblox API field or official text
+7219654364,[DUELS] Murderers VS Sheriffs,one_line_premise,1,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,fast_first_reward,1,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,one_input_core,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,clip_moments,1,low,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,trend_theme,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,borrowed_ip,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,follow_on,1,low,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,horror_tension,0,medium,judgment
+7219654364,[DUELS] Murderers VS Sheriffs,live_seasonal_event,1,high,rule on Roblox API field or official text
+7219654364,[DUELS] Murderers VS Sheriffs,limited_items,1,high,"judgment, supported by official text 'LIMITED'"
+7219654364,[DUELS] Murderers VS Sheriffs,redeem_codes,0,high,rule on Roblox API field or official text
+7219654364,[DUELS] Murderers VS Sheriffs,season_pass,1,high,official product list: Battlepass Skip products
+7219654364,[DUELS] Murderers VS Sheriffs,paid_power,0,low,judgment; official text contains '2x' but not judged to meet the test
+7219654364,[DUELS] Murderers VS Sheriffs,cosmetic_led,1,high,"judgment, supported by official text 'Emote'"
+7219654364,[DUELS] Murderers VS Sheriffs,paid_disruption,0,medium,judgment
+7332711118,Brainrot Evolution,persistent_power,1,medium,judgment
+7332711118,Brainrot Evolution,offline_progress,0,medium,judgment
+7332711118,Brainrot Evolution,idle_income,1,low,judgment
+7332711118,Brainrot Evolution,rebirth,1,high,"judgment, supported by official text 'Rebirth'"
+7332711118,Brainrot Evolution,number_growth,1,high,"judgment, supported by official text 'EXP'"
+7332711118,Brainrot Evolution,collection_chase,1,high,"judgment, supported by official text 'Collect'"
+7332711118,Brainrot Evolution,item_variants,0,medium,judgment
+7332711118,Brainrot Evolution,long_endgame,1,low,judgment
+7332711118,Brainrot Evolution,random_rewards,1,high,"judgment, supported by official text 'Hatch'"
+7332711118,Brainrot Evolution,short_rounds,0,medium,judgment
+7332711118,Brainrot Evolution,fail_restart_run,0,medium,judgment
+7332711118,Brainrot Evolution,pvp,1,medium,"judgment, supported by official text 'Raid'"
+7332711118,Brainrot Evolution,steal_or_loss,0,low,judgment; official text contains 'Raid' but not judged to meet the test
+7332711118,Brainrot Evolution,coop_need,0,medium,judgment
+7332711118,Brainrot Evolution,chase_threat,0,medium,judgment
+7332711118,Brainrot Evolution,skill_mastery,0,medium,judgment
+7332711118,Brainrot Evolution,open_roleplay,0,medium,judgment
+7332711118,Brainrot Evolution,creative_expression,0,medium,judgment
+7332711118,Brainrot Evolution,trading,1,low,judgment
+7332711118,Brainrot Evolution,show_off,1,medium,judgment
+7332711118,Brainrot Evolution,friend_group_play,0,medium,judgment
+7332711118,Brainrot Evolution,server_moments,0,medium,judgment
+7332711118,Brainrot Evolution,small_server,1,high,rule on Roblox API field or official text
+7332711118,Brainrot Evolution,one_line_premise,1,medium,judgment
+7332711118,Brainrot Evolution,fast_first_reward,1,medium,judgment
+7332711118,Brainrot Evolution,one_input_core,1,medium,judgment
+7332711118,Brainrot Evolution,clip_moments,0,medium,judgment
+7332711118,Brainrot Evolution,trend_theme,1,medium,judgment
+7332711118,Brainrot Evolution,borrowed_ip,0,medium,judgment
+7332711118,Brainrot Evolution,follow_on,1,low,judgment
+7332711118,Brainrot Evolution,horror_tension,0,medium,judgment
+7332711118,Brainrot Evolution,live_seasonal_event,0,high,rule on Roblox API field or official text
+7332711118,Brainrot Evolution,limited_items,1,low,judgment
+7332711118,Brainrot Evolution,redeem_codes,0,high,rule on Roblox API field or official text
+7332711118,Brainrot Evolution,season_pass,1,high,official product list: Christmas Pass named in pass or product list
+7332711118,Brainrot Evolution,paid_power,1,high,"judgment, supported by official text 'Speed'"
+7332711118,Brainrot Evolution,cosmetic_led,0,medium,judgment
+7332711118,Brainrot Evolution,paid_disruption,0,medium,judgment
+6739698191,Violence District,persistent_power,0,medium,judgment
+6739698191,Violence District,offline_progress,0,medium,judgment
+6739698191,Violence District,idle_income,0,medium,judgment
+6739698191,Violence District,rebirth,0,medium,judgment
+6739698191,Violence District,number_growth,0,low,judgment; official text contains 'EXP' but not judged to meet the test
+6739698191,Violence District,collection_chase,0,medium,judgment
+6739698191,Violence District,item_variants,0,medium,judgment
+6739698191,Violence District,long_endgame,0,medium,judgment
+6739698191,Violence District,random_rewards,0,medium,judgment
+6739698191,Violence District,short_rounds,1,medium,judgment
+6739698191,Violence District,fail_restart_run,0,medium,judgment
+6739698191,Violence District,pvp,1,high,"judgment, supported by official text 'killer'"
+6739698191,Violence District,steal_or_loss,0,medium,judgment
+6739698191,Violence District,coop_need,1,high,"judgment, supported by official text 'Cooperate'"
+6739698191,Violence District,chase_threat,1,high,"judgment, supported by official text 'killer'"
+6739698191,Violence District,skill_mastery,1,medium,judgment
+6739698191,Violence District,open_roleplay,0,medium,judgment
+6739698191,Violence District,creative_expression,0,medium,judgment
+6739698191,Violence District,trading,0,medium,judgment
+6739698191,Violence District,show_off,0,medium,judgment
+6739698191,Violence District,friend_group_play,1,medium,judgment
+6739698191,Violence District,server_moments,1,medium,judgment
+6739698191,Violence District,small_server,1,high,rule on Roblox API field or official text
+6739698191,Violence District,one_line_premise,0,medium,judgment
+6739698191,Violence District,fast_first_reward,0,medium,judgment
+6739698191,Violence District,one_input_core,0,medium,judgment
+6739698191,Violence District,clip_moments,1,low,judgment
+6739698191,Violence District,trend_theme,0,medium,judgment
+6739698191,Violence District,borrowed_ip,1,low,judgment
+6739698191,Violence District,follow_on,0,medium,judgment
+6739698191,Violence District,horror_tension,1,high,"judgment, supported by official text 'horror'"
+6739698191,Violence District,live_seasonal_event,0,high,rule on Roblox API field or official text
+6739698191,Violence District,limited_items,1,medium,"judgment, supported by official text 'limited'"
+6739698191,Violence District,redeem_codes,0,high,rule on Roblox API field or official text
+6739698191,Violence District,season_pass,0,medium,judgment
+6739698191,Violence District,paid_power,0,low,judgment; official text contains '2x' but not judged to meet the test
+6739698191,Violence District,cosmetic_led,1,medium,"judgment, supported by official text 'Emote'"
+6739698191,Violence District,paid_disruption,0,medium,judgment
+9186719164,Sailor Piece,persistent_power,1,medium,judgment
+9186719164,Sailor Piece,offline_progress,0,medium,judgment
+9186719164,Sailor Piece,idle_income,0,medium,judgment
+9186719164,Sailor Piece,rebirth,0,medium,judgment
+9186719164,Sailor Piece,number_growth,1,high,"judgment, supported by official text 'Max Level'"
+9186719164,Sailor Piece,collection_chase,1,medium,judgment
+9186719164,Sailor Piece,item_variants,1,high,official product list: Trait Reroll products
+9186719164,Sailor Piece,long_endgame,1,medium,judgment
+9186719164,Sailor Piece,random_rewards,1,high,"judgment, supported by official text 'Crate'"
+9186719164,Sailor Piece,short_rounds,0,medium,judgment
+9186719164,Sailor Piece,fail_restart_run,0,medium,judgment
+9186719164,Sailor Piece,pvp,1,low,judgment
+9186719164,Sailor Piece,steal_or_loss,0,medium,judgment
+9186719164,Sailor Piece,coop_need,0,medium,judgment
+9186719164,Sailor Piece,chase_threat,0,medium,judgment
+9186719164,Sailor Piece,skill_mastery,0,medium,judgment
+9186719164,Sailor Piece,open_roleplay,0,medium,judgment
+9186719164,Sailor Piece,creative_expression,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+9186719164,Sailor Piece,trading,1,low,judgment
+9186719164,Sailor Piece,show_off,1,low,judgment
+9186719164,Sailor Piece,friend_group_play,0,medium,judgment
+9186719164,Sailor Piece,server_moments,0,medium,judgment
+9186719164,Sailor Piece,small_server,0,high,rule on Roblox API field or official text
+9186719164,Sailor Piece,one_line_premise,0,medium,judgment
+9186719164,Sailor Piece,fast_first_reward,1,low,judgment
+9186719164,Sailor Piece,one_input_core,0,medium,judgment
+9186719164,Sailor Piece,clip_moments,0,medium,judgment
+9186719164,Sailor Piece,trend_theme,0,medium,judgment
+9186719164,Sailor Piece,borrowed_ip,1,medium,judgment
+9186719164,Sailor Piece,follow_on,0,medium,judgment
+9186719164,Sailor Piece,horror_tension,0,medium,judgment
+9186719164,Sailor Piece,live_seasonal_event,0,high,rule on Roblox API field or official text
+9186719164,Sailor Piece,limited_items,1,low,judgment
+9186719164,Sailor Piece,redeem_codes,1,high,rule on Roblox API field or official text
+9186719164,Sailor Piece,season_pass,,,unknown; left blank
+9186719164,Sailor Piece,paid_power,1,high,official product list: 2x Exp and 2x Luck Drop products
+9186719164,Sailor Piece,cosmetic_led,0,high,official product list: product list is mostly boosts rerolls and characters
+9186719164,Sailor Piece,paid_disruption,,,unknown; left blank
+6765805766,BlockSpin,persistent_power,1,medium,judgment
+6765805766,BlockSpin,offline_progress,0,medium,judgment
+6765805766,BlockSpin,idle_income,0,medium,judgment
+6765805766,BlockSpin,rebirth,0,medium,judgment
+6765805766,BlockSpin,number_growth,0,low,judgment; official text contains 'cash' but not judged to meet the test
+6765805766,BlockSpin,collection_chase,1,medium,"judgment, supported by official text 'Rare'"
+6765805766,BlockSpin,item_variants,0,medium,judgment
+6765805766,BlockSpin,long_endgame,1,low,judgment
+6765805766,BlockSpin,random_rewards,1,high,"judgment, supported by official text 'Spin'"
+6765805766,BlockSpin,short_rounds,0,medium,judgment
+6765805766,BlockSpin,fail_restart_run,0,medium,judgment
+6765805766,BlockSpin,pvp,1,medium,judgment
+6765805766,BlockSpin,steal_or_loss,1,high,"judgment, supported by official text 'drop everything'"
+6765805766,BlockSpin,coop_need,0,medium,judgment
+6765805766,BlockSpin,chase_threat,0,medium,judgment
+6765805766,BlockSpin,skill_mastery,1,medium,judgment
+6765805766,BlockSpin,open_roleplay,1,low,judgment
+6765805766,BlockSpin,creative_expression,0,medium,judgment
+6765805766,BlockSpin,trading,1,low,judgment
+6765805766,BlockSpin,show_off,1,medium,judgment
+6765805766,BlockSpin,friend_group_play,1,low,judgment
+6765805766,BlockSpin,server_moments,0,medium,judgment
+6765805766,BlockSpin,small_server,0,high,rule on Roblox API field or official text
+6765805766,BlockSpin,one_line_premise,0,medium,judgment
+6765805766,BlockSpin,fast_first_reward,0,medium,judgment
+6765805766,BlockSpin,one_input_core,0,medium,judgment
+6765805766,BlockSpin,clip_moments,1,low,judgment
+6765805766,BlockSpin,trend_theme,0,medium,judgment
+6765805766,BlockSpin,borrowed_ip,0,medium,judgment
+6765805766,BlockSpin,follow_on,0,medium,judgment
+6765805766,BlockSpin,horror_tension,0,medium,judgment
+6765805766,BlockSpin,live_seasonal_event,0,high,rule on Roblox API field or official text
+6765805766,BlockSpin,limited_items,1,medium,"judgment, supported by official text 'Limited'"
+6765805766,BlockSpin,redeem_codes,1,high,rule on Roblox API field or official text
+6765805766,BlockSpin,season_pass,,,unknown; left blank
+6765805766,BlockSpin,paid_power,1,high,official product list: weapon kits and stock skips sold
+6765805766,BlockSpin,cosmetic_led,0,high,official product list: product list is mostly cash and weapons
+6765805766,BlockSpin,paid_disruption,,,unknown; left blank
+8539298853,Scary Shawarma Kiosk: the ANOMALY,persistent_power,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,offline_progress,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,idle_income,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,rebirth,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,number_growth,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,collection_chase,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,item_variants,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,long_endgame,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,random_rewards,0,low,judgment; official text contains 'Summon' but not judged to meet the test
+8539298853,Scary Shawarma Kiosk: the ANOMALY,short_rounds,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,fail_restart_run,1,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,pvp,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,steal_or_loss,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,coop_need,1,low,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,chase_threat,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,skill_mastery,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,open_roleplay,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,creative_expression,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,trading,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,show_off,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,friend_group_play,1,low,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,server_moments,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,small_server,0,high,rule on Roblox API field or official text
+8539298853,Scary Shawarma Kiosk: the ANOMALY,one_line_premise,1,low,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,fast_first_reward,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,one_input_core,1,low,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,clip_moments,1,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,trend_theme,1,low,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,borrowed_ip,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,follow_on,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,horror_tension,1,high,"judgment, supported by official text 'Scary'"
+8539298853,Scary Shawarma Kiosk: the ANOMALY,live_seasonal_event,0,high,rule on Roblox API field or official text
+8539298853,Scary Shawarma Kiosk: the ANOMALY,limited_items,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,redeem_codes,0,high,rule on Roblox API field or official text
+8539298853,Scary Shawarma Kiosk: the ANOMALY,season_pass,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,paid_power,0,medium,judgment
+8539298853,Scary Shawarma Kiosk: the ANOMALY,cosmetic_led,0,low,judgment; official text contains 'Skin' but not judged to meet the test
+8539298853,Scary Shawarma Kiosk: the ANOMALY,paid_disruption,1,low,judgment
+7028566528,Basketball: Zero,persistent_power,1,low,judgment
+7028566528,Basketball: Zero,offline_progress,0,medium,judgment
+7028566528,Basketball: Zero,idle_income,0,medium,judgment
+7028566528,Basketball: Zero,rebirth,0,medium,judgment
+7028566528,Basketball: Zero,number_growth,0,low,judgment; official text contains 'CASH' but not judged to meet the test
+7028566528,Basketball: Zero,collection_chase,0,medium,judgment
+7028566528,Basketball: Zero,item_variants,0,medium,judgment
+7028566528,Basketball: Zero,long_endgame,0,medium,judgment
+7028566528,Basketball: Zero,random_rewards,1,high,"judgment, supported by official text 'Spins'"
+7028566528,Basketball: Zero,short_rounds,1,medium,judgment
+7028566528,Basketball: Zero,fail_restart_run,0,medium,judgment
+7028566528,Basketball: Zero,pvp,1,high,"judgment, supported by official text '5V5'"
+7028566528,Basketball: Zero,steal_or_loss,0,medium,judgment
+7028566528,Basketball: Zero,coop_need,0,medium,judgment
+7028566528,Basketball: Zero,chase_threat,0,medium,judgment
+7028566528,Basketball: Zero,skill_mastery,1,medium,judgment
+7028566528,Basketball: Zero,open_roleplay,0,medium,judgment
+7028566528,Basketball: Zero,creative_expression,0,low,judgment; official text contains 'Outfit' but not judged to meet the test
+7028566528,Basketball: Zero,trading,0,medium,judgment
+7028566528,Basketball: Zero,show_off,0,medium,judgment
+7028566528,Basketball: Zero,friend_group_play,1,low,judgment
+7028566528,Basketball: Zero,server_moments,0,medium,judgment
+7028566528,Basketball: Zero,small_server,0,high,rule on Roblox API field or official text
+7028566528,Basketball: Zero,one_line_premise,1,medium,judgment
+7028566528,Basketball: Zero,fast_first_reward,0,medium,judgment
+7028566528,Basketball: Zero,one_input_core,0,medium,judgment
+7028566528,Basketball: Zero,clip_moments,1,low,judgment
+7028566528,Basketball: Zero,trend_theme,0,medium,judgment
+7028566528,Basketball: Zero,borrowed_ip,1,medium,judgment
+7028566528,Basketball: Zero,follow_on,1,medium,judgment
+7028566528,Basketball: Zero,horror_tension,0,low,judgment; official text contains 'Scary' but not judged to meet the test
+7028566528,Basketball: Zero,live_seasonal_event,1,high,rule on Roblox API field or official text
+7028566528,Basketball: Zero,limited_items,1,medium,"judgment, supported by official text 'LIMITED'"
+7028566528,Basketball: Zero,redeem_codes,0,high,rule on Roblox API field or official text
+7028566528,Basketball: Zero,season_pass,1,high,official product list: Season Pass named in pass or product list
+7028566528,Basketball: Zero,paid_power,1,medium,"judgment, supported by official text '8x'"
+7028566528,Basketball: Zero,cosmetic_led,1,high,"judgment, supported by official text 'AURA'"
+7028566528,Basketball: Zero,paid_disruption,0,medium,judgment
+7474367816,Climb and Jump Tower,persistent_power,1,medium,judgment
+7474367816,Climb and Jump Tower,offline_progress,0,medium,judgment
+7474367816,Climb and Jump Tower,idle_income,1,low,judgment
+7474367816,Climb and Jump Tower,rebirth,1,low,judgment
+7474367816,Climb and Jump Tower,number_growth,1,medium,judgment
+7474367816,Climb and Jump Tower,collection_chase,1,high,"judgment, supported by official text 'collect'"
+7474367816,Climb and Jump Tower,item_variants,0,medium,judgment
+7474367816,Climb and Jump Tower,long_endgame,0,medium,judgment
+7474367816,Climb and Jump Tower,random_rewards,1,high,"judgment, supported by official text 'hatch'"
+7474367816,Climb and Jump Tower,short_rounds,0,medium,judgment
+7474367816,Climb and Jump Tower,fail_restart_run,0,medium,judgment
+7474367816,Climb and Jump Tower,pvp,0,medium,judgment
+7474367816,Climb and Jump Tower,steal_or_loss,0,medium,judgment
+7474367816,Climb and Jump Tower,coop_need,0,medium,judgment
+7474367816,Climb and Jump Tower,chase_threat,0,medium,judgment
+7474367816,Climb and Jump Tower,skill_mastery,0,medium,judgment
+7474367816,Climb and Jump Tower,open_roleplay,0,medium,judgment
+7474367816,Climb and Jump Tower,creative_expression,0,medium,judgment
+7474367816,Climb and Jump Tower,trading,0,medium,judgment
+7474367816,Climb and Jump Tower,show_off,1,medium,judgment
+7474367816,Climb and Jump Tower,friend_group_play,0,medium,judgment
+7474367816,Climb and Jump Tower,server_moments,0,medium,judgment
+7474367816,Climb and Jump Tower,small_server,0,high,rule on Roblox API field or official text
+7474367816,Climb and Jump Tower,one_line_premise,1,medium,judgment
+7474367816,Climb and Jump Tower,fast_first_reward,1,medium,judgment
+7474367816,Climb and Jump Tower,one_input_core,1,medium,judgment
+7474367816,Climb and Jump Tower,clip_moments,1,low,judgment
+7474367816,Climb and Jump Tower,trend_theme,0,medium,judgment
+7474367816,Climb and Jump Tower,borrowed_ip,0,medium,judgment
+7474367816,Climb and Jump Tower,follow_on,0,medium,judgment
+7474367816,Climb and Jump Tower,horror_tension,0,low,judgment; official text contains 'Scary' but not judged to meet the test
+7474367816,Climb and Jump Tower,live_seasonal_event,1,high,rule on Roblox API field or official text
+7474367816,Climb and Jump Tower,limited_items,1,high,"judgment, supported by official text 'Limited'"
+7474367816,Climb and Jump Tower,redeem_codes,1,high,rule on Roblox API field or official text
+7474367816,Climb and Jump Tower,season_pass,1,high,"judgment, supported by official text 'Christmas Pass'"
+7474367816,Climb and Jump Tower,paid_power,1,high,"judgment, supported by official text 'faster'"
+7474367816,Climb and Jump Tower,cosmetic_led,0,low,judgment; official text contains 'Aura' but not judged to meet the test
+7474367816,Climb and Jump Tower,paid_disruption,0,medium,judgment
+7671049560,The Forge,persistent_power,1,medium,judgment
+7671049560,The Forge,offline_progress,0,medium,judgment
+7671049560,The Forge,idle_income,0,medium,judgment
+7671049560,The Forge,rebirth,0,medium,judgment
+7671049560,The Forge,number_growth,1,medium,"judgment, supported by official text 'Cash'"
+7671049560,The Forge,collection_chase,1,high,"judgment, supported by official text 'Rare'"
+7671049560,The Forge,item_variants,1,high,"judgment, supported by official text 'trait'"
+7671049560,The Forge,long_endgame,1,medium,judgment
+7671049560,The Forge,random_rewards,1,high,"judgment, supported by official text 'Roll'"
+7671049560,The Forge,short_rounds,0,medium,judgment
+7671049560,The Forge,fail_restart_run,0,medium,judgment
+7671049560,The Forge,pvp,0,low,judgment; official text contains 'Fight' but not judged to meet the test
+7671049560,The Forge,steal_or_loss,0,medium,judgment
+7671049560,The Forge,coop_need,1,low,judgment
+7671049560,The Forge,chase_threat,0,medium,judgment
+7671049560,The Forge,skill_mastery,0,medium,judgment
+7671049560,The Forge,open_roleplay,0,medium,judgment
+7671049560,The Forge,creative_expression,0,medium,judgment
+7671049560,The Forge,trading,1,low,judgment
+7671049560,The Forge,show_off,1,medium,judgment
+7671049560,The Forge,friend_group_play,0,medium,judgment
+7671049560,The Forge,server_moments,0,medium,judgment
+7671049560,The Forge,small_server,0,high,rule on Roblox API field or official text
+7671049560,The Forge,one_line_premise,1,low,judgment
+7671049560,The Forge,fast_first_reward,1,low,judgment
+7671049560,The Forge,one_input_core,0,medium,judgment
+7671049560,The Forge,clip_moments,0,medium,judgment
+7671049560,The Forge,trend_theme,0,medium,judgment
+7671049560,The Forge,borrowed_ip,0,medium,judgment
+7671049560,The Forge,follow_on,0,medium,judgment
+7671049560,The Forge,horror_tension,0,medium,judgment
+7671049560,The Forge,live_seasonal_event,1,high,rule on Roblox API field or official text
+7671049560,The Forge,limited_items,1,low,judgment
+7671049560,The Forge,redeem_codes,0,high,rule on Roblox API field or official text
+7671049560,The Forge,season_pass,0,medium,judgment
+7671049560,The Forge,paid_power,1,high,"judgment, supported by official text 'Double'"
+7671049560,The Forge,cosmetic_led,0,low,judgment; official text contains 'Emote' but not judged to meet the test
+7671049560,The Forge,paid_disruption,0,medium,judgment
+9384605736,Knockout!,persistent_power,0,medium,judgment
+9384605736,Knockout!,offline_progress,0,medium,judgment
+9384605736,Knockout!,idle_income,0,medium,judgment
+9384605736,Knockout!,rebirth,0,medium,judgment
+9384605736,Knockout!,number_growth,0,medium,judgment
+9384605736,Knockout!,collection_chase,0,medium,judgment
+9384605736,Knockout!,item_variants,0,medium,judgment
+9384605736,Knockout!,long_endgame,0,medium,judgment
+9384605736,Knockout!,random_rewards,0,medium,judgment
+9384605736,Knockout!,short_rounds,1,medium,judgment
+9384605736,Knockout!,fail_restart_run,0,medium,judgment
+9384605736,Knockout!,pvp,1,medium,judgment
+9384605736,Knockout!,steal_or_loss,0,medium,judgment
+9384605736,Knockout!,coop_need,0,medium,judgment
+9384605736,Knockout!,chase_threat,0,medium,judgment
+9384605736,Knockout!,skill_mastery,1,high,"judgment, supported by official text 'aim'"
+9384605736,Knockout!,open_roleplay,0,medium,judgment
+9384605736,Knockout!,creative_expression,0,medium,judgment
+9384605736,Knockout!,trading,0,medium,judgment
+9384605736,Knockout!,show_off,1,low,judgment
+9384605736,Knockout!,friend_group_play,1,medium,judgment
+9384605736,Knockout!,server_moments,1,medium,judgment
+9384605736,Knockout!,small_server,0,high,rule on Roblox API field or official text
+9384605736,Knockout!,one_line_premise,1,medium,judgment
+9384605736,Knockout!,fast_first_reward,1,low,judgment
+9384605736,Knockout!,one_input_core,1,medium,judgment
+9384605736,Knockout!,clip_moments,1,medium,judgment
+9384605736,Knockout!,trend_theme,0,medium,judgment
+9384605736,Knockout!,borrowed_ip,0,medium,judgment
+9384605736,Knockout!,follow_on,0,medium,judgment
+9384605736,Knockout!,horror_tension,0,medium,judgment
+9384605736,Knockout!,live_seasonal_event,1,high,rule on Roblox API field or official text
+9384605736,Knockout!,limited_items,1,medium,judgment
+9384605736,Knockout!,redeem_codes,0,high,rule on Roblox API field or official text
+9384605736,Knockout!,season_pass,1,high,"judgment, supported by official text 'Premium Pass'"
+9384605736,Knockout!,paid_power,1,medium,"judgment, supported by official text '2x'"
+9384605736,Knockout!,cosmetic_led,1,high,"judgment, supported by official text 'skin'"
+9384605736,Knockout!,paid_disruption,0,high,official product list: admin commands come with owning a private server and only affect that server
+10563114921,Steal An Egg,persistent_power,1,medium,judgment
+10563114921,Steal An Egg,offline_progress,1,low,judgment
+10563114921,Steal An Egg,idle_income,1,high,"judgment, supported by official text 'Earn money'"
+10563114921,Steal An Egg,rebirth,1,low,judgment
+10563114921,Steal An Egg,number_growth,1,high,"judgment, supported by official text 'Earn money'"
+10563114921,Steal An Egg,collection_chase,1,high,"judgment, supported by official text 'collect'"
+10563114921,Steal An Egg,item_variants,1,high,"judgment, supported by official text 'sizes'"
+10563114921,Steal An Egg,long_endgame,1,low,judgment
+10563114921,Steal An Egg,random_rewards,1,high,"judgment, supported by official text 'Hatch'"
+10563114921,Steal An Egg,short_rounds,0,medium,judgment
+10563114921,Steal An Egg,fail_restart_run,0,medium,judgment
+10563114921,Steal An Egg,pvp,1,low,judgment
+10563114921,Steal An Egg,steal_or_loss,1,high,"judgment, supported by official text 'Steal'"
+10563114921,Steal An Egg,coop_need,0,medium,judgment
+10563114921,Steal An Egg,chase_threat,1,medium,judgment
+10563114921,Steal An Egg,skill_mastery,0,medium,judgment
+10563114921,Steal An Egg,open_roleplay,0,medium,judgment
+10563114921,Steal An Egg,creative_expression,0,medium,judgment
+10563114921,Steal An Egg,trading,1,low,judgment
+10563114921,Steal An Egg,show_off,1,medium,judgment
+10563114921,Steal An Egg,friend_group_play,0,medium,judgment
+10563114921,Steal An Egg,server_moments,1,low,judgment
+10563114921,Steal An Egg,small_server,1,high,rule on Roblox API field or official text
+10563114921,Steal An Egg,one_line_premise,1,medium,judgment
+10563114921,Steal An Egg,fast_first_reward,1,medium,judgment
+10563114921,Steal An Egg,one_input_core,1,medium,judgment
+10563114921,Steal An Egg,clip_moments,1,medium,judgment
+10563114921,Steal An Egg,trend_theme,0,medium,judgment
+10563114921,Steal An Egg,borrowed_ip,0,medium,judgment
+10563114921,Steal An Egg,follow_on,1,medium,judgment
+10563114921,Steal An Egg,horror_tension,0,medium,judgment
+10563114921,Steal An Egg,live_seasonal_event,0,high,rule on Roblox API field or official text
+10563114921,Steal An Egg,limited_items,1,medium,"judgment, supported by official text 'Limited'"
+10563114921,Steal An Egg,redeem_codes,0,high,rule on Roblox API field or official text
+10563114921,Steal An Egg,season_pass,0,medium,judgment
+10563114921,Steal An Egg,paid_power,1,high,"judgment, supported by official text 'treadmill'"
+10563114921,Steal An Egg,cosmetic_led,0,low,judgment; official text contains 'Trail' but not judged to meet the test
+10563114921,Steal An Egg,paid_disruption,0,medium,judgment
+10148749921,Animal Hospital Anomaly,persistent_power,0,low,judgment
+10148749921,Animal Hospital Anomaly,offline_progress,0,low,judgment
+10148749921,Animal Hospital Anomaly,idle_income,0,low,judgment
+10148749921,Animal Hospital Anomaly,rebirth,0,low,judgment
+10148749921,Animal Hospital Anomaly,number_growth,0,low,judgment
+10148749921,Animal Hospital Anomaly,collection_chase,0,low,judgment
+10148749921,Animal Hospital Anomaly,item_variants,0,low,judgment
+10148749921,Animal Hospital Anomaly,long_endgame,0,low,judgment
+10148749921,Animal Hospital Anomaly,random_rewards,0,low,judgment
+10148749921,Animal Hospital Anomaly,short_rounds,0,low,judgment
+10148749921,Animal Hospital Anomaly,fail_restart_run,1,low,judgment
+10148749921,Animal Hospital Anomaly,pvp,0,low,judgment
+10148749921,Animal Hospital Anomaly,steal_or_loss,0,low,judgment
+10148749921,Animal Hospital Anomaly,coop_need,1,low,judgment
+10148749921,Animal Hospital Anomaly,chase_threat,0,low,judgment
+10148749921,Animal Hospital Anomaly,skill_mastery,0,low,judgment
+10148749921,Animal Hospital Anomaly,open_roleplay,0,low,judgment
+10148749921,Animal Hospital Anomaly,creative_expression,0,low,judgment
+10148749921,Animal Hospital Anomaly,trading,0,low,judgment
+10148749921,Animal Hospital Anomaly,show_off,0,low,judgment
+10148749921,Animal Hospital Anomaly,friend_group_play,1,low,judgment
+10148749921,Animal Hospital Anomaly,server_moments,0,low,judgment
+10148749921,Animal Hospital Anomaly,small_server,0,high,rule on Roblox API field or official text
+10148749921,Animal Hospital Anomaly,one_line_premise,1,low,judgment
+10148749921,Animal Hospital Anomaly,fast_first_reward,0,low,judgment
+10148749921,Animal Hospital Anomaly,one_input_core,1,low,judgment
+10148749921,Animal Hospital Anomaly,clip_moments,1,low,judgment
+10148749921,Animal Hospital Anomaly,trend_theme,1,low,judgment
+10148749921,Animal Hospital Anomaly,borrowed_ip,0,low,judgment
+10148749921,Animal Hospital Anomaly,follow_on,1,low,judgment
+10148749921,Animal Hospital Anomaly,horror_tension,1,high,"judgment, supported by official text 'Anomaly'"
+10148749921,Animal Hospital Anomaly,live_seasonal_event,1,high,rule on Roblox API field or official text
+10148749921,Animal Hospital Anomaly,limited_items,0,low,judgment
+10148749921,Animal Hospital Anomaly,redeem_codes,0,high,rule on Roblox API field or official text
+10148749921,Animal Hospital Anomaly,season_pass,,,unknown; left blank
+10148749921,Animal Hospital Anomaly,paid_power,1,high,official product list: Gun and Run Fast Cola products
+10148749921,Animal Hospital Anomaly,cosmetic_led,0,high,official product list: product list is mostly consumables and revives
+10148749921,Animal Hospital Anomaly,paid_disruption,1,high,official product list: Jumpscare ALL product
+10004244222,Kick a Lucky Block,persistent_power,1,low,judgment
+10004244222,Kick a Lucky Block,offline_progress,1,high,official product list: Offline named in product list
+10004244222,Kick a Lucky Block,idle_income,1,high,"judgment, supported by official text 'earn money'"
+10004244222,Kick a Lucky Block,rebirth,1,high,official product list: Skip Rebirth products
+10004244222,Kick a Lucky Block,number_growth,1,high,"judgment, supported by official text 'earn money'"
+10004244222,Kick a Lucky Block,collection_chase,1,low,judgment
+10004244222,Kick a Lucky Block,item_variants,1,high,"judgment, supported by official text 'Mutation'"
+10004244222,Kick a Lucky Block,long_endgame,0,low,judgment
+10004244222,Kick a Lucky Block,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+10004244222,Kick a Lucky Block,short_rounds,0,low,judgment
+10004244222,Kick a Lucky Block,fail_restart_run,0,low,judgment
+10004244222,Kick a Lucky Block,pvp,0,low,judgment
+10004244222,Kick a Lucky Block,steal_or_loss,0,low,judgment; official text contains 'Steal' but not judged to meet the test
+10004244222,Kick a Lucky Block,coop_need,0,low,judgment
+10004244222,Kick a Lucky Block,chase_threat,1,high,"judgment, supported by official text 'tsunami'"
+10004244222,Kick a Lucky Block,skill_mastery,0,low,judgment
+10004244222,Kick a Lucky Block,open_roleplay,0,low,judgment
+10004244222,Kick a Lucky Block,creative_expression,0,low,judgment
+10004244222,Kick a Lucky Block,trading,1,high,official product list: Trade Token Pack products
+10004244222,Kick a Lucky Block,show_off,1,low,judgment
+10004244222,Kick a Lucky Block,friend_group_play,0,low,judgment
+10004244222,Kick a Lucky Block,server_moments,0,low,judgment
+10004244222,Kick a Lucky Block,small_server,1,high,rule on Roblox API field or official text
+10004244222,Kick a Lucky Block,one_line_premise,1,low,judgment
+10004244222,Kick a Lucky Block,fast_first_reward,1,low,judgment
+10004244222,Kick a Lucky Block,one_input_core,1,low,judgment
+10004244222,Kick a Lucky Block,clip_moments,1,low,judgment
+10004244222,Kick a Lucky Block,trend_theme,1,low,judgment
+10004244222,Kick a Lucky Block,borrowed_ip,0,low,judgment
+10004244222,Kick a Lucky Block,follow_on,1,low,judgment
+10004244222,Kick a Lucky Block,horror_tension,0,low,judgment; official text contains 'Zombie' but not judged to meet the test
+10004244222,Kick a Lucky Block,live_seasonal_event,1,high,rule on Roblox API field or official text
+10004244222,Kick a Lucky Block,limited_items,1,low,judgment
+10004244222,Kick a Lucky Block,redeem_codes,0,high,rule on Roblox API field or official text
+10004244222,Kick a Lucky Block,season_pass,1,high,official product list: Battle Pass Premium product
+10004244222,Kick a Lucky Block,paid_power,1,high,"judgment, supported by official text 'Luck'"
+10004244222,Kick a Lucky Block,cosmetic_led,0,low,judgment
+10004244222,Kick a Lucky Block,paid_disruption,0,low,judgment
+10200395747,Grow a Garden 2,persistent_power,1,low,judgment
+10200395747,Grow a Garden 2,offline_progress,1,high,"judgment, supported by official text 'offline'"
+10200395747,Grow a Garden 2,idle_income,0,low,judgment
+10200395747,Grow a Garden 2,rebirth,0,low,judgment
+10200395747,Grow a Garden 2,number_growth,0,low,judgment
+10200395747,Grow a Garden 2,collection_chase,1,low,judgment
+10200395747,Grow a Garden 2,item_variants,1,low,judgment
+10200395747,Grow a Garden 2,long_endgame,1,low,judgment
+10200395747,Grow a Garden 2,random_rewards,1,high,"judgment, supported by official text 'Crate'"
+10200395747,Grow a Garden 2,short_rounds,0,low,judgment
+10200395747,Grow a Garden 2,fail_restart_run,0,low,judgment
+10200395747,Grow a Garden 2,pvp,1,low,judgment
+10200395747,Grow a Garden 2,steal_or_loss,1,high,"judgment, supported by official text 'STEAL'"
+10200395747,Grow a Garden 2,coop_need,0,low,judgment
+10200395747,Grow a Garden 2,chase_threat,0,low,judgment
+10200395747,Grow a Garden 2,skill_mastery,0,low,judgment
+10200395747,Grow a Garden 2,open_roleplay,0,low,judgment
+10200395747,Grow a Garden 2,creative_expression,0,low,judgment
+10200395747,Grow a Garden 2,trading,1,low,judgment
+10200395747,Grow a Garden 2,show_off,1,low,judgment
+10200395747,Grow a Garden 2,friend_group_play,1,low,judgment
+10200395747,Grow a Garden 2,server_moments,1,low,judgment
+10200395747,Grow a Garden 2,small_server,1,high,rule on Roblox API field or official text
+10200395747,Grow a Garden 2,one_line_premise,1,low,judgment
+10200395747,Grow a Garden 2,fast_first_reward,1,low,judgment
+10200395747,Grow a Garden 2,one_input_core,1,low,judgment
+10200395747,Grow a Garden 2,clip_moments,0,low,judgment
+10200395747,Grow a Garden 2,trend_theme,0,low,judgment
+10200395747,Grow a Garden 2,borrowed_ip,0,low,judgment
+10200395747,Grow a Garden 2,follow_on,1,low,judgment
+10200395747,Grow a Garden 2,horror_tension,0,low,judgment
+10200395747,Grow a Garden 2,live_seasonal_event,0,high,rule on Roblox API field or official text
+10200395747,Grow a Garden 2,limited_items,1,low,judgment
+10200395747,Grow a Garden 2,redeem_codes,0,high,rule on Roblox API field or official text
+10200395747,Grow a Garden 2,season_pass,0,low,judgment
+10200395747,Grow a Garden 2,paid_power,1,high,"judgment, supported by official text 'x1'"
+10200395747,Grow a Garden 2,cosmetic_led,0,low,judgment
+10200395747,Grow a Garden 2,paid_disruption,1,low,judgment
+10144280947,+1 Speed Monkey Escape,persistent_power,1,low,judgment
+10144280947,+1 Speed Monkey Escape,offline_progress,1,high,official product list: Offline named in product list
+10144280947,+1 Speed Monkey Escape,idle_income,0,low,judgment
+10144280947,+1 Speed Monkey Escape,rebirth,1,high,"judgment, supported by official text 'Rebirth'"
+10144280947,+1 Speed Monkey Escape,number_growth,1,high,"judgment, supported by official text '+1 Speed'"
+10144280947,+1 Speed Monkey Escape,collection_chase,1,medium,"judgment, supported by official text 'Rare'"
+10144280947,+1 Speed Monkey Escape,item_variants,0,low,judgment
+10144280947,+1 Speed Monkey Escape,long_endgame,0,low,judgment
+10144280947,+1 Speed Monkey Escape,random_rewards,1,low,judgment
+10144280947,+1 Speed Monkey Escape,short_rounds,0,low,judgment
+10144280947,+1 Speed Monkey Escape,fail_restart_run,0,low,judgment
+10144280947,+1 Speed Monkey Escape,pvp,0,low,judgment
+10144280947,+1 Speed Monkey Escape,steal_or_loss,0,low,judgment
+10144280947,+1 Speed Monkey Escape,coop_need,0,low,judgment
+10144280947,+1 Speed Monkey Escape,chase_threat,0,low,judgment; official text contains 'Escape' but not judged to meet the test
+10144280947,+1 Speed Monkey Escape,skill_mastery,0,low,judgment
+10144280947,+1 Speed Monkey Escape,open_roleplay,0,low,judgment
+10144280947,+1 Speed Monkey Escape,creative_expression,0,low,judgment
+10144280947,+1 Speed Monkey Escape,trading,0,low,judgment
+10144280947,+1 Speed Monkey Escape,show_off,1,low,judgment
+10144280947,+1 Speed Monkey Escape,friend_group_play,0,low,judgment
+10144280947,+1 Speed Monkey Escape,server_moments,0,low,judgment
+10144280947,+1 Speed Monkey Escape,small_server,0,high,rule on Roblox API field or official text
+10144280947,+1 Speed Monkey Escape,one_line_premise,1,low,judgment
+10144280947,+1 Speed Monkey Escape,fast_first_reward,1,low,judgment
+10144280947,+1 Speed Monkey Escape,one_input_core,1,low,judgment
+10144280947,+1 Speed Monkey Escape,clip_moments,1,low,judgment
+10144280947,+1 Speed Monkey Escape,trend_theme,0,low,judgment
+10144280947,+1 Speed Monkey Escape,borrowed_ip,0,low,judgment
+10144280947,+1 Speed Monkey Escape,follow_on,1,low,judgment
+10144280947,+1 Speed Monkey Escape,horror_tension,0,low,judgment
+10144280947,+1 Speed Monkey Escape,live_seasonal_event,0,high,rule on Roblox API field or official text
+10144280947,+1 Speed Monkey Escape,limited_items,0,low,judgment
+10144280947,+1 Speed Monkey Escape,redeem_codes,0,high,rule on Roblox API field or official text
+10144280947,+1 Speed Monkey Escape,season_pass,0,low,judgment
+10144280947,+1 Speed Monkey Escape,paid_power,1,high,"judgment, supported by official text 'Speed'"
+10144280947,+1 Speed Monkey Escape,cosmetic_led,1,medium,"judgment, supported by official text 'Trail'"
+10144280947,+1 Speed Monkey Escape,paid_disruption,0,low,judgment
+10766972131,Throw Food For Animals,persistent_power,1,low,judgment
+10766972131,Throw Food For Animals,offline_progress,1,high,official product list: 2x Offline Earnings product
+10766972131,Throw Food For Animals,idle_income,1,high,"judgment, supported by official text 'Earn money'"
+10766972131,Throw Food For Animals,rebirth,1,low,judgment
+10766972131,Throw Food For Animals,number_growth,1,high,"judgment, supported by official text 'Earn money'"
+10766972131,Throw Food For Animals,collection_chase,1,high,"judgment, supported by official text 'collect'"
+10766972131,Throw Food For Animals,item_variants,1,low,judgment
+10766972131,Throw Food For Animals,long_endgame,0,low,judgment
+10766972131,Throw Food For Animals,random_rewards,1,high,"judgment, supported by official text 'Lucky'"
+10766972131,Throw Food For Animals,short_rounds,0,low,judgment
+10766972131,Throw Food For Animals,fail_restart_run,0,low,judgment
+10766972131,Throw Food For Animals,pvp,0,low,judgment
+10766972131,Throw Food For Animals,steal_or_loss,0,low,judgment
+10766972131,Throw Food For Animals,coop_need,0,low,judgment
+10766972131,Throw Food For Animals,chase_threat,0,low,judgment
+10766972131,Throw Food For Animals,skill_mastery,0,low,judgment
+10766972131,Throw Food For Animals,open_roleplay,0,low,judgment
+10766972131,Throw Food For Animals,creative_expression,0,low,judgment
+10766972131,Throw Food For Animals,trading,0,low,judgment
+10766972131,Throw Food For Animals,show_off,1,low,judgment
+10766972131,Throw Food For Animals,friend_group_play,0,low,judgment
+10766972131,Throw Food For Animals,server_moments,0,low,judgment
+10766972131,Throw Food For Animals,small_server,1,high,rule on Roblox API field or official text
+10766972131,Throw Food For Animals,one_line_premise,1,low,judgment
+10766972131,Throw Food For Animals,fast_first_reward,1,low,judgment
+10766972131,Throw Food For Animals,one_input_core,1,low,judgment
+10766972131,Throw Food For Animals,clip_moments,1,low,judgment
+10766972131,Throw Food For Animals,trend_theme,0,low,judgment
+10766972131,Throw Food For Animals,borrowed_ip,0,low,judgment
+10766972131,Throw Food For Animals,follow_on,1,low,judgment
+10766972131,Throw Food For Animals,horror_tension,0,low,judgment
+10766972131,Throw Food For Animals,live_seasonal_event,0,high,rule on Roblox API field or official text
+10766972131,Throw Food For Animals,limited_items,1,low,judgment
+10766972131,Throw Food For Animals,redeem_codes,0,high,rule on Roblox API field or official text
+10766972131,Throw Food For Animals,season_pass,1,low,judgment
+10766972131,Throw Food For Animals,paid_power,1,high,"judgment, supported by official text 'x2'"
+10766972131,Throw Food For Animals,cosmetic_led,0,low,judgment
+10766972131,Throw Food For Animals,paid_disruption,0,low,judgment
+9978329815,Mukbang Game !,persistent_power,0,low,judgment
+9978329815,Mukbang Game !,offline_progress,0,low,judgment
+9978329815,Mukbang Game !,idle_income,0,low,judgment
+9978329815,Mukbang Game !,rebirth,0,low,judgment
+9978329815,Mukbang Game !,number_growth,0,low,judgment; official text contains 'Cash' but not judged to meet the test
+9978329815,Mukbang Game !,collection_chase,0,low,judgment
+9978329815,Mukbang Game !,item_variants,0,low,judgment
+9978329815,Mukbang Game !,long_endgame,0,low,judgment
+9978329815,Mukbang Game !,random_rewards,0,low,judgment; official text contains 'Hatch' but not judged to meet the test
+9978329815,Mukbang Game !,short_rounds,0,low,judgment
+9978329815,Mukbang Game !,fail_restart_run,0,low,judgment
+9978329815,Mukbang Game !,pvp,0,low,judgment
+9978329815,Mukbang Game !,steal_or_loss,0,low,judgment
+9978329815,Mukbang Game !,coop_need,0,low,judgment
+9978329815,Mukbang Game !,chase_threat,0,low,judgment
+9978329815,Mukbang Game !,skill_mastery,0,low,judgment
+9978329815,Mukbang Game !,open_roleplay,1,low,judgment
+9978329815,Mukbang Game !,creative_expression,1,high,"judgment, supported by official text 'record your'"
+9978329815,Mukbang Game !,trading,0,low,judgment
+9978329815,Mukbang Game !,show_off,1,low,judgment
+9978329815,Mukbang Game !,friend_group_play,1,low,judgment
+9978329815,Mukbang Game !,server_moments,0,low,judgment
+9978329815,Mukbang Game !,small_server,0,high,rule on Roblox API field or official text
+9978329815,Mukbang Game !,one_line_premise,1,low,judgment
+9978329815,Mukbang Game !,fast_first_reward,1,low,judgment
+9978329815,Mukbang Game !,one_input_core,1,low,judgment
+9978329815,Mukbang Game !,clip_moments,1,low,judgment
+9978329815,Mukbang Game !,trend_theme,1,low,judgment
+9978329815,Mukbang Game !,borrowed_ip,0,low,judgment
+9978329815,Mukbang Game !,follow_on,0,low,judgment
+9978329815,Mukbang Game !,horror_tension,0,low,judgment
+9978329815,Mukbang Game !,live_seasonal_event,1,high,rule on Roblox API field or official text
+9978329815,Mukbang Game !,limited_items,1,medium,"judgment, supported by official text 'LIMITED'"
+9978329815,Mukbang Game !,redeem_codes,0,high,rule on Roblox API field or official text
+9978329815,Mukbang Game !,season_pass,0,low,judgment
+9978329815,Mukbang Game !,paid_power,1,medium,"judgment, supported by official text '100x'"
+9978329815,Mukbang Game !,cosmetic_led,1,low,judgment
+9978329815,Mukbang Game !,paid_disruption,0,low,judgment; official text contains 'troll' but not judged to meet the test
+10765288803,Break and Steal an Egg,persistent_power,1,low,judgment
+10765288803,Break and Steal an Egg,offline_progress,1,high,official product list: Double Offline Reward product
+10765288803,Break and Steal an Egg,idle_income,1,high,"judgment, supported by official text 'earn cash'"
+10765288803,Break and Steal an Egg,rebirth,0,low,judgment
+10765288803,Break and Steal an Egg,number_growth,1,high,"judgment, supported by official text 'cash'"
+10765288803,Break and Steal an Egg,collection_chase,1,high,"judgment, supported by official text 'rare'"
+10765288803,Break and Steal an Egg,item_variants,1,low,judgment
+10765288803,Break and Steal an Egg,long_endgame,0,low,judgment
+10765288803,Break and Steal an Egg,random_rewards,1,high,"judgment, supported by official text 'hatch'"
+10765288803,Break and Steal an Egg,short_rounds,0,low,judgment
+10765288803,Break and Steal an Egg,fail_restart_run,0,low,judgment
+10765288803,Break and Steal an Egg,pvp,1,low,judgment
+10765288803,Break and Steal an Egg,steal_or_loss,1,medium,"judgment, supported by official text 'Steal'"
+10765288803,Break and Steal an Egg,coop_need,0,low,judgment
+10765288803,Break and Steal an Egg,chase_threat,1,high,"judgment, supported by official text 'escape'"
+10765288803,Break and Steal an Egg,skill_mastery,0,low,judgment
+10765288803,Break and Steal an Egg,open_roleplay,0,low,judgment
+10765288803,Break and Steal an Egg,creative_expression,0,low,judgment
+10765288803,Break and Steal an Egg,trading,0,low,judgment
+10765288803,Break and Steal an Egg,show_off,1,low,judgment
+10765288803,Break and Steal an Egg,friend_group_play,0,low,judgment
+10765288803,Break and Steal an Egg,server_moments,0,low,judgment
+10765288803,Break and Steal an Egg,small_server,1,high,rule on Roblox API field or official text
+10765288803,Break and Steal an Egg,one_line_premise,1,low,judgment
+10765288803,Break and Steal an Egg,fast_first_reward,1,low,judgment
+10765288803,Break and Steal an Egg,one_input_core,1,low,judgment
+10765288803,Break and Steal an Egg,clip_moments,1,low,judgment
+10765288803,Break and Steal an Egg,trend_theme,0,low,judgment
+10765288803,Break and Steal an Egg,borrowed_ip,0,low,judgment
+10765288803,Break and Steal an Egg,follow_on,1,low,judgment
+10765288803,Break and Steal an Egg,horror_tension,0,low,judgment
+10765288803,Break and Steal an Egg,live_seasonal_event,0,high,rule on Roblox API field or official text
+10765288803,Break and Steal an Egg,limited_items,0,low,judgment
+10765288803,Break and Steal an Egg,redeem_codes,0,high,rule on Roblox API field or official text
+10765288803,Break and Steal an Egg,season_pass,,,unknown; left blank
+10765288803,Break and Steal an Egg,paid_power,1,high,official product list: 2x to 1024x Speed and Pickaxe tier products
+10765288803,Break and Steal an Egg,cosmetic_led,0,high,official product list: product list is mostly speed and pickaxe tiers
+10765288803,Break and Steal an Egg,paid_disruption,0,high,official product list: none seen in product list
+10199301628,Merge a Nuke!,persistent_power,1,low,judgment
+10199301628,Merge a Nuke!,offline_progress,1,high,"judgment, supported by official text 'OFFLINE'"
+10199301628,Merge a Nuke!,idle_income,1,high,"judgment, supported by official text 'earn CASH'"
+10199301628,Merge a Nuke!,rebirth,1,low,judgment
+10199301628,Merge a Nuke!,number_growth,1,high,"judgment, supported by official text 'CASH'"
+10199301628,Merge a Nuke!,collection_chase,1,medium,"judgment, supported by official text 'collect'"
+10199301628,Merge a Nuke!,item_variants,0,low,judgment
+10199301628,Merge a Nuke!,long_endgame,0,low,judgment
+10199301628,Merge a Nuke!,random_rewards,0,low,judgment
+10199301628,Merge a Nuke!,short_rounds,0,low,judgment
+10199301628,Merge a Nuke!,fail_restart_run,0,low,judgment
+10199301628,Merge a Nuke!,pvp,1,high,"judgment, supported by official text 'RAID'"
+10199301628,Merge a Nuke!,steal_or_loss,1,high,"judgment, supported by official text 'RAID'"
+10199301628,Merge a Nuke!,coop_need,0,low,judgment
+10199301628,Merge a Nuke!,chase_threat,0,low,judgment
+10199301628,Merge a Nuke!,skill_mastery,0,low,judgment
+10199301628,Merge a Nuke!,open_roleplay,0,low,judgment
+10199301628,Merge a Nuke!,creative_expression,0,low,judgment
+10199301628,Merge a Nuke!,trading,0,low,judgment
+10199301628,Merge a Nuke!,show_off,1,low,judgment
+10199301628,Merge a Nuke!,friend_group_play,0,low,judgment
+10199301628,Merge a Nuke!,server_moments,0,low,judgment
+10199301628,Merge a Nuke!,small_server,1,high,rule on Roblox API field or official text
+10199301628,Merge a Nuke!,one_line_premise,1,low,judgment
+10199301628,Merge a Nuke!,fast_first_reward,1,low,judgment
+10199301628,Merge a Nuke!,one_input_core,1,low,judgment
+10199301628,Merge a Nuke!,clip_moments,1,low,judgment
+10199301628,Merge a Nuke!,trend_theme,0,low,judgment
+10199301628,Merge a Nuke!,borrowed_ip,0,low,judgment
+10199301628,Merge a Nuke!,follow_on,1,low,judgment
+10199301628,Merge a Nuke!,horror_tension,0,low,judgment
+10199301628,Merge a Nuke!,live_seasonal_event,0,high,rule on Roblox API field or official text
+10199301628,Merge a Nuke!,limited_items,0,low,judgment
+10199301628,Merge a Nuke!,redeem_codes,1,high,rule on Roblox API field or official text
+10199301628,Merge a Nuke!,season_pass,0,low,judgment
+10199301628,Merge a Nuke!,paid_power,1,high,"judgment, supported by official text 'x2'"
+10199301628,Merge a Nuke!,cosmetic_led,0,low,judgment
+10199301628,Merge a Nuke!,paid_disruption,0,low,judgment
+10035204815,Ride A Pet,persistent_power,1,low,judgment
+10035204815,Ride A Pet,offline_progress,1,high,official product list: x10 Offline Cash product
+10035204815,Ride A Pet,idle_income,1,low,judgment
+10035204815,Ride A Pet,rebirth,1,high,official product list: Rebirth tier products
+10035204815,Ride A Pet,number_growth,1,medium,"judgment, supported by official text 'Cash'"
+10035204815,Ride A Pet,collection_chase,1,high,"judgment, supported by official text 'Rare'"
+10035204815,Ride A Pet,item_variants,1,low,judgment
+10035204815,Ride A Pet,long_endgame,0,low,judgment
+10035204815,Ride A Pet,random_rewards,1,high,"judgment, supported by official text 'Hatch'"
+10035204815,Ride A Pet,short_rounds,0,low,judgment
+10035204815,Ride A Pet,fail_restart_run,0,low,judgment
+10035204815,Ride A Pet,pvp,0,low,judgment
+10035204815,Ride A Pet,steal_or_loss,0,low,judgment
+10035204815,Ride A Pet,coop_need,0,low,judgment
+10035204815,Ride A Pet,chase_threat,0,low,judgment
+10035204815,Ride A Pet,skill_mastery,0,low,judgment
+10035204815,Ride A Pet,open_roleplay,0,low,judgment
+10035204815,Ride A Pet,creative_expression,0,low,judgment
+10035204815,Ride A Pet,trading,0,low,judgment
+10035204815,Ride A Pet,show_off,1,low,judgment
+10035204815,Ride A Pet,friend_group_play,0,low,judgment
+10035204815,Ride A Pet,server_moments,0,low,judgment
+10035204815,Ride A Pet,small_server,1,high,rule on Roblox API field or official text
+10035204815,Ride A Pet,one_line_premise,1,low,judgment
+10035204815,Ride A Pet,fast_first_reward,1,low,judgment
+10035204815,Ride A Pet,one_input_core,1,low,judgment
+10035204815,Ride A Pet,clip_moments,1,low,judgment
+10035204815,Ride A Pet,trend_theme,0,low,judgment
+10035204815,Ride A Pet,borrowed_ip,0,low,judgment
+10035204815,Ride A Pet,follow_on,0,low,judgment
+10035204815,Ride A Pet,horror_tension,0,low,judgment
+10035204815,Ride A Pet,live_seasonal_event,0,high,rule on Roblox API field or official text
+10035204815,Ride A Pet,limited_items,1,low,judgment
+10035204815,Ride A Pet,redeem_codes,0,high,rule on Roblox API field or official text
+10035204815,Ride A Pet,season_pass,0,low,judgment
+10035204815,Ride A Pet,paid_power,1,high,"judgment, supported by official text 'Faster'"
+10035204815,Ride A Pet,cosmetic_led,0,low,judgment
+10035204815,Ride A Pet,paid_disruption,0,low,judgment
+4367208330,Pressure,persistent_power,0,low,judgment
+4367208330,Pressure,offline_progress,0,medium,judgment
+4367208330,Pressure,idle_income,0,medium,judgment
+4367208330,Pressure,rebirth,0,medium,judgment
+4367208330,Pressure,number_growth,0,medium,judgment
+4367208330,Pressure,collection_chase,0,medium,judgment
+4367208330,Pressure,item_variants,0,medium,judgment
+4367208330,Pressure,long_endgame,0,medium,judgment
+4367208330,Pressure,random_rewards,0,medium,judgment
+4367208330,Pressure,short_rounds,0,medium,judgment
+4367208330,Pressure,fail_restart_run,1,medium,judgment
+4367208330,Pressure,pvp,0,medium,judgment
+4367208330,Pressure,steal_or_loss,0,medium,judgment
+4367208330,Pressure,coop_need,1,low,judgment
+4367208330,Pressure,chase_threat,1,medium,judgment
+4367208330,Pressure,skill_mastery,0,medium,judgment
+4367208330,Pressure,open_roleplay,0,medium,judgment
+4367208330,Pressure,creative_expression,0,medium,judgment
+4367208330,Pressure,trading,0,medium,judgment
+4367208330,Pressure,show_off,0,medium,judgment
+4367208330,Pressure,friend_group_play,1,medium,judgment
+4367208330,Pressure,server_moments,0,medium,judgment
+4367208330,Pressure,small_server,0,high,rule on Roblox API field or official text
+4367208330,Pressure,one_line_premise,0,medium,judgment
+4367208330,Pressure,fast_first_reward,0,medium,judgment
+4367208330,Pressure,one_input_core,0,medium,judgment
+4367208330,Pressure,clip_moments,1,medium,judgment
+4367208330,Pressure,trend_theme,0,medium,judgment
+4367208330,Pressure,borrowed_ip,0,medium,judgment
+4367208330,Pressure,follow_on,1,medium,judgment
+4367208330,Pressure,horror_tension,1,medium,judgment
+4367208330,Pressure,live_seasonal_event,1,high,rule on Roblox API field or official text
+4367208330,Pressure,limited_items,1,low,judgment
+4367208330,Pressure,redeem_codes,0,high,rule on Roblox API field or official text
+4367208330,Pressure,season_pass,0,medium,judgment
+4367208330,Pressure,paid_power,1,low,judgment
+4367208330,Pressure,cosmetic_led,1,medium,"judgment, supported by official text 'Skin'"
+4367208330,Pressure,paid_disruption,1,high,"judgment, supported by official text 'Admin Pass'"
+5422546686,Horse Life,persistent_power,1,medium,judgment
+5422546686,Horse Life,offline_progress,0,medium,judgment
+5422546686,Horse Life,idle_income,0,medium,judgment
+5422546686,Horse Life,rebirth,0,medium,judgment
+5422546686,Horse Life,number_growth,0,medium,judgment
+5422546686,Horse Life,collection_chase,1,high,"judgment, supported by official text 'rare'"
+5422546686,Horse Life,item_variants,1,high,"judgment, supported by official text 'trait'"
+5422546686,Horse Life,long_endgame,1,low,judgment
+5422546686,Horse Life,random_rewards,1,medium,judgment
+5422546686,Horse Life,short_rounds,0,medium,judgment
+5422546686,Horse Life,fail_restart_run,0,medium,judgment
+5422546686,Horse Life,pvp,0,medium,judgment
+5422546686,Horse Life,steal_or_loss,0,medium,judgment
+5422546686,Horse Life,coop_need,0,medium,judgment
+5422546686,Horse Life,chase_threat,0,medium,judgment
+5422546686,Horse Life,skill_mastery,0,medium,judgment
+5422546686,Horse Life,open_roleplay,1,medium,"judgment, supported by official text 'Roleplay'"
+5422546686,Horse Life,creative_expression,1,high,"judgment, supported by official text 'build your dream'"
+5422546686,Horse Life,trading,1,medium,judgment
+5422546686,Horse Life,show_off,1,medium,judgment
+5422546686,Horse Life,friend_group_play,0,medium,judgment
+5422546686,Horse Life,server_moments,1,low,judgment
+5422546686,Horse Life,small_server,0,high,rule on Roblox API field or official text
+5422546686,Horse Life,one_line_premise,1,low,judgment
+5422546686,Horse Life,fast_first_reward,1,low,judgment
+5422546686,Horse Life,one_input_core,0,medium,judgment
+5422546686,Horse Life,clip_moments,0,medium,judgment
+5422546686,Horse Life,trend_theme,0,medium,judgment
+5422546686,Horse Life,borrowed_ip,0,medium,judgment
+5422546686,Horse Life,follow_on,0,medium,judgment
+5422546686,Horse Life,horror_tension,0,medium,judgment
+5422546686,Horse Life,live_seasonal_event,1,high,rule on Roblox API field or official text
+5422546686,Horse Life,limited_items,1,high,"judgment, supported by official text 'Limited'"
+5422546686,Horse Life,redeem_codes,0,high,rule on Roblox API field or official text
+5422546686,Horse Life,season_pass,1,high,official product list: Alien Premium Track product
+5422546686,Horse Life,paid_power,1,high,official product list: 2x Daily Rewards and slot products
+5422546686,Horse Life,cosmetic_led,,,unknown; left blank
+5422546686,Horse Life,paid_disruption,,,unknown; left blank

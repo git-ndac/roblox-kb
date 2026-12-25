@@ -1,0 +1,39 @@
+trait_id,label,n_games,n_tagged,n_success,of_success,n_comparison,of_comparison,share_success,share_comparison,gap,gap_2024_chart_games,gap_newer_games,gap_without_flagged_games,gap_bar_5k,gap_bar_20k,gap_dropping_low_confidence_yes,same_sign_in_all_checks
+creative_expression,Creative expression,8,65,6,35,2,30,0.171,0.067,0.105,0.138,0.062,0.095,0.041,0.125,0.105,True
+skill_mastery,Skill mastery,23,65,14,35,9,30,0.4,0.3,0.1,0.099,0.098,0.119,0.241,0.075,0.148,True
+coop_need,Co-op need,14,65,9,35,5,30,0.257,0.167,0.09,-0.039,0.241,0.124,-0.034,-0.025,0.114,False
+open_roleplay,Open roleplay,7,65,5,35,2,30,0.143,0.067,0.076,0.033,0.125,0.062,0.089,0.02,0.052,True
+friend_group_play,Friend-group play,33,65,19,35,14,30,0.543,0.467,0.076,0.016,0.143,0.146,0.117,0.02,0.152,True
+limited_items,Limited-time items,50,65,28,35,22,30,0.8,0.733,0.067,0.049,0.089,0.041,0.011,0.115,0.133,True
+horror_tension,Horror or tension,13,65,8,35,5,30,0.229,0.167,0.062,0.023,0.107,0.091,0.084,0.0,0.105,False
+server_moments,Server-wide moments,28,65,16,35,12,30,0.457,0.4,0.057,0.089,0.018,0.019,0.074,0.21,0.081,True
+clip_moments,Clip-friendly moments,43,65,24,35,19,30,0.686,0.633,0.052,-0.036,0.161,0.109,0.203,0.095,-0.01,False
+chase_threat,Chase or looming threat,19,65,11,35,8,30,0.314,0.267,0.048,-0.049,0.161,0.056,0.221,0.11,-0.01,False
+fast_first_reward,First reward under a minute,49,65,27,35,22,30,0.771,0.733,0.038,0.155,-0.098,0.009,-0.012,0.14,0.076,False
+collection_chase,Collection chase,40,65,22,35,18,30,0.629,0.6,0.029,0.026,0.036,-0.019,-0.216,0.105,0.043,False
+live_seasonal_event,Seasonal event live at snapshot,31,65,17,35,14,30,0.486,0.467,0.019,0.089,-0.062,0.017,0.071,-0.06,0.019,False
+one_input_core,One-input core action,31,65,17,35,14,30,0.486,0.467,0.019,0.234,-0.223,-0.015,-0.069,0.07,0.076,False
+one_line_premise,One-line premise,46,65,25,35,21,30,0.714,0.7,0.014,0.016,0.018,-0.023,0.061,-0.045,0.029,False
+item_variants,Item variants or mutations,22,65,12,35,10,30,0.343,0.333,0.01,0.013,0.009,-0.043,-0.133,0.035,-0.01,False
+cosmetic_led,Cosmetic-led monetization,29,64,16,35,13,29,0.457,0.448,0.009,-0.021,0.027,0.003,0.15,0.175,-0.002,False
+fail_restart_run,Fail-and-restart run,11,65,6,35,5,30,0.171,0.167,0.005,-0.03,0.045,0.027,0.109,-0.08,0.014,False
+long_endgame,Long endgame,26,65,14,35,12,30,0.4,0.4,0.0,-0.079,0.089,-0.045,-0.113,-0.065,0.148,False
+trading,Player trading,28,65,15,35,13,30,0.429,0.433,-0.005,-0.007,0.0,-0.046,-0.067,-0.05,0.019,False
+paid_disruption,Paid disruption,8,62,4,34,4,28,0.118,0.143,-0.025,0.039,-0.097,-0.01,-0.118,-0.082,0.082,False
+offline_progress,Offline progress,14,65,7,35,7,30,0.2,0.233,-0.033,0.105,-0.188,-0.072,-0.104,0.04,-0.081,False
+random_rewards,Random rewards,42,65,22,35,20,30,0.629,0.667,-0.038,-0.036,-0.036,-0.086,-0.03,-0.01,-0.033,True
+season_pass,Season or battle pass,24,61,12,32,12,29,0.375,0.414,-0.039,-0.069,0.0,-0.057,-0.01,-0.03,-0.195,False
+short_rounds,Short rounds,18,65,9,35,9,30,0.257,0.3,-0.043,-0.059,-0.027,-0.042,0.057,0.005,0.029,False
+steal_or_loss,Stealing or loss stakes,11,65,5,35,6,30,0.143,0.2,-0.057,-0.188,0.098,-0.039,0.039,-0.08,-0.019,False
+show_off,Visible show-off,50,65,26,35,24,30,0.743,0.8,-0.057,0.039,-0.17,-0.09,-0.13,0.115,0.148,False
+trend_theme,Meme or trend theme,13,65,6,35,7,30,0.171,0.233,-0.062,0.043,-0.179,-0.04,0.014,-0.13,-0.076,False
+follow_on,Follow-on formula,25,65,12,35,13,30,0.343,0.433,-0.09,-0.102,-0.071,-0.078,-0.206,0.025,-0.148,False
+persistent_power,Persistent power progress,40,65,20,35,20,30,0.571,0.667,-0.095,-0.036,-0.161,-0.118,-0.146,-0.09,-0.005,True
+small_server,Small servers (8 or fewer),16,65,7,35,9,30,0.2,0.3,-0.1,-0.072,-0.125,-0.106,-0.129,-0.01,-0.1,True
+pvp,Player versus player,29,65,14,35,15,30,0.4,0.5,-0.1,-0.132,-0.062,-0.081,0.026,-0.01,-0.119,False
+idle_income,Idle income,16,65,7,35,9,30,0.2,0.3,-0.1,-0.02,-0.188,-0.139,-0.129,-0.01,-0.024,True
+borrowed_ip,Borrowed or licensed IP feel,20,65,9,35,11,30,0.257,0.367,-0.11,-0.069,-0.161,-0.076,-0.108,-0.11,-0.129,True
+paid_power,Paid power or multipliers,50,65,25,35,25,30,0.714,0.833,-0.119,-0.171,-0.054,-0.124,-0.13,-0.21,-0.143,True
+number_growth,Constant number growth,28,65,13,35,15,30,0.371,0.5,-0.129,-0.112,-0.143,-0.145,-0.278,-0.115,-0.181,True
+redeem_codes,Redeem codes,10,65,3,35,7,30,0.086,0.233,-0.148,-0.145,-0.152,-0.169,-0.124,-0.185,-0.148,True
+rebirth,Rebirth or prestige,15,65,5,35,10,30,0.143,0.333,-0.19,-0.072,-0.321,-0.204,-0.222,-0.05,-0.181,True

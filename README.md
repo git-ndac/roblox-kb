@@ -2,8 +2,25 @@
 
 Research notes on designing, building, and growing Roblox games, aimed at a solo developer working with Claude Code.
 
-**Status:** research in progress. Folders appear here as each section is finished.
+**Status:** first full version, researched 25 December 2026.
 
+## Start here
+1. **[Game concepts](game-concepts.md):** five small ideas to react to.
+2. **[Genre selection guide](02-genres-and-case-studies/genre-selection-guide.md):** how to choose, and when to stop.
+3. **[Solo design process](01-design-and-loops/solo-design-process.md):** prototype, playtest, decide.
+4. **[Claude Code workflow](04-engineering-and-tools/claude-code-workflow.md):** connect Claude Code to Studio and catch its mistakes.
+5. **[Agent workflows](07-agent-workflows/README.md):** which agents to use, and how many.
+
+Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](04-engineering-and-tools/networking-and-security.md) before you store progress or sell anything, and the [launch checklist](05-monetization-and-growth/launch-checklist-and-live-ops.md) before you publish.
+
+## What matters most
+- **New games reach age-checked players 16+ and trusted friends first.** Under-16s need extra verification, a fee or subscription, and an [evaluation](05-monetization-and-growth/policy-and-safety.md).
+- **No feature list makes a hit.** Across 65 games, [no trait separated lasting hits from faded ones](06-analytics-and-success-traits/README.md).
+- **The first minutes and return visits count most.** Early exits hurt your place in [Home recommendations](05-monetization-and-growth/discovery-and-store-page.md).
+- **Build for cheap Android phones.** They are [most of a typical game's players](04-engineering-and-tools/performance-low-end-mobile.md).
+- **Have one agent write code.** Use others for research, review and testing.
+
+## Sections
 | Folder | Covers |
 |---|---|
 | [01-design-and-loops](01-design-and-loops/README.md) | Core loops, progression, economy, onboarding, retention, scoping |
@@ -11,7 +28,12 @@ Research notes on designing, building, and growing Roblox games, aimed at a solo
 | [03-art-and-ui](03-art-and-ui/README.md) | Art styles, asset pipeline, lighting, UI, game feel, audio |
 | [04-engineering-and-tools](04-engineering-and-tools/README.md) | Architecture, data saving, security, performance, GitHub catalogue |
 | [05-monetization-and-growth](05-monetization-and-growth/README.md) | Fees, discovery, analytics, live ops, policy, launch checklist |
-| `06-analytics-and-success-traits` | Cross-game dataset and the map of success traits |
+| [06-analytics-and-success-traits](06-analytics-and-success-traits/README.md) | Cross-game dataset and the map of success traits |
 | [07-agent-workflows](07-agent-workflows/README.md) | Agent roles, how many to run, workflow by phase, templates |
+
+## How far to trust it
+- Many non-GitHub pages couldn't be opened during research. Claims read only in search results are marked "search snippet only" or †. Open the source before relying on one.
+- Nothing was run in Roblox Studio. Code samples, setup steps and agent templates are untested there.
+- Fees, policies and tools change often. Check the date on a page, then the live Roblox docs.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for sourcing and format rules.

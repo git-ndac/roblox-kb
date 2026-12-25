@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roblox trait web</title>
+<meta name="claude:search" content="Interactive map of 38 Roblox game traits and 9 outcomes, tagged across 65 games. Pick a trait to see what it appears with, what it may lead to, how common it is in lasting hits and faded games, and which games have it. Pick a game to light up its traits. Also known as a trait network or success factor graph.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--soft:light-dark(#5c5c5c,#adadad);--plane:light-dark(#f0f0ec,#262625);--chip:light-dark(#fff,#363634);--line:light-dark(#cfcfc9,#4c4c49);--hit:light-dark(#257de0,#338ced);--fade:light-dark(#f47230,#e76624);--why:light-dark(#00b894,#00a888)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+main,header{max-width:1280px;margin:auto;padding:24px max(16px,3vw)}
+header{padding-bottom:0}h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:700;margin:0 0 12px;max-width:30ch}
+header p{max-width:68ch;margin:0}h2{font-size:26px;line-height:1.15;margin:48px 0 8px}h3{font-size:16px;font-weight:700;margin:0 0 8px}
+.tools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:end;margin-bottom:16px}
+.tools label{font-size:14px;color:var(--soft)}select,button.b{display:block;font:inherit;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px;max-width:min(320px,88vw)}
+.tools .k{display:flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);cursor:pointer}.k input{width:20px;height:20px;accent-color:var(--ink)}.k svg{flex:none}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:20px;align-items:start}
+#map{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#map>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.r{background:var(--plane);border-radius:14px;padding:14px 14px 18px}.r>div{display:flex;flex-wrap:wrap;gap:12px 10px}
+.r.w{grid-column:span 2}.r.any{grid-column:1/-1}.r.out{background:none;border:2px solid var(--line);grid-column:1/-1}
+.n{position:relative;z-index:2;font:500 14px/1.2 Rubik,system-ui,sans-serif;color:var(--ink);background:var(--chip);border:1.5px solid var(--line);border-radius:22px;min-height:44px;padding:6px 13px;cursor:pointer;text-align:left}
+.n:hover{border-color:var(--ink)}.n.near{border-color:var(--ink)}.n.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.dim .n:not(.near,.on){opacity:.6}
+:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+path{fill:none}.e{stroke:var(--soft);stroke-width:1;opacity:.3}.dim .e{opacity:.14}
+.e.a{opacity:1;stroke:var(--hit)}.e.m.a{stroke:var(--why);stroke-width:2.5;stroke-dasharray:7 5}
+#info{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border:2px solid var(--ink);border-radius:14px;padding:18px;background:var(--bg)}
+#info h2{margin:0 0 6px;font-size:24px}#info h3{margin:18px 0 6px}#info p{margin:0 0 10px}#info ul{list-style:none;margin:0;padding:0}#info li{padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+#info li button{font:500 15px/1.3 Rubik,system-ui,sans-serif;background:none;border:0;color:var(--ink);padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-align:left}
+small,.s{font-size:13px;color:var(--soft)}.s{display:block}
+.bar{display:grid;grid-template-columns:92px minmax(0,1fr) 66px;gap:8px;align-items:center;font-size:14px;margin:4px 0}.bar i{display:block;height:12px;border-radius:0 4px 4px 0}.bar b{font-weight:500;text-align:right}
+.h{background:var(--hit)}.f{background:var(--fade)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.all{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.t{border-top:1px solid var(--line);padding:9px 0}.t button{font:500 15px Rubik,system-ui,sans-serif;background:none;border:0;padding:4px 0;color:var(--ink);cursor:pointer;text-align:left}.t button:hover{text-decoration:underline}
+.lim{max-width:75ch;padding-left:20px}.lim li{margin:8px 0}a{color:inherit}
+@media(max-width:980px){.app{grid-template-columns:minmax(0,1fr)}#info{top:auto;bottom:0;max-height:36vh;z-index:5;border-radius:14px 14px 0 0}#map{grid-template-columns:repeat(2,minmax(0,1fr))}.r.w{grid-column:1/-1}}
+@media(max-width:560px){#map{gap:14px}#map,.all{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>No single trait separates lasting hits from faded games</h1>
+<p>We checked 38 traits across 65 Roblox games: 35 that still hold 10,000+ players and 30 that faded or stayed smaller. The biggest gap is 19 points, and randomly shuffled labels usually give 25. Use this map to see how traits fit together and what to test, not as a recipe.</p></header>
+<main>
+<div class="tools">
+<label for="pt">Find a trait<select id="pt"></select></label>
+<label for="pg">Light up a game<select id="pg"></select></label>
+<label class="k" for="c1"><input type="checkbox" id="c1" checked><svg width="34" height="10"><path d="M0 5H34" style="stroke:var(--hit);stroke-width:4"/></svg>Appear together</label>
+<label class="k" for="c2"><input type="checkbox" id="c2" checked><svg width="34" height="10"><path d="M0 5H34" style="stroke:var(--why);stroke-width:2.5;stroke-dasharray:7 5"/></svg>May lead to</label>
+<button class="b" id="clr" type="button">Clear</button></div>
+<div class="app"><div id="map"></div><section id="info" aria-live="polite" tabindex="-1"></section></div>
+<h2>Every trait, hits against faded games</h2>
+<p><span class="dot h"></span>Lasting hits &nbsp; <span class="dot f"></span>Faded or smaller. Sorted by how far each leans towards hits. All of these gaps are within what chance produces.</p>
+<div class="all" id="all"></div>
+<h2>What this can't tell you</h2>
+<ul class="lim"><li>Nearly every game here was popular at some point, so it can't show what gets a new game noticed.</li>
+<li>Most tags are one AI researcher's judgement from public descriptions, without playing the games. 31% of the "yes" tags are low confidence.</li>
+<li>"Appear together" links are computed from the 65 games. "May lead to" links are reasoning: only 6 of 70 are high confidence, and those come from Roblox's own discovery docs.</li>
+<li>A modest real effect could be missed with this few games. Quality, timing, marketing and luck aren't measured.</li></ul>
+<p class="s">Player counts are the median of daily averages, 6 October to 23 December 2026, from the public roblox-trend-tracker repository on GitHub.</p>
+</main>
+<script>
+{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),link=s=>esc(s).replace(/https:\/\/[^\s;)&]+/g,u=>`<a href="${u}">source</a>`);
+const N=Object.fromEntries(D.nodes.map(n=>[n.id,n])),pc=(a,b)=>Math.round(100*a/b);
+const R=[['collection_economy','Collection economy'],['idle_plot','Idle plot'],['scare_run','Scare run'],['skill_arena','Skill arena'],['social_stage','Social stage'],[null,'Fits anywhere']];
+const chip=n=>`<button class="n" type="button" data-id="${n.id}">${esc(n.label)}</button>`;
+$('map').innerHTML='<svg aria-hidden="true"></svg>'+R.map(([c,t])=>`<div class="r ${c=='social_stage'?'w':c?'':'any'}"><h3>${t}</h3><div>${D.nodes.filter(n=>n.kind=='trait'&&n.cluster==c).map(chip).join('')}</div></div>`).join('')+`<div class="r out"><h3>Outcomes these may lead to</h3><div>${D.nodes.filter(n=>n.kind=='outcome').map(chip).join('')}</div></div>`;
+const svg=$('map').querySelector('svg'),B={};document.querySelectorAll('.n').forEach(b=>B[b.dataset.id]=b);
+const by=(a,b)=>a.label.localeCompare(b.label);
+$('pt').innerHTML='<option value="">Choose…</option>'+[...D.nodes].sort(by).map(n=>`<option value="${n.id}">${esc(n.label)}</option>`).join('');
+$('pg').innerHTML='<option value="">Choose…</option>'+D.games.map((g,i)=>[g,i]).sort((a,b)=>a[0].n.localeCompare(b[0].n)).map(([g,i])=>`<option value="${i}">${esc(g.n)}</option>`).join('');
+let sel={t:'coop_need'};
+const shown=e=>e.type=='mechanism'?$('c2').checked:$('c1').checked;
+function draw(){
+ const o=$('map').getBoundingClientRect(),P={};
+ for(const k in B){const r=B[k].getBoundingClientRect();P[k]=[r.left-o.left+r.width/2,r.top-o.top+r.height/2]}
+ const G=sel.g!=null?new Set(D.games[sel.g].t):null;
+ const act=e=>sel.t?(e.source==sel.t||e.target==sel.t):G?(e.type!='mechanism'&&G.has(e.source)&&G.has(e.target)):false;
+ const L=D.edges.filter(shown).sort((a,b)=>act(a)-act(b));
+ svg.innerHTML=L.map(e=>{const[x,y]=P[e.source],[u,v]=P[e.target],a=act(e),mx=(x+u)/2+(v-y)*.12,my=(y+v)/2-(u-x)*.12;
+  return`<path class="e ${e.type=='mechanism'?'m':''} ${a?'a':''}" d="M${x} ${y}Q${mx} ${my} ${u} ${v}" ${a&&e.type!='mechanism'?`style="stroke-width:${1+e.weight*6}"`:''}/>`}).join('');
+ const near=new Set(G||[]);if(sel.t)L.filter(act).forEach(e=>{near.add(e.source);near.add(e.target)});
+ for(const k in B){B[k].classList.toggle('on',k==sel.t);B[k].classList.toggle('near',near.has(k)&&k!=sel.t);B[k].setAttribute('aria-pressed',k==sel.t)}
+ $('map').classList.toggle('dim',!!(sel.t||G));
+}
+const bars=n=>`<div class="bar"><span>Hits</span><span><i class="h" style="width:${pc(n.n_success,n.of_success)}%"></i></span><b>${n.n_success} of ${n.of_success}</b></div><div class="bar"><span>Faded</span><span><i class="f" style="width:${pc(n.n_comparison,n.of_comparison)}%"></i></span><b>${n.n_comparison} of ${n.of_comparison}</b></div>`;
+const go=i=>`<button type="button" data-go="${i}">${esc(N[i].label)}</button>`;
+const gl=g=>`<li><span class="dot ${g.s?'h':'f'}"></span>${esc(g.n)} <small>${g.s?'hit':'faded or smaller'}, about ${g.c.toLocaleString()} players</small></li>`;
+const why=(e,o)=>`<li>${go(o)}<span class="s">${e.sign=='-'?'Works against it. ':e.sign=='0'?'No clear effect. ':''}${link(e.evidence)} (${esc(e.confidence)} confidence)</span></li>`;
+const sect=(h,a)=>a.length?`<h3>${h}</h3><ul>${a.join('')}</ul>`:'';
+function info(){
+ let h;
+ if(sel.t){const n=N[sel.t],E=D.edges.filter(e=>e.source==n.id||e.target==n.id),co=E.filter(e=>e.type!='mechanism').sort((a,b)=>b.weight-a.weight),me=E.filter(e=>e.type=='mechanism');
+  const gs=D.games.filter(g=>g.t.includes(n.id)).sort((a,b)=>b.c-a.c);
+  h=`<h2>${esc(n.label)}</h2><p>${esc(n.definition)}.</p>`+(n.kind=='trait'?bars(n):'')
+  +sect('May lead to',me.filter(e=>e.source==n.id).map(e=>why(e,e.target)))+sect('May be helped or hurt by',me.filter(e=>e.target==n.id).map(e=>why(e,e.source)))
+  +sect('Often appears with',co.map(e=>{const o=e.source==n.id?e.target:e.source,m=e.evidence.match(/Together in (\d+)/),k=e.evidence.match(/(\d+) of those/);return`<li>${go(o)}<span class="s">Together in ${m[1]} games, ${k[1]} of them hits</span></li>`}))
+  +sect('Games with it',gs.map(gl));
+ }else if(sel.g!=null){const g=D.games[sel.g];h=`<h2>${esc(g.n)}</h2><p>${esc(g.k)}, created ${esc(g.d)}. ${g.s?'Counted as a lasting hit':'Counted as faded or smaller'}, with about ${g.c.toLocaleString()} players on a typical day.</p><h3>Its traits</h3><ul>${g.t.map(t=>`<li>${go(t)}</li>`).join('')}</ul>`}
+ else h='<h2>Pick a trait</h2><p>Choose any trait or outcome on the map to see what it connects to and which games have it.</p>';
+ $('info').innerHTML=h;$('info').scrollTop=0;
+}
+function set(s){sel=s;$('pt').value=s.t||'';$('pg').value=s.g??'';info();draw()}
+$('map').addEventListener('click',e=>{const b=e.target.closest('.n');if(b)set(b.dataset.id==sel.t?{}:{t:b.dataset.id})});
+$('info').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){set({t:b.dataset.go});$('info').focus({preventScroll:true})}});
+$('all').innerHTML=D.nodes.filter(n=>n.kind=='trait').sort((a,b)=>b.gap-a.gap).map(n=>`<div class="t"><button type="button" data-go="${n.id}">${esc(n.label)}</button>${bars(n)}</div>`).join('');
+$('all').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){set({t:b.dataset.go});$('map').scrollIntoView({block:'start'})}});
+$('pt').onchange=e=>set(e.target.value?{t:e.target.value}:{});$('pg').onchange=e=>set(e.target.value!==''?{g:+e.target.value}:{});
+$('c1').onchange=$('c2').onchange=draw;$('clr').onclick=()=>set({});
+set(sel);const ro=new ResizeObserver(draw);ro.observe($('map'));document.fonts?.ready.then(draw);
+}
+</script></body></html>

@@ -1,0 +1,38 @@
+universe_id,trait_id,new_value,evidence
+1451439645,season_pass,1,Battlepass named in pass or product list
+1526814825,season_pass,1,Battlepass named in pass or product list
+1526814825,random_rewards,1,Elite Crate and Holiday Crate products
+5265857965,season_pass,1,Season Pass named in pass or product list
+7028566528,season_pass,1,Season Pass named in pass or product list
+7219654364,season_pass,1,Battlepass Skip products
+7332711118,season_pass,1,Christmas Pass named in pass or product list
+10004244222,season_pass,1,Battle Pass Premium product
+10004244222,trading,1,Trade Token Pack products
+10004244222,rebirth,1,Skip Rebirth products
+10004244222,offline_progress,1,Offline named in product list
+9584852943,trading,1,Premium Trade Booth product
+9363735110,trading,1,Trade Token products
+9363735110,rebirth,1,Skip Rebirth product
+9363735110,steal_or_loss,1,Steal and Steal Celestial products
+10035204815,rebirth,1,Rebirth tier products
+10035204815,offline_progress,1,x10 Offline Cash product
+10144280947,offline_progress,1,Offline named in product list
+10766972131,offline_progress,1,2x Offline Earnings product
+10765288803,offline_progress,1,Double Offline Reward product
+10765288803,paid_power,1,2x to 1024x Speed and Pickaxe tier products
+10765288803,cosmetic_led,0,product list is mostly speed and pickaxe tiers
+10765288803,paid_disruption,0,none seen in product list
+10148749921,paid_power,1,Gun and Run Fast Cola products
+10148749921,paid_disruption,1,Jumpscare ALL product
+10148749921,cosmetic_led,0,product list is mostly consumables and revives
+6765805766,paid_power,1,weapon kits and stock skips sold
+6765805766,cosmetic_led,0,product list is mostly cash and weapons
+9186719164,paid_power,1,2x Exp and 2x Luck Drop products
+9186719164,cosmetic_led,0,product list is mostly boosts rerolls and characters
+9186719164,item_variants,1,Trait Reroll products
+1782832995,item_variants,1,Trait named in pass list
+5422546686,paid_power,1,2x Daily Rewards and slot products
+5422546686,season_pass,1,Alien Premium Track product
+6035872082,season_pass,1,Season Pass Level products
+3990106548,random_rewards,1,Spin and Crate products
+9384605736,paid_disruption,0,admin commands come with owning a private server and only affect that server
