@@ -236,7 +236,7 @@ Then do by hand: two clients, rejoin after earning something (in the dev game), 
 
 ## Gaps
 - DevForum, create.roblox.com and Roblox's newsroom could not be opened from here. Setup steps come from the docs' GitHub source instead.
-- "Headless Studio" (running Studio without a window) is mentioned by a [community tool][jestcli] as Early Access. We found no Roblox page on it.
+- "Headless Studio" (running Studio without a window) is mentioned by a [community tool][jestcli] as Early Access. We found no Roblox page on it. Roblox does document [running a script in Studio from the command line](https://github.com/Roblox/creator-docs/blob/main/content/en-us/studio/cli.md) and saving its output, with `--task RunScript --quitAfterExecution`. The page doesn't say that it runs without a window.
 
 ## Sources
 [Studio MCP][mcp] · [Open Cloud via MCP][opencloud] · [Claude plugin][plugin] · [Coding-harness guide][harness] · [File-based workflows][workflows] · [Rojo in Roblox docs][rojo] · [Script Sync][scriptsync] · [Boneheads][boneheads] · [OpenGameEval][ogeval]

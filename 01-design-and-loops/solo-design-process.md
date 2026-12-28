@@ -63,6 +63,8 @@ Pick one main and one supporting target. When a test fails, ask which link broke
 ## Step 3: prototype
 **Official:** prototypes should be [fast and test part of a feature, not all of it](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/game-design/prototyping.md). Paper suits economies, rules and UI; Studio suits movement, timing and feel. Roblox warns that paper can give false positives.
 
+The time boxes below suit a single idea. If you are testing several, use the stricter limits in the [release funnel](../08-release-strategy/README.md#the-recommended-funnel).
+
 | Stage | Question | Include | Exclude | Suggested box |
 |---|---|---|---|---|
 | Toy | Is the verb worth repeating? | One verb, one object, sound, grey boxes | Currency, saves, menus | 1-3 days each |

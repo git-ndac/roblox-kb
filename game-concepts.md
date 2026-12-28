@@ -24,7 +24,7 @@ All aim to work with one player and be better with two to four, suit a 16+ first
 - **First version:** one boat, one depth, four creatures each with one clear tell. Solo, you are the bait and a simple winch bot pulls when you signal.
 - **Biggest unknown:** whether the person on deck has enough to do.
 - **Stop if:** testers only want to play one of the two roles.
-- **Nearest games found:** many fishing games, none with a player as bait.
+- **Nearest games found:** many fishing games. *BE A FISH BAIT!* also has you "become the bait", inside a training and collecting game, at about 37 players a day in late December. No game was found where a crew fishes with a friend. *(Corrected 28 December: this said no game had a player as bait.)*
 
 ### 3. Snowball
 **Pitch:** roll downhill, grow huge, swallow the village.
@@ -50,7 +50,7 @@ All aim to work with one player and be better with two to four, suit a 16+ first
 
 | Idea | Pitch | Why it is lower |
 |---|---|---|
-| Storm Chasers | Drive in, film the tornado, get out | Tornado games already exist; vehicles and a map are heavy work |
+| Storm Chasers | Drive in, film the tornado, get out | Close to *Chase a Storm!* (crews of four, truck upgrades; 8,109 players on its best day, 1,116 on 23 December), *Twisted* and *Helicity*. Vehicles and a map are heavy work. See the [worked brief](01-design-and-loops/examples/storm-chasing-brief.md) for ways to differ |
 | Don't Wake the Giant | Climb a sleeping giant and steal from its pockets | Several "don't wake them" games already |
 | Runaway Food Truck | Cook in a truck rolling downhill | Two hard systems at once |
 | Living Exhibit | Pose as a museum statue while the guard passes | Close to prop hunt; weak when alone |

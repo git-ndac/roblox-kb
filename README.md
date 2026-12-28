@@ -2,7 +2,7 @@
 
 Research notes on designing, building, and growing Roblox games, aimed at a solo developer working with Claude Code.
 
-**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps and colour guidance added 28 December.
+**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps, colour guidance, reference library, worked brief and lookup skill added 28 December.
 
 ## Start here
 1. **[Game concepts](game-concepts.md):** 24 ideas, ranked and checked against existing games.
@@ -11,6 +11,9 @@ Research notes on designing, building, and growing Roblox games, aimed at a solo
 4. **[Solo design process](01-design-and-loops/solo-design-process.md):** prototype, playtest, decide.
 5. **[Claude Code workflow](04-engineering-and-tools/claude-code-workflow.md):** connect Claude Code to Studio and catch its mistakes.
 6. **[Agent workflows](07-agent-workflows/README.md):** which agents to use, and how many.
+7. **[Connect it to your game](07-agent-workflows/using-this-knowledge-base.md):** let Claude Code look things up here while you build.
+
+Worked example: the [storm-chasing brief](01-design-and-loops/examples/storm-chasing-brief.md).
 
 Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](04-engineering-and-tools/networking-and-security.md) before you store progress or sell anything, and the [launch checklist](05-monetization-and-growth/launch-checklist-and-live-ops.md) before you publish.
 
@@ -26,12 +29,13 @@ Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](
 |---|---|
 | [01-design-and-loops](01-design-and-loops/README.md) | Core loops, progression, economy, onboarding, retention, scoping |
 | [02-genres-and-case-studies](02-genres-and-case-studies/README.md) | Genre map, hit-game breakdowns, trends, choosing a genre |
-| [03-art-and-ui](03-art-and-ui/README.md) | Art styles, asset pipeline, lighting, UI, game feel, audio |
+| [03-art-and-ui](03-art-and-ui/README.md) | Art styles, asset pipeline, lighting, colour, living maps, UI, game feel, audio |
 | [04-engineering-and-tools](04-engineering-and-tools/README.md) | Architecture, data saving, security, performance, GitHub catalogue |
 | [05-monetization-and-growth](05-monetization-and-growth/README.md) | Fees, discovery, analytics, live ops, policy, launch checklist |
 | [06-analytics-and-success-traits](06-analytics-and-success-traits/README.md) | Cross-game dataset and the map of success traits |
 | [07-agent-workflows](07-agent-workflows/README.md) | Agent roles, how many to run, workflow by phase, templates |
 | [08-release-strategy](08-release-strategy/README.md) | Many small games or one full game, with tracker data and a test funnel |
+| [09-reference-library](09-reference-library/README.md) | 185 references from real games and samples: UI, art and effects, with build specs |
 
 ## How far to trust it
 - Many non-GitHub pages couldn't be opened during research. Claims read only in search results are marked "search snippet only" or †. Open the source before relying on one.

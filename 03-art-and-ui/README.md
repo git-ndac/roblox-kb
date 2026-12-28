@@ -15,6 +15,8 @@ How Roblox games look, feel and sound. Researched December 2026.
 | [color-and-attention.md](color-and-attention.md) | Guide players with colour, using Pixar's approach, across world, UI, effects and store page |
 | [code/](code/) | `AmbientMotion.client.luau` (sway and rustle) and `ColorRoles.luau` (shared colour meanings). Not yet run in Studio |
 
+For examples from real games, see the [reference library](../09-reference-library/README.md).
+
 **New project order:** catalogue → choosing → colour → lighting → pipeline → UI → feel → audio → living maps.
 
 ## Evidence notes

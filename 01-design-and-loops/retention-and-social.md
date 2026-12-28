@@ -71,7 +71,7 @@ You do not need complex multiplayer. Add in this order:
 | 5. Depend | Roles, co-op doors, teams | No: needs population |
 | 6. Exchange | Trading | Costly: scams, duplication bugs, policy, economy |
 
-**For a new solo game, stop at level 3 or 4.** Early servers are nearly empty, so anything at level 5 is untestable and unplayable.
+**For a new solo game, stop at level 3 or 4.** Early servers are nearly empty, so anything at level 5 is untestable and unplayable. Crew jobs are fine if one player can do everything alone and extra people only make it faster or funnier.
 
 **Server size:** players should meet without being told to. In a Nov 2026 snapshot the [top-300 median was 15 per server: 8 for simulation, 20 for survival, 25 for roleplay](https://github.com/blushneybusiness-glitch/roblox-game-design/blob/main/data/ANALYSIS.md) (**Measured**, secondary dataset). Small maps with 6-10 players are a sensible start for collecting games. Roblox warns that on [huge maps players may be spread too thin](https://github.com/Roblox/creator-docs/blob/main/content/en-us/get-started/strategies.md).
 

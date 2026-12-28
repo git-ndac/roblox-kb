@@ -35,6 +35,8 @@ The docs confirm the [reserved bottom-left and bottom-right zones and thumb reac
 | Centre | Brief prompts, results | Permanent elements |
 | Lower corners | Nothing | Everything |
 
+For a minimap, truck HUD, warnings or seat picker, see the [UI build specs](../09-reference-library/ui/ui-specs.md).
+
 Roblox's course suggests [objectives at the top, action in the centre and player state at the sides](https://github.com/Roblox/creator-docs/blob/main/content/en-us/tutorials/curriculums/user-interface-design/wireframe-your-layouts.md) (**Official**).
 
 ## Safe areas

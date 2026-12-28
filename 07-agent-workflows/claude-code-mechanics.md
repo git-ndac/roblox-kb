@@ -34,7 +34,7 @@ Setup of the main session, Rojo and Studio MCP is covered in [the Claude Code wo
 - **Limits:** 64 at once, or 32 on machines with 4 GB of memory or less. Up to three layers of nesting. Omit `Agent` from `tools` to stop an agent spawning others.
 
 ## Skills
-Move Roblox-specific procedures out of CLAUDE.md into skills. The docs advise keeping CLAUDE.md [under 200 lines](https://code.claude.com/docs/en/costs), because skills load only when needed. For actions with side effects, set [`disable-model-invocation: true`](https://code.claude.com/docs/en/skills) so only you can start them. Name a skill in an agent's `skills` field to load it at startup.
+Move Roblox-specific procedures out of CLAUDE.md into skills. The docs advise keeping CLAUDE.md [under 200 lines](https://code.claude.com/docs/en/costs), because a skill's full text loads only when needed. Its name and description always load. For actions with side effects, set [`disable-model-invocation: true`](https://code.claude.com/docs/en/skills) so only you can start them. Name a skill in an agent's `skills` field to load it at startup.
 
 Good first skills: remote validation, save-data changes, UI style, adding an item, economy simulation.
 

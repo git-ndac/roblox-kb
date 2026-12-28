@@ -128,7 +128,7 @@
 | [evaera/roblox-lua-promise](https://github.com/evaera/roblox-lua-promise) | Promises | MIT | 2023-10-15 (v4.0.0-rc.3) | No | Caution: quiet; `task` and `pcall` are often enough |
 | [Swordphin/raycastHitboxRbxl](https://github.com/Swordphin/raycastHitboxRbxl) | Melee hitboxes | MIT | 2021-09-21 | No | Caution: old |
 | [1ForeverHD/ZonePlus](https://github.com/1ForeverHD/ZonePlus) | Detects players entering areas | MIT | 2024-02-02 (v3.2.0) | No | Caution: quiet |
-| [ryanlua/satchel](https://github.com/ryanlua/satchel) | Backpack replacement; README says v1 is unmaintained and points to Purse | MPL-2.0 | 2026-12-12 (v1.4.1) | No | No |
+| [ryanlua/satchel](https://github.com/ryanlua/satchel) | Backpack replacement; README says v1 is unmaintained and points to Purse. Follow the author's own link: unlicensed look-alikes use that name | MPL-2.0 | 2026-12-12 (v1.4.1) | No | No |
 | [Epix-Incorporated/Adonis](https://github.com/Epix-Incorporated/Adonis) | Admin system | MIT | 2026-12-12 (v287) | No | When needed |
 | [nanoblox/hd-admin](https://github.com/nanoblox/hd-admin) | Admin system | Custom, source-available | 2026-09-24 | No | Caution: read the licence |
 | [daily3014/rbx-cryptography](https://github.com/daily3014/rbx-cryptography) | Cryptography functions | MIT | 2026-12-23 | Not checked | Rarely needed |

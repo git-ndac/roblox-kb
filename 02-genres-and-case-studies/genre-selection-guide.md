@@ -73,7 +73,7 @@ These are games that already found an audience, so matching the median is a good
 - **Continue** if D1 is 10% or more **and** the median session fits the loop.
 - **Fix** if D1 is about 7-10%. Allow two focused rounds, each aimed at the biggest drop-off.
 - **Stop** if D1 is still under about 7% after two rounds, or if people leave in the first three minutes and you can't see why.
-- **Hard limit:** six weeks from first prototype to decision.
+- **Time limits:** use the [release funnel](../08-release-strategy/README.md#the-recommended-funnel). Set your decision date before you publish.
 
 ## What to avoid first
 | Direction | Why not yet |

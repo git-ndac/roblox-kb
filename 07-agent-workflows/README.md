@@ -55,6 +55,7 @@ Split work by *what each worker needs to know*, not by job title. A designer, pr
 - [roblox-limits.md](roblox-limits.md): place files, shared Studio, what agents can and cannot verify
 - [failure-modes-and-costs.md](failure-modes-and-costs.md): common failures, fixes and sourced cost figures
 - [templates/](templates/README.md): agent files, guard hooks, handoff and definition of done (untested as a workflow)
+- [using-this-knowledge-base.md](using-this-knowledge-base.md): connect this repository to your game's sessions, with a 10-minute test
 
 ## Evidence strength
 

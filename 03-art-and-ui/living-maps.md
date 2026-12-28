@@ -148,4 +148,4 @@ Birds going quiet is the cheapest and probably the best cue here. It needs no gr
 - The budget table needs a real phone test.
 
 ## Related
-[Game feel and VFX](game-feel-and-vfx.md) · [Audio and licensing](audio-and-licensing.md) · [Lighting](lighting-and-atmosphere.md) · [Low-end mobile](../04-engineering-and-tools/performance-low-end-mobile.md)
+[Effect recipes](../09-reference-library/effects/effect-recipes.md) · [Game feel and VFX](game-feel-and-vfx.md) · [Audio and licensing](audio-and-licensing.md) · [Lighting](lighting-and-atmosphere.md) · [Low-end mobile](../04-engineering-and-tools/performance-low-end-mobile.md)
