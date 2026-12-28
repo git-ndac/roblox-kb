@@ -31,6 +31,11 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 | 18 | Sol's RNG | RNG collection | 36.1K | [sols-rng.md](sols-rng.md) |
 | 19 | Dead Rails | Survival adventure | 32.8K | [dead-rails.md](dead-rails.md) |
 | 20 | BedWars | Team PvP | 30.8K | [bedwars.md](bedwars.md) |
+| 21 | Creatures of Sonaria | Creature survival | 24.1K | [creatures-of-sonaria.md](creatures-of-sonaria.md) |
+| 22 | Anime Adventures | Gacha tower defense | 61.5K | [anime-adventures.md](anime-adventures.md) |
+| 23 | Tower Defense Simulator | Co-op tower defense | 19.7K | [tower-defense-simulator.md](tower-defense-simulator.md) |
+| 24 | Hypershot | Arcade shooter | 19.4K | [hypershot.md](hypershot.md) |
+| 25 | Piggy | Chapter horror escape | 17.8K | [piggy.md](piggy.md) |
 
 ## How these were captured
 1. Claude, driving the owner's Chrome while they watched, opened each game's store page once and one or two 2026 gameplay videos on YouTube.
