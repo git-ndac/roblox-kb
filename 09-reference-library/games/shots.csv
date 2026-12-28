@@ -80,3 +80,27 @@ img/grow-a-garden/01-hud.jpg,Grow a Garden,hud,ui,https://www.youtube.com/watch?
 img/grow-a-garden/05-world.jpg,Grow a Garden,world,art,https://www.youtube.com/watch?v=x5fI-wFP_Ck,25:00,2026-12-01,2026-12-27,Blocky crops with name labels and a Collect prompt; the garden as scenery
 img/grow-a-garden/06-first-minute.jpg,Grow a Garden,first-minute,ui,https://www.youtube.com/watch?v=x5fI-wFP_Ck,0:25,2026-12-01,2026-12-27,"Empty plot, 0 money, event mutation message; badge toast blurred"
 img/grow-a-garden/07-store.jpg,Grow a Garden,store,art,https://www.roblox.com/games/126884695634066,,,2026-12-27,"Store image: GROWS OFFLINE headline, giant chili plant, farmer avatar"
+img/dress-to-impress/01-hud.jpg,Dress To Impress,hud,ui,https://www.youtube.com/watch?v=xgKC8Pq3zn0,10:20,2026-07-19,2026-12-27,"Theme ribbon with round timer, currency pills, round pink buttons; names blurred"
+img/dress-to-impress/02-menu.jpg,Dress To Impress,menu,ui,https://www.youtube.com/watch?v=xgKC8Pq3zn0,2:00,2026-07-19,2026-12-27,Wardrobe panel with heart-shaped colour swatches and preview on the avatar; name blurred
+img/dress-to-impress/03-reward.jpg,Dress To Impress,reward,ui,https://www.youtube.com/watch?v=xgKC8Pq3zn0,5:00,2026-07-19,2026-12-27,Voting complete: winner with a crown title in a bright street set; name blurred
+img/dress-to-impress/04-colour.jpg,Dress To Impress,colour,ui,https://www.youtube.com/watch?v=xgKC8Pq3zn0,0:20,2026-07-19,2026-12-27,"Colour wheel with HEX field, recent and saved colours; name blurred"
+img/dress-to-impress/07-store.jpg,Dress To Impress,store,art,https://www.roblox.com/games/15101393044,,,2026-12-27,"Winter 26 update card: one outfit, icy palette"
+img/evade/01-hud.jpg,Evade,hud,ui,https://www.youtube.com/watch?v=1INaA0b5yYw,0:30,2026-08-14,2026-12-27,"Tiny HUD: intermission timer, health and currency, distance from Nextbot spawn, giant bedroom map"
+img/evade/02-emotes.jpg,Evade,emotes,ui,https://www.youtube.com/watch?v=1INaA0b5yYw,10:20,2026-08-14,2026-12-27,Emote ring of numbered pose previews around the player
+img/evade/03-downed.jpg,Evade,downed,ui,https://www.youtube.com/watch?v=1INaA0b5yYw,14:10,2026-08-14,2026-12-27,Downed state with red vignette and revive options; Nextbot faces blurred
+img/evade/04-danger.jpg,Evade,danger,fx,https://www.youtube.com/watch?v=1INaA0b5yYw,17:00,2026-08-14,2026-12-27,Red skull markers on the road; Nextbot faces blurred
+img/evade/07-store.jpg,Evade,store,art,https://www.roblox.com/games/9872472334,,,2026-12-27,"Store image: classic avatars in a pink spring scene, sigma-letter logo"
+img/sols-rng/01-hud.jpg,Sol's RNG,hud,fx,https://www.youtube.com/watch?v=DrAaoazbevY,27:30,2026-11-27,2026-12-27,"Aura effect (magic circle, beams, books) with Roll button and toggles; leaderboard and names blurred"
+img/sols-rng/02-menu.jpg,Sol's RNG,menu,ui,https://www.youtube.com/watch?v=DrAaoazbevY,5:00,2026-11-27,2026-12-27,Inventory with coloured keywords and a luck formula; leaderboards blurred
+img/sols-rng/03-collection.jpg,Sol's RNG,collection,ui,https://www.youtube.com/watch?v=DrAaoazbevY,21:40,2026-11-27,2026-12-27,Aura storage with progress count and first-roll history; leaderboard blurred
+img/sols-rng/04-effect.jpg,Sol's RNG,effect,fx,https://www.youtube.com/watch?v=DrAaoazbevY,10:00,2026-11-27,2026-12-27,Red full moon event biome; leaderboard and names blurred
+img/dead-rails/01-hud.jpg,Dead Rails,hud,ui,https://www.youtube.com/watch?v=yC5xUj0vFGE,1:00,2026-12-15,2026-12-27,"Mobile HUD with Western money font, text hotbar, context Run button; party code blurred"
+img/dead-rails/02-hotbar.jpg,Dead Rails,hotbar,ui,https://www.youtube.com/watch?v=yC5xUj0vFGE,15:00,2026-12-15,2026-12-27,"Selected slot outlined, context buttons change with held item; party code blurred"
+img/dead-rails/03-enemies.jpg,Dead Rails,enemies,fx,https://www.youtube.com/watch?v=yC5xUj0vFGE,6:40,2026-12-15,2026-12-27,Horde health bars and outlined carried body with label; party code blurred
+img/dead-rails/05-world.jpg,Dead Rails,world,art,https://www.youtube.com/watch?v=yC5xUj0vFGE,51:40,2026-12-15,2026-12-27,Dusk colour grade on the desert; party code blurred
+img/dead-rails/07-store.jpg,Dead Rails,store,art,https://www.roblox.com/games/116495829188952,,,2026-12-27,Silent Night Christmas event card
+img/bedwars/01-hud.jpg,BedWars,hud,ui,https://www.youtube.com/watch?v=X6aFnCCar8Q,0:30,2026-10,2026-12-27,"Match pill with timer, kills, team boxes; hotbar with held item name over health"
+img/bedwars/02-shops.jpg,BedWars,shops,ui,https://www.youtube.com/watch?v=X6aFnCCar8Q,18:20,2026-10,2026-12-27,Shopkeepers with large signs either side of the spawn exit
+img/bedwars/03-feed.jpg,BedWars,feed,ui,https://www.youtube.com/watch?v=X6aFnCCar8Q,13:20,2026-10,2026-12-27,Damage numbers and bed-destroyed icon card; names blurred
+img/bedwars/05-world.jpg,BedWars,world,art,https://www.youtube.com/watch?v=X6aFnCCar8Q,9:20,2026-10,2026-12-27,Team-colour blocks bridging under a painted sunset sky; name blurred
+img/bedwars/07-store.jpg,BedWars,store,art,https://www.roblox.com/games/6872265039,,,2026-12-27,Advent calendar card: the bed icon with a gift

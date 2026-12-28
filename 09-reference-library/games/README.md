@@ -26,6 +26,11 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 | 13 | Pet Simulator 99 | Collection simulator | 87K | [pet-simulator-99.md](pet-simulator-99.md) |
 | 14 | Forsaken | Asymmetric horror | 68.1K | [forsaken.md](forsaken.md) |
 | 15 | Grow a Garden | Farming tycoon | 57.8K | [grow-a-garden.md](grow-a-garden.md) |
+| 16 | Dress To Impress | Dress-up contest | 57.7K | [dress-to-impress.md](dress-to-impress.md) |
+| 17 | Evade | Chase survival | 60.6K | [evade.md](evade.md) |
+| 18 | Sol's RNG | RNG collection | 36.1K | [sols-rng.md](sols-rng.md) |
+| 19 | Dead Rails | Survival adventure | 32.8K | [dead-rails.md](dead-rails.md) |
+| 20 | BedWars | Team PvP | 30.8K | [bedwars.md](bedwars.md) |
 
 ## How these were captured
 1. Claude, driving the owner's Chrome while they watched, opened each game's store page once and one or two 2026 gameplay videos on YouTube.
