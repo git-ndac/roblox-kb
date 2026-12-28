@@ -90,12 +90,12 @@ No other references were supplied.
   - Commit messages are short and imperative, like the git log (`git log`, 8 commits).
 
 ## Session Skills
-Status: undecided. Keep the skills below out of commits until the user decides. They are excluded through `.git/info/exclude`.
+Status: kept in this repo (user decision, 2026-12-27). Both now live in `.claude/skills/` and are committed; the paths below are updated.
 
 | Skill | Path | Use it for |
 |---|---|---|
-| roblox-luau-toolchain-windows | `master-plans/2026-12-27-complete-polished-game-guide-skills/roblox-luau-toolchain-windows/SKILL.md` | Phases 2-3 and 9: pinned tools, the Lune runner, luau-lsp flags, the Python path, CI |
-| roblox-studio-mcp-windows | `master-plans/2026-12-27-complete-polished-game-guide-skills/roblox-studio-mcp-windows/SKILL.md` | Phases 3 and 6: MCP connection, test limits, checked API names |
+| roblox-luau-toolchain-windows | `.claude/skills/roblox-luau-toolchain-windows/SKILL.md` | Phases 2-3 and 9: pinned tools, the Lune runner, luau-lsp flags, the Python path, CI |
+| roblox-studio-mcp-windows | `.claude/skills/roblox-studio-mcp-windows/SKILL.md` | Phases 3 and 6: MCP connection, test limits, checked API names |
 
 - Before each phase, read the skills that fit it by path, unless their text is still in your context. Give subagents the paths.
 - When the build proves a line wrong or finds something worth reusing, edit the skill.
