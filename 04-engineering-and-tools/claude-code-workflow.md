@@ -183,39 +183,7 @@ Several `...Async` renames are recent, so models trained earlier will get them w
 - Invented properties, or fixing a type error with `:: any`.
 
 ## What to put in CLAUDE.md
-Keep it short and specific. Adapt this:
-
-```markdown
-# <Game name>
-One-paragraph pitch. Core loop. Target: low-end Android first. Single place.
-
-## Source of truth
-- Scripts: files in src/, synced by Rojo. NEVER edit scripts through the Studio MCP tools.
-- Map, meshes, lighting: the Studio place. Change these through MCP, then tell me what changed.
-- Dev game: <name / place ID>. NEVER touch the live game: <name / place ID>.
-  Call list_roblox_studios and confirm the place before any change.
-
-## Layout
-- src/ServerScriptService: server only. One entry script that calls start() on modules.
-- src/ReplicatedStorage: shared + client. Players can read everything here.
-
-## Rules
-- --!strict in every file. Do not silence errors with :: any without a comment saying why.
-- Use task.*, never wait/spawn/delay. Unsure about an API? Check Roblox docs with http_get first.
-- The server owns currency, items, damage, cooldowns. Clients send intent, never prices or amounts.
-- Every client-triggered handler: rate limit, type check, finite check, state check. No yields
-  between checking and changing a balance.
-- All saves go through src/ServerScriptService/PlayerData. Never call DataStoreService elsewhere.
-  Never save if the load failed.
-- Workspace streaming is ON: client code must handle parts that are missing.
-- Clean up connections and per-player state when a player leaves.
-- No new packages without asking.
-
-## Done means
-1. ./check.sh passes.
-2. Playtested via MCP; report console errors and what you saw against what was expected.
-3. List what you did NOT test (multiplayer, mobile, saving).
-```
+Keep it short and specific. The starter project ships a filled-in template: [starter/CLAUDE.md](../starter/CLAUDE.md). It covers the source of truth (files for scripts, the place for the map), the layout, the rules for remotes, saving and types, and what "done" means. Copy it with the starter and fill in the name, pitch and place IDs.
 
 Roblox's own Boneheads sample ships [Claude Code rules and review skills][bonerules] for style and structure (MIT). They suit a team codebase, so borrow selectively. Community packs exist but are small; read one fully before installing it.
 
