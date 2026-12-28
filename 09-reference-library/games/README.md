@@ -16,6 +16,11 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 | 3 | Brookhaven RP | Town roleplay | 441.2K | [brookhaven.md](brookhaven.md) |
 | 4 | Adopt Me! | Pet care roleplay | 413.9K | [adopt-me.md](adopt-me.md) |
 | 5 | Fisch | Fishing simulation | 227.4K | [fisch.md](fisch.md) |
+| 6 | Bee Swarm Simulator | Collection simulator | 206.4K | [bee-swarm-simulator.md](bee-swarm-simulator.md) |
+| 7 | 99 Nights in the Forest | Co-op survival | 194.1K | [99-nights-in-the-forest.md](99-nights-in-the-forest.md) |
+| 8 | RIVALS | First-person shooter | 185K | [rivals.md](rivals.md) |
+| 9 | Dandy's World | Co-op mascot horror | 130.3K | [dandys-world.md](dandys-world.md) |
+| 10 | Volleyball Legends | Sports | 109.8K | [volleyball-legends.md](volleyball-legends.md) |
 
 ## How these were captured
 1. Claude, driving the owner's Chrome while they watched, opened each game's store page once and one or two 2026 gameplay videos on YouTube.
