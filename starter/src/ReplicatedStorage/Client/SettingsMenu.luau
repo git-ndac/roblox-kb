@@ -20,7 +20,7 @@ local SettingsMenu = {}
 local STEP = 0.1
 local REDUCED_MOTION_LABELS = { [0] = "Device setting", [1] = "On", [2] = "Off" }
 
-local panel: Frame
+local panel: ScrollingFrame
 local draft: SettingsSchema.Settings = SettingsSchema.defaults()
 local sentDraft: SettingsSchema.Settings? = nil
 local refreshers: { () -> () } = {}
@@ -61,7 +61,7 @@ local function setLevel(field: Level, value: number)
 end
 
 local function stepperRow(order: number, label: string, field: Level): Frame
-	local value = Ui.label("", { Size = UDim2.fromScale(0.2, 1), TextColor3 = Theme.Text })
+	local value = Ui.label("", { TextColor3 = Theme.Text })
 	local function change(delta: number)
 		setLevel(field, round(getLevel(field) + delta))
 		refresh()
@@ -177,18 +177,26 @@ end
 
 function SettingsMenu.start()
 	local screen = Ui.screen("SettingsMenu", 10)
-	panel = Ui.create("Frame", {
+	-- A scrolling panel: on a landscape phone the screen is shorter than the content (about 324 px),
+	-- so it scrolls there instead of pushing Close off the screen. The height cap matches the content.
+	panel = Ui.create("ScrollingFrame", {
 		Name = "Panel",
 		Visible = false,
 		AnchorPoint = Vector2.new(0.5, 0.5),
 		Position = UDim2.fromScale(0.5, 0.5),
-		Size = UDim2.fromScale(0.6, 0.75),
+		Size = UDim2.fromScale(0.6, 0.9),
 		BackgroundColor3 = Theme.Panel,
 		BackgroundTransparency = 0.05,
+		BorderSizePixel = 0,
+		CanvasSize = UDim2.new(),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
+		ScrollingDirection = Enum.ScrollingDirection.Y,
+		ScrollBarThickness = 6,
+		Selectable = false,
 		Parent = screen,
 	}, {
 		Ui.corner(),
-		Ui.sizeLimit(Vector2.new(300, 280), Vector2.new(520, 440)),
+		Ui.sizeLimit(Vector2.new(300, 160), Vector2.new(520, 330)),
 		Ui.create("UIPadding", {
 			PaddingLeft = UDim.new(0, 16),
 			PaddingRight = UDim.new(0, 16),

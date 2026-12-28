@@ -32,6 +32,6 @@ The server's numbers can be read from any context through Studio-only attributes
 | 14 | E6 leave during load | Keep `DelayDataSeconds = 20`. Start play, stop it after 5 s | No errors. No `session ended` line, because the session never started |
 | 15 | E7 failed load | Set `Config.Debug.ForceLoadFailure = true`, rebuild, play | Kicked with "Couldn't load your data. Please rejoin." No save attempted |
 | 16 | E18 shutdown | Defaults again. Play, change a setting, stop play | Console shows `[PlayerData] session ended: <userId>` for the player. (The mock store is in memory, so a rejoin can't show saved data. Real saving is checked at Launch in a dev experience) |
-| 17 | 2 players | `StudioTestService:ExecuteMultiplayerTestAsync(2, {})` through MCP, or **You**: Test > Clients and Servers with 2 players | Each client shows its own coins; settings saved by one don't change the other's |
+| 17 | 2 players | Through MCP `execute_luau` (Edit): `task.spawn(function() StudioTestService:ExecuteMultiplayerTestAsync(2, "two-players") end)`. Wait about 30 s, then `list_roblox_studios`: the server and two clients appear as their own instances. Read players and fire remotes there; end with `StudioTestService:EndTest("done")` in the server. Or **You**: Test > Clients and Servers with 2 players | Each client shows its own coins; settings saved by one don't change the other's |
 
 Reset `Config.Debug` and product IDs before committing.

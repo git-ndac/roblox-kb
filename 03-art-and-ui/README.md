@@ -13,7 +13,7 @@ How Roblox games look, feel and sound. Researched December 2026.
 | [audio-and-licensing.md](audio-and-licensing.md) | Plan, build and mix sound; source music legally |
 | [living-maps.md](living-maps.md) | Make a map feel alive with motion, sound and reactions, within a phone budget |
 | [color-and-attention.md](color-and-attention.md) | Guide players with colour, using Pixar's approach, across world, UI, effects and store page |
-| [code/](code/) | `AmbientMotion.client.luau` (sway and rustle) and `ColorRoles.luau` (shared colour meanings). Not yet run in Studio |
+| [code/](code/) | `AmbientMotion.client.luau` (sway and rustle) and `ColorRoles.luau` (shared colour meanings). Both ran in Studio 0.751 on 27 Dec 2026: 80 tagged parts, 59–60 swaying (cap 60), rustle sound and particles fired when the player walked past. Reduced motion and the frame-rate back-off were not tested |
 
 For examples from real games, see the [reference library](../09-reference-library/README.md).
 

@@ -2,3 +2,4 @@
 sourcemap.json
 build.rbxl
 types/
+*.rbxl.lock

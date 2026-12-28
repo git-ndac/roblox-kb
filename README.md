@@ -43,7 +43,7 @@ Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](
 
 ## How far to trust it
 - Claims first read only in search results were marked "search snippet only" or †. On 27 Dec 2026 all 157 marked claims in topic pages were rechecked: 104 confirmed, 27 corrected, 18 cut and 8 kept (still unreachable, but a decision rests on them, so the mark stays). Results: `scripts/claim-audit-2026-12.csv`. Three marked claims in [08-release-strategy/README.md](08-release-strategy/README.md) were not rechecked. Open the source before relying on any remaining mark.
-- Nothing was run in Roblox Studio unless a page says so. The starter project's automatic checks (format, lint, types, 40 unit tests, build) pass; its Studio results are in [starter/TESTED.md](starter/TESTED.md). Other code samples, setup steps and agent templates are untested in Studio.
+- Nothing was run in Roblox Studio unless a page says so. The starter project's automatic checks (format, lint, types, 40 unit tests, build) pass; it was playtested in Studio on 27 Dec 2026 (14 of 17 steps pass, 3 need a person; results in [starter/TESTED.md](starter/TESTED.md)). The two `03-art-and-ui/code/` files also ran in Studio. Other code samples, setup steps and agent templates are untested in Studio.
 - Fees, policies and tools change often. Check the date on a page, then the live Roblox docs.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for sourcing and format rules.
