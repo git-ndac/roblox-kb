@@ -5,7 +5,7 @@ What real Roblox games and samples do, in a form Claude Code can search. Researc
 ## Key takeaways
 - **335 entries** in four indexes, plus **25 top-game pages with 128 screenshots**, UI specs, effect recipes and mood boards.
 - **Start with the pictures:** [games/patterns.md](games/patterns.md) shows 12 patterns the top 25 games share, each with screenshots.
-- **Screenshots are private study copies.** They belong to their creators; see the [rights notice](games/README.md#rights-notice). Keep this repository private.
+- **Screenshots belong to their creators** and are here as credited study references; see the [rights notice](games/README.md#rights-notice).
 - **Nobody played these games.** Evidence is gameplay videos, store pages, guides and documentation. Sound was never heard. Your own play notes are the most valuable thing you can add.
 - Specs, recipes and mood boards are untested suggestions.
 

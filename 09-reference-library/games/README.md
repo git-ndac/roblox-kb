@@ -45,8 +45,7 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 Roblox, YouTube and Fandom terms restrict automated access (Roblox's terms name AI use). The repository owner chose to proceed, view only, and accepts that risk. Don't repeat this capture at scale, and don't automate it with scripts.
 
 ## Rights notice
-- **These images belong to their games' creators and to the video makers.** They are kept here only as private study references for this repository's owner.
-- **Keep this repository private.** Before making it public, delete `games/img/` and the image links.
+- **These images belong to their games' creators and to the video makers.** They are shown here as study references, each credited to its source video in [shots.csv](shots.csv). This repository is public; the owner chose to publish them (28 Dec 2026).
 - **Don't reuse them:** no tracing, uploading to Roblox, thumbnails, marketing or AI training.
 - **Removal:** if a rights holder asks, delete the image, its row in `shots.csv` and every link to it, then commit.
 

@@ -5,7 +5,7 @@
 ## Key takeaways
 - **Never start Claude Code inside this knowledge base.** Make a new, empty game folder next to it and start Claude there with `--add-dir ..\roblox-kb`.
 - **The fastest start:** do Part 1, then paste the one-line prompt in Part 2. Claude reads this page and takes it from there.
-- **This repository is private,** so Claude can't open its GitHub link with web tools. It reads the local copy, or clones it with Git (which works because this PC is signed in to GitHub).
+- **You can give Claude the link:** https://github.com/git-ndac/roblox-kb/blob/main/GETTING-STARTED.md. It still needs a local copy next to the game folder, because skills load only from disk; the "For Claude" steps clone it if it's missing.
 - Claude stops at every phase's gate question. Answer it, then say "what's next for my game?"
 
 ## Part 1: what you do first (about 10 minutes)
@@ -32,6 +32,12 @@ Platform: [PC-first / phone-first]. Idea: [your idea, or "none yet"]. Time: [e.g
 
 If Claude was started without `--add-dir`, it asks to read `..\roblox-kb`; allow it.
 
+**Or give it the link** (works from any empty folder, even with no local copy yet):
+```
+Read https://github.com/git-ndac/roblox-kb/blob/main/GETTING-STARTED.md and follow "For Claude" to start a new game here.
+Platform: [PC-first / phone-first]. Idea: [your idea, or "none yet"]. Time: [e.g. slice in 4 weeks].
+```
+
 ## Part 3: what happens next
 | Step | Claude does | You do |
 |---|---|---|
@@ -53,7 +59,7 @@ Then type "what's next for my game?". Claude reads the `Stage:` line in `DESIGN.
 Follow these in order. The person is watching and answers the questions.
 
 1. **Check the folder.** If the current folder contains `BUILD-A-GAME.md`, it is the knowledge base: stop and give the person Part 1, step 3. The game folder should be empty or nearly so.
-2. **Find the knowledge base.** Look for `../roblox-kb/BUILD-A-GAME.md`. If it is missing, ask before cloning: "Clone https://github.com/git-ndac/roblox-kb next to this folder?" Use `git clone`, never web tools: the repository is private.
+2. **Find the knowledge base.** Look for `../roblox-kb/BUILD-A-GAME.md`. If it is missing, ask before cloning: "Clone https://github.com/git-ndac/roblox-kb next to this folder?" Clone with `git clone`; web tools can read pages but don't give you the skills or the starter files.
 3. **Load the route.** If the `make-roblox-game` skill is available, use it. If not (Claude was started without `--add-dir`), read `../roblox-kb/.claude/skills/make-roblox-game/SKILL.md` and follow it by hand, with the knowledge base root at `../roblox-kb`. Use `../roblox-kb/.claude/skills/roblox-kb/SKILL.md` the same way to find pages. Tell the person that `claude --add-dir ..\roblox-kb` next time loads both skills by themselves.
 4. **Phase 0: Setup**, as the skill describes. Ask before copying the starter. Never overwrite a file. Then:
    - `git init`. Commit with the identity the person gives, or ask for one; never guess an email address.
