@@ -37,7 +37,7 @@ Images go to `09-reference-library/_cache/<universe id>/`, which git ignores. Op
 
 - **Not tested against Roblox.** Its servers were blocked where this was written. The tool passed against a local mock server, including slow-down replies, oversized files, wrong file types and redirects.
 - **Run it on your own computer.** A Claude Code cloud session will probably block Roblox unless you allow `apis.roblox.com`, `thumbnails.roblox.com` and `tr.rbxcdn.com`.
-- **Check Roblox's current terms first.** They may restrict automated collection. The tool is slow on purpose and stops if refused.
+- **Running it may breach Roblox's terms.** The Terms of Use effective 1 Nov 2026 say not to "harvest any Content or data on the Services for any purpose" ([terms](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use), checked 27 Dec 2026). Read the current terms before you run it. The tool is slow on purpose and stops if refused.
 - **Look, don't reuse.** Don't commit, share, trace, upload or train on the images.
 
 To add a game, put its place ID (the number in its web address) in `references.csv`. Leave `universe_id` empty and the tool looks it up.

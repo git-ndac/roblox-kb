@@ -1,5 +1,9 @@
 """Download icons and gallery images for the games in references.csv into a local folder that git ignores.
 
+WARNING (checked 27 Dec 2026): Roblox's Terms of Use, effective 1 Nov 2026, say not to "harvest any Content
+or data on the Services for any purpose". Running this tool may breach them. Read the current terms first:
+https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use
+
   python3 fetch_references.py --dry-run            show what would be asked for, contact nothing
   python3 fetch_references.py --group storm        fetch one group
   python3 fetch_references.py                      fetch every row (only files you don't already have)
