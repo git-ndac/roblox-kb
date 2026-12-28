@@ -6,7 +6,7 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 - **25 games from every genre**, picked from Roblox's "Top Playing Now" chart on 27 Dec 2026 (US, computer). Player numbers are that day's snapshot.
 - **Screenshots are frames from gameplay videos or store pages.** Nobody played these games. Each caption names its video and timestamp.
 - **Look for the reason, not the look.** Each shot says why it works and what to avoid. Copying a top game's look gets ranked lower; see [Borrow well](../README.md#borrow-well).
-- Cross-game lessons will be in `patterns.md` (written after the game pages). Sound is in [../sound/](../sound/README.md).
+- **Start with [patterns.md](patterns.md):** 12 patterns the 25 games share, each with screenshots from at least three games. Sound is in [../sound/](../sound/README.md).
 
 ## Games
 | # | Game | Genre | Players (27 Dec 2026) | Page |
@@ -53,7 +53,7 @@ Roblox, YouTube and Fandom terms restrict automated access (Roblox's terms name 
 ## Files
 | File | Use it for |
 |---|---|
-| `patterns.md` | What top games share, with image links (to come) |
+| [patterns.md](patterns.md) | 12 patterns the top games share, with image links |
 | [shots.csv](shots.csv) | One row per screenshot |
 | [shrink_shots.py](shrink_shots.py) | Turning a saved screenshot into a small JPEG |
 | `<game>.md` | One page per game |

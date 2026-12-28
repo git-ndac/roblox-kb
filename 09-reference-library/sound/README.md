@@ -10,11 +10,15 @@ How top Roblox games and Roblox's own projects use sound: ambience, music, feedb
 ## Files
 | File | Use it for |
 |---|---|
-| [index.csv](index.csv) | Every sound reference, one row each |
+| [index.csv](index.csv) | Every sound reference, one row each (25 rows, one or more per game) |
+| [soundscape-patterns.md](soundscape-patterns.md) | What the top 25 games do with music, warnings and voice |
 
 ## Evidence labels
 | Label | Meaning |
 |---|---|
-| `not-heard` | From a source or the screen; nobody listened |
-| `page` | A developer post or Roblox write-up was opened and read |
+| `not-heard` | From a source or the screen; nobody listened (every row so far; the pattern text says so) |
+| `page` | A guide, wiki, developer post or Roblox write-up was opened and read |
+| `snippet` | Search snippet only; the page was not opened (or failed to load) |
+| `video` | Seen on screen in a gameplay video (an icon or menu), not heard |
+| `data` | From the store page's listed details (for example voice chat supported) |
 | `played` | Someone listened in the game |
