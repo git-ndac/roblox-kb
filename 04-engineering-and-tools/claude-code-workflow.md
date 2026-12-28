@@ -112,32 +112,7 @@ Tools vary by Studio version. Plain file edits, linting and type checks work wit
 8. Commit.
 
 ## Automatic checks
-
-| Check | Catches | Misses |
-|---|---|---|
-| `stylua --check src` | Formatting and some syntax errors | Behaviour |
-| `selene src` with `std = "roblox"` in `selene.toml` | Undefined variables, unused code, wrong argument counts, deprecated library use | Types, logic |
-| `luau-lsp analyze` with `--!strict` | Misspelt members, nil handling, wrong types | Anything cast to `any`; logic |
-| Unit tests | Rules such as prices, rewards, data migration | Engine and network behaviour |
-| MCP playtest | Runtime errors, broken flows | Exploits, races, balance |
-
-`luau-lsp analyze` needs two inputs the editor extension normally supplies: a sourcemap and Roblox type definitions. The command-line version does not download definitions ([source][lspcli]). A script for Claude to run:
-
-```bash
-#!/usr/bin/env bash
-# check.sh. First download globalTypes.None.d.luau (see note) to types/
-set -e
-stylua --check src
-selene src
-rojo sourcemap default.project.json --output sourcemap.json
-luau-lsp analyze --platform=roblox --sourcemap=sourcemap.json \
-  --definitions:@roblox=types/globalTypes.None.d.luau src
-rojo build -o build.rbxl
-```
-
-Definitions are published at `https://luau-lsp.pages.dev/type-definitions/globalTypes.None.d.luau` ([changelog][lspchange]). `None` is the lowest permission level, which suits ordinary game scripts. Refresh it now and then. Ignore `sourcemap.json` and `build.rbxl` in Git.
-
-For tests, start with pure ModuleScripts that take data and return data, and ask Claude to use Studio's `rbx-unit-test` skill ([docs][skills]). For terminal-driven tests see `jest-roblox-cli` in the [catalogue](github-catalogue.md); it is capable but young.
+The starter project runs every automatic check with one command, `lune run scripts/check`: format, lint, a deprecated-API scan, strict types, unit tests and a build ([starter/README.md](../starter/README.md)). What each check catches and misses, how to write tests, and multi-client testing are on [testing and QA](../11-testing-and-polish/testing-and-qa.md).
 
 ## Mistakes to look for in AI-written Luau
 
@@ -158,6 +133,10 @@ For tests, start with pure ModuleScripts that take data and return data, and ask
 | `GetRankInGroup()` *and* `GetRankInGroupAsync()` | `GroupService:GetRolesInGroupAsync()` |
 | `Chat` service | `TextChatService` |
 | Client-side `TeleportService:Teleport()` | Ask the server to call `TeleportAsync()` |
+| `TeleportService:ReserveServer()`, `ReserveServerAsync()` | `TeleportAsync()` with `TeleportOptions.ReservedServerId` set to a new GUID ([reference][tpref]) |
+| `BadgeService:CheckUserBadgesAsync()` | `GetUserBadgesAsync()` |
+| `Sound`, `SoundGroup` for new work (discouraged, not deprecated) | `AudioPlayer`, `AudioFader`, `Wire` ([audio implementation](../10-game-systems/audio-implementation.md)) |
+| `AudioPlayer.AssetId` | `AudioPlayer.Asset` |
 | Knit, Roact, TestEZ, ProfileService, DataStore2 | Archived, unsupported or legacy. See the [catalogue](github-catalogue.md) |
 
 Several `...Async` renames are recent, so models trained earlier will get them wrong. Have Claude check the docs instead of arguing from memory.
@@ -217,10 +196,10 @@ Then do by hand: two clients, rejoin after earning something (in the dev game), 
 [partial]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/projects/rojo/partially-managed.md
 [syncback]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/projects/rojo/syncback.md
 [scriptsync]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/scripting/sync.md
-[skills]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/assistant/skills.md
 [design]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/performance-optimization/design.md
 [thirdparty]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/scripting/security/third-party-vulnerabilities.md
 [engine]: https://github.com/Roblox/creator-docs/tree/main/content/en-us/reference/engine
+[tpref]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/reference/engine/classes/TeleportService.yaml
 [testservice]: https://github.com/Roblox/creator-docs/blob/main/content/en-us/reference/engine/classes/StudioTestService.yaml
 [plugin]: https://github.com/Roblox/roblox-studio-agent-plugin
 [plugintrouble]: https://github.com/Roblox/roblox-studio-agent-plugin/blob/main/skills/roblox-get-started/references/troubleshoot.md
@@ -232,6 +211,4 @@ Then do by hand: two clients, rejoin after earning something (in the dev game), 
 [rokit]: https://github.com/rojo-rbx/rokit
 [rojosync]: https://github.com/rojo-rbx/rojo.space/blob/master/docs/sync-details.md
 [rojoformat]: https://github.com/rojo-rbx/rojo.space/blob/master/docs/project-format.md
-[lspcli]: https://github.com/JohnnyMorganz/luau-lsp/blob/main/src/AnalyzeCli.cpp
-[lspchange]: https://github.com/JohnnyMorganz/luau-lsp/blob/main/CHANGELOG.md
 [jestcli]: https://github.com/christopher-buss/jest-roblox-cli

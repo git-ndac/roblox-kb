@@ -27,25 +27,7 @@ Loudness order: rare reveal, rewards, hits, UI, music, ambience.
 - Check on a phone speaker (little bass), on headphones and muted. The game must stay playable muted.
 
 ## Set it up in Studio
-**Official**, from [audio objects](https://github.com/Roblox/creator-docs/blob/main/content/en-us/audio/objects.md):
-
-| Sound type | Chain |
-|---|---|
-| 2D (music, UI) | AudioPlayer → Wire → AudioDeviceOutput |
-| 3D (world) | AudioPlayer → Wire → AudioEmitter; AudioListener → Wire → AudioDeviceOutput |
-
-- **Silent 3D audio?** By default a listener is created only when voice chat is on. Set SoundService's ListenerLocation to Character or Camera.
-- **Falloff:** set the emitter's distance curve. A tutorial uses full volume at 0 studs, 0.8 at 20, 0.4 at 40 and silence at 80.
-- Existing `Sound` objects still have documentation and many tutorials. Do not mix both systems without a reason.
-
-[Effects](https://github.com/Roblox/creator-docs/blob/main/content/en-us/audio/effects.md) worth learning:
-
-| Effect | Use |
-|---|---|
-| Equalizer | Underwater, behind walls, radio |
-| Reverb | Caves, halls |
-| Compressor (sidechain) | Lower music under dialogue or local ambience |
-| PitchShifter | Variation, slow motion |
+The audio objects, wiring, volume groups and the starter project's sound module are on [audio implementation](../10-game-systems/audio-implementation.md).
 
 ## Upload rules
 **Official**, from [audio assets](https://github.com/Roblox/creator-docs/blob/main/content/en-us/audio/assets.md):

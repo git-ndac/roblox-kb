@@ -44,13 +44,26 @@ The knowledge base root is `${CLAUDE_SKILL_DIR}/../../..`. Paths below start fro
 ### Building it
 | Task | Page |
 |---|---|
-| Set up Studio, Rojo and checks; the game's own CLAUDE.md | `04-engineering-and-tools/claude-code-workflow.md` |
+| Start a new game's code: saving, remotes, purchases, settings, HUD, checks | `starter/README.md` |
+| Set up Studio, Rojo and MCP; the game's own CLAUDE.md | `04-engineering-and-tools/claude-code-workflow.md` |
 | Which tools to start with; questions for every AI diff | `04-engineering-and-tools/starter-stacks-and-learning-path.md` |
 | Script layout, modules, types, yielding | `04-engineering-and-tools/architecture-and-luau.md` |
 | Remotes, validation, exploits, vehicles owned by a client | `04-engineering-and-tools/networking-and-security.md` |
 | Saving, purchases granted, data versions | `04-engineering-and-tools/data-persistence.md` |
 | Frame rate, memory, streaming, cheap Android phones | `04-engineering-and-tools/performance-low-end-mobile.md` |
 | Is this library alive and licensed? | `04-engineering-and-tools/github-catalogue.md` |
+| Keyboard, gamepad, touch; Input Action System | `10-game-systems/input-and-devices.md` |
+| Text size, reduced motion, colour-blind safe; translation | `10-game-systems/accessibility-and-localization.md` |
+| Wire up sounds, music and volume settings | `10-game-systems/audio-implementation.md` |
+| NPCs that walk, chase or patrol | `10-game-systems/npcs-and-pathfinding.md` |
+| Teleports, lobbies, matchmaking, cross-server messages, badges | `10-game-systems/servers-and-platform-services.md` |
+
+### Testing and polish
+| Task | Page |
+|---|---|
+| Unit tests, playtest scripts, multi-client tests, bug bash | `11-testing-and-polish/testing-and-qa.md` |
+| Is it polished enough to release? | `11-testing-and-polish/polish-checklist.md` |
+| Errors in the live game; what to watch after an update | `11-testing-and-polish/live-errors-and-monitoring.md` |
 
 ### Looks, UI and sound
 | Task | Page |
