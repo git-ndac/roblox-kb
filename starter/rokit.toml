@@ -1,0 +1,8 @@
+# Tools for this project, pinned. Run `rokit install` once, then run tools from this folder.
+# Versions checked 27 December 2026.
+[tools]
+rojo = "rojo-rbx/rojo@7.8.1"
+stylua = "JohnnyMorganz/StyLua@2.7.0"
+selene = "Kampfkarren/selene@0.33.0"
+lune = "lune-org/lune@0.11.2"
+luau-lsp = "JohnnyMorganz/luau-lsp@1.71.0"
