@@ -45,7 +45,7 @@ Runs `BUILD-A-GAME.md` one phase at a time. The knowledge base root is `${CLAUDE
 Ask first: "Copy the starter project from the knowledge base into this folder?"
 
 After a yes:
-1. List the files in `<kb>/starter/`, leaving out `TESTED.md`, `types/`, `build.rbxl`, `sourcemap.json` and `.git`.
+1. List the files in `<kb>/starter/`, leaving out `TESTED.md`, `types/`, `build.rbxl`, `sourcemap.json`, `*.rbxl.lock` and `.git`.
 2. For each file, check whether the same path already exists in the game folder.
 3. Copy only the files that don't exist. Never overwrite.
 4. Report two lists: copied, and conflicts (exists already, not copied). For each conflict, ask whether to keep the game's file, take the starter's, or merge.

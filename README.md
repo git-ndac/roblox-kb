@@ -5,6 +5,8 @@ Research notes on designing, building, and growing Roblox games, aimed at a solo
 **Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps, colour guidance, reference library, worked brief and lookup skill added 28 December. Build runbook, starter project, game systems, and testing and polish added 27 December 2026.
 
 ## Start here
+**New game?** Follow [Getting started](GETTING-STARTED.md): make an empty game folder, start Claude there, and paste its one-line prompt.
+
 0. **[Build a game](BUILD-A-GAME.md):** the route from an empty folder to a live game, phase by phase, with the [starter project](starter/README.md) for the code. The `make-roblox-game` skill runs it.
 1. **[Game concepts](game-concepts.md):** 24 ideas, ranked and checked against existing games.
 2. **[Release strategy](08-release-strategy/README.md):** how many to build, and when to commit to one.
