@@ -54,9 +54,9 @@ Songs used may be listed on the game page.
 | Popular songs, "no copyright" videos, game rips | Do not use | — |
 
 **Partner catalogues** (terms can change; recheck)
-- **Epidemic Sound and Symphonic:** a community guide says these have been free for in-game use [since 2 Dec 2026](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-audio/SKILL.md). Epidemic's site says the arrangement [covers use on Roblox only](https://www.epidemicsound.com/blog/music-for-roblox/) (search snippet only). A trailer on YouTube or TikTok needs its own licence.
-- **DistroKid:** [independent artists' tracks](https://devforum.roblox.com/t/3164792) (Sept 2024, search snippet only). The community guide warns that partner tracks must be acquired and groups may be unable to do so. Test in the final group-owned place.
-- **Monstercat:** an older deal. A thread reports [a track that later stopped playing](https://devforum.roblox.com/t/audio-part-of-the-monstercat-deal-is-no-longer-playable-decoy-world/1692417) (search snippet only). Always have a fallback track.
+- **Epidemic Sound and Symphonic:** a community guide says these have been free for in-game use [since 2 Dec 2026](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-audio/SKILL.md). Epidemic's site says the arrangement [covers use on Roblox only](https://www.epidemicsound.com/blog/music-for-roblox/). A trailer on YouTube or TikTok needs its own licence.
+- **DistroKid:** [independent artists' tracks](https://devforum.roblox.com/t/3164792) (Sept 2024). The community guide warns that partner tracks must be acquired and groups may be unable to do so. Test in the final group-owned place.
+- **Monstercat:** an older deal. A thread reports [a track that later stopped playing](https://devforum.roblox.com/t/audio-part-of-the-monstercat-deal-is-no-longer-playable-decoy-world/1692417). Always have a fallback track.
 
 **False takedowns happen.** Creators report [licensed](https://devforum.roblox.com/t/licensed-audio-removed-despite-proof-and-permission-%E2%80%93-no-way-to-restore/3631363) and [Creative Commons](https://devforum.roblox.com/t/roblox-removing-songs-licensed-under-creative-commons-attribution/2559774) audio being removed (**Community**, search snippets only).
 

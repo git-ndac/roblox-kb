@@ -14,10 +14,10 @@ One person, some experience making games with Claude Code, no genre or idea yet.
 
 How well the evidence supports that:
 - **Supports it:** AI use is now common among top games, and two very small teams shipped in days or weeks ([trends](trends-late-2026.md), [very small builds](case-studies-breakouts.md)). Long-lived hits ended up with large teams.
-- **Pushes back:** AI code still breaks in places that hurt. One parent's account describes AI-generated bugs in saving player data that the young builder could not check ([Alex Harris](https://alexdharris.substack.com/p/my-son-just-vibe-coded-his-own-roblox)†). Treat **saving, purchases, trading and server-side security** as real engineering.
+- **Pushes back:** AI code still breaks in places that hurt. One parent's account describes AI-generated bugs in saving player data that the young builder could not check ([Alex Harris](https://alexdharris.substack.com/p/my-son-just-vibe-coded-his-own-roblox)). Treat **saving, purchases, trading and server-side security** as real engineering.
 - **Unknown:** no good data was found comparing art, content and code as bottlenecks for solo Roblox developers.
 
-† = search snippet only. Shortlist ratings and thresholds are the author's judgement, built on the evidence in this folder.
+Shortlist ratings and thresholds are the author's judgement, built on the evidence in this folder.
 
 ## Step 1: Filter ideas
 Drop any idea that fails one of the first four.
@@ -58,7 +58,7 @@ Studio can run several simulated players for basic multiplayer checks. Test at l
 ## Step 4: Publish small and read the numbers
 Roblox names D1 retention (players returning the next day), first-time experience and performance as the first things to fix ([retention docs, Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/analytics/retention.md)). Its Home ranking also counts early exits against you ([discovery docs, Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/discovery.md)).
 
-**Reference points.** GameAnalytics 2026, games with 1M+ monthly users, as recorded in [this research note](https://github.com/VentuZAB1/shall-i-/blob/main/PetsV3/research_notes/Roblox%20simulator%20economy%20progression/roblox_dev_retention_guidance.md) (the note was opened, the [original report](https://www.gameanalytics.com/reports/2026-roblox-report)† was not):
+**Reference points.** GameAnalytics 2026, games with 1M+ monthly users, as recorded in [this research note](https://github.com/VentuZAB1/shall-i-/blob/main/PetsV3/research_notes/Roblox%20simulator%20economy%20progression/roblox_dev_retention_guidance.md) (the note and the [original report](https://www.gameanalytics.com/reports/2026-roblox-report) were both opened; figures below are as given in the note):
 
 | Metric | Lower quarter | Median | Top 1% |
 |---|---|---|---|
@@ -137,7 +137,7 @@ One move, 60-second rounds, two to four players, simple bots when nobody is arou
 2. Keep whichever testers **restart without being asked**.
 3. If neither works, try option 3. It needs the least multiplayer work.
 4. Take one finalist to a small public release.
-5. If it fails the stopping rule, keep the reusable parts (saving, upgrades, analytics, shop) and start the next. Crazy Pilots followed several failed attempts†.
+5. If it fails the stopping rule, keep the reusable parts (saving, upgrades, analytics, shop) and start the next. Crazy Pilots followed earlier projects that struggled to draw players ([Fix Gaming](https://www.fixgamingchannel.com/crazy-pilots-roblox-bohdan-verteletskyi-fix-stories/)).
 
 ## Gaps
 - No unbiased success rate exists for solo developers by genre. The ranking is reasoned judgement.
@@ -145,4 +145,4 @@ One move, 60-second rounds, two to four players, simple bots when nobody is arou
 - Trend positions could change by the time a prototype is ready.
 
 ## Sources
-Opened: Roblox creator-docs pages, datasets described in [genre-data-2026.md](genre-data-2026.md), and the GitHub research note. † = search snippet only. Case evidence is linked in the case-study files.
+Opened: Roblox creator-docs pages, datasets described in [genre-data-2026.md](genre-data-2026.md), and the GitHub research note. Every linked source was rechecked on 27 Dec 2026; outcomes are in `scripts/claim-audit-2026-12.csv`. Case evidence is linked in the case-study files.

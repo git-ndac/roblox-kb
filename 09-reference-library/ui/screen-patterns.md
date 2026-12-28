@@ -22,7 +22,7 @@ Ids such as `ui-001` point to [index.csv](index.csv), where each row says what e
 | Map on a dashboard or tablet | Passenger job, atmosphere | Cross Country (ui-001), Beyond the Dark (ui-024) |
 
 **What to copy for storm chasing**
-- One pre-drawn image with icons on top, as in the [Battle Royale kit](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/battle-royale/minimap-system.md) (**Official**, ui-008). Forum posters prefer this to drawing the world a second time in a ViewportFrame ([thread](https://devforum.roblox.com/t/how-to-efficiently-have-an-updating-minimap-system/1165623), **Community**, search snippet only, no benchmark found).
+- One pre-drawn image with icons on top, as in the [Battle Royale kit](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/battle-royale/minimap-system.md) (**Official**, ui-008). Forum posters prefer this to drawing the world a second time in a ViewportFrame ([thread](https://devforum.roblox.com/t/how-to-efficiently-have-an-updating-minimap-system/1165623), **Community**, no benchmark found).
 - Rough and precise tiers. Twisted's notes describe readings that get noisier away from radar sites, and player dots that refresh every five seconds (ui-013, search snippets only). Slow updates are both a game rule and a network saving.
 - A cheap scanner that admits it can be wrong (ui-015), and two storm views that suit two crew jobs (ui-014, a PC game).
 - Two outlines for one storm: where it is, and where it is heading (ui-008).
@@ -30,7 +30,7 @@ Ids such as `ui-001` point to [index.csv](index.csv), where each row says what e
 - A place name above the map, so crews can talk about where to go (ui-022).
 - A tool that cuts one large map render into tiles, if your map needs it (ui-021).
 
-**North-up or rotating?** Start with north-up and a turning player arrow. Crews can say "north of the farm" and mean the same thing. An article on the subject says rotating maps suit following a path and fixed maps suit areas you cross repeatedly ([Game Developer](https://gamedeveloper.com/design/minimap-rotation), **Community**, search snippet only). Rotation also complicates clipping in Roblox; see [spec 1](ui-specs.md#1-minimap-with-rough-and-precise-tiers).
+**North-up or rotating?** Start with north-up and a turning player arrow. Crews can say "north of the farm" and mean the same thing. An article on the subject says rotating maps suit following a path and fixed maps suit areas you cross repeatedly ([Game Developer](https://gamedeveloper.com/design/minimap-rotation), **Community**). Rotation also complicates clipping in Roblox; see [spec 1](ui-specs.md#1-minimap-with-rough-and-precise-tiers).
 
 **Phone notes**
 - Make the whole minimap one button that opens the full map. Do not put small buttons on its rim.
@@ -56,7 +56,6 @@ Ids such as `ui-001` point to [index.csv](index.csv), where each row says what e
 
 **Phone notes**
 - Swap the control set on entering the truck. A-Chassis turns the default touch controls off and offers tap or tilt steering (ui-007).
-- Forum feedback says gauges eat phone space and driving buttons belong near the left and right edges ([thread](https://devforum.roblox.com/t/feedback-on-my-a-chassis-mobile-support-system/1615623), **Community**, search snippet only).
 
 **Mistakes seen:** speed in the bottom-right corner (ui-002, ui-004), tiny rows of switches (ui-003), readouts spread over four corners (ui-001).
 
@@ -99,7 +98,7 @@ Ids such as `ui-001` point to [index.csv](index.csv), where each row says what e
 - **Choosing a job:** cards with danger pips and reward pips side by side (ui-037). Use the same pips on the map.
 - **Forming a crew:** one large quick-play button beside the crew options (ui-038).
 - **Finding crewmates:** Roblox's [Friends Locator](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/modules/friends-locator.md) marks distant friends (ui-039, **Official**). Turn off its tap-to-teleport.
-- **Seat picking:** no viewed image shows one. A forum post describes two buttons that swap pilot and gunner seats and reports the character left standing on the seat ([thread](https://devforum.roblox.com/t/switch-vehicle-seats-doesnt-seat-character-leaves-standing-above-seat/3220511), **Community**, search snippet only). Test seat swaps early.
+- **Seat picking:** no viewed image shows one. A forum post describes two buttons that swap pilot and gunner seats and reports the character left standing on the seat ([thread](https://devforum.roblox.com/t/switch-vehicle-seats-doesnt-seat-character-leaves-standing-above-seat/3220511), **Community**). Test seat swaps early.
 - **Phone notes:** seat players first and let them change later. Never block the drive behind a menu.
 
 ## Round and event warnings

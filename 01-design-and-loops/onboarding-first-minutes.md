@@ -10,7 +10,7 @@
 ## Why it matters
 - **Official:** players [hop between games easily, so experiences that get to the fun quickly tend to do better](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/game-design/design-for-roblox.md), and long tutorials cause bounces.
 - **Official:** [first-play bounce rate is a negative recommendation signal](https://github.com/Roblox/creator-docs/blob/main/content/en-us/discovery.md) (checked Dec 2026; ranking rules change).
-- **Measured, second-hand:** a handbook quotes GameAnalytics' 2026 report as [10.3% median next-day return across 500+ large Roblox games](https://github.com/blushneybusiness-glitch/roblox-game-design/blob/main/foundations/02-the-platform.md). We could not open the report. GameAnalytics' 2023 report gave 12-15% for a different sample (search snippet only). Either way, most players only ever see the first session.
+- **Measured:** GameAnalytics' 2026 report gives [10.3% median next-day return across 500+ Roblox games with 1M+ monthly users](https://www.gameanalytics.com/reports/2026-roblox-report). GameAnalytics' 2023 report gave [12-15%](https://gamedevreports.substack.com/p/gameanalytics-key-roblox-and-games) for a different sample (via a summary; the report page itself shows no figure). Either way, most players only ever see the first session.
 - **Measured:** badge counts show how early gates filter people. In a [25 Nov 2026 snapshot](https://github.com/blushneybusiness-glitch/roblox-game-design/blob/main/data/badges.csv), A Dusty Trip's 1,000-metre badge had 25% as many awards as its welcome badge; Doors' first-monster badge ("Out Of My Way") had 55%. Lifetime counts and badges added at different dates make these indicative.
 
 ## What onboarding must do

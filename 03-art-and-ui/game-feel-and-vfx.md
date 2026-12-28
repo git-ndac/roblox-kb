@@ -27,7 +27,7 @@ All **Community**; tune by feel.
 
 | Technique | Start | Note |
 |---|---|---|
-| Hit stop | [0.05 s critical, 0.08 s kill; at most 0.25 s per second](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx/SKILL.md) | One blog suggests [0.04-0.06 s](https://astanahub.com/en/blog/sekret-khitov-v-roblox-chto-takoe-sok-skriptera) (search snippet only) |
+| Hit stop | [0.05 s critical, 0.08 s kill; at most 0.25 s per second](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx/SKILL.md) | — |
 | FOV punch | [+2 to +4 degrees](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx/SKILL.md) | One script should own FOV |
 | Ultimate FOV | [Widen 10-20° over 0.6-1.5 s, release in 0.15-0.25 s](https://github.com/adnvli/vfxskill/blob/main/references/vfx-camera-world.md) | Reserve for big moves |
 | Shake | Trauma value, squared, linear decay | Combine by maximum, not sum |

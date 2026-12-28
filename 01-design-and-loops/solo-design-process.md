@@ -48,7 +48,7 @@ Score 0-2 each. Drop anything with a 0 in the first four rows.
 Choose three with **different riskiest assumptions**, not three versions of one idea. Fill a [loop worksheet](core-and-meta-loops.md#worksheet-loop-design) for each.
 
 ## Step 2: apply MDA to stay honest
-MDA (Hunicke, LeBlanc, Zubek, 2004) separates **mechanics** (rules), **dynamics** (what happens when people play) and **aesthetics** (what they feel). Designers work from rules towards feeling; players meet the feeling first ([paper](https://users.cs.northwestern.edu/~hunicke/MDA.pdf), search snippet only). It lists eight kinds of fun: sensation, fantasy, narrative, challenge, fellowship, discovery, expression, submission (relaxed pastime).
+MDA (Hunicke, LeBlanc, Zubek, 2004) separates **mechanics** (rules), **dynamics** (what happens when people play) and **aesthetics** (what they feel). Designers work from rules towards feeling; players meet the feeling first ([paper](https://users.cs.northwestern.edu/~hunicke/MDA.pdf)). It lists eight kinds of fun: sensation, fantasy, narrative, challenge, fellowship, discovery, expression, submission (relaxed pastime).
 
 | Aesthetic target | Wanted dynamic | Roblox mechanics to try | Evidence in a playtest |
 |---|---|---|---|
@@ -117,7 +117,7 @@ A simple release goes to age-checked players 16+. Reaching under-16s needs more 
 ### Where to find people
 No official recruiting service was found; these are Community suggestions, mostly from DevForum threads seen as search snippets.
 - **Tester swaps.** Offer 15 minutes on another solo developer's game for 15 on yours. Developers are good at finding bugs and poor stand-ins for normal players.
-- **DevForum and creator Discords.** Ask for a specific thing: "10 minutes, phone, tell me where you got stuck". Read each server's rules and channels first ([example thread](https://devforum.roblox.com/t/how-do-i-get-testers-for-my-game/2923849), search snippet only).
+- **DevForum and creator Discords.** Ask for a specific thing: "10 minutes, phone, tell me where you got stuck". Read each server's rules and channels first ([example thread](https://devforum.roblox.com/t/how-do-i-get-testers-for-my-game/2923849)).
 - **People you know.** Friends, siblings, classmates. Best for observing live; use each person as a "first-time player" only once.
 - **A Roblox group.** Invite anyone who enjoyed a test. It becomes your repeat-test pool. A small cosmetic thank-you works better than cash.
 - **A small ad burst.** Useful later, once testers understand the game. See folder 05; ad players can behave differently.

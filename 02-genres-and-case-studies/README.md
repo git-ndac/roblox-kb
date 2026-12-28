@@ -15,6 +15,6 @@ In a hurry? Read the shortlist in the selection guide, then genre-data-2026.
 
 ## How to read the evidence
 - **A link with no mark** was opened and read. In practice that means Roblox's open-source docs and datasets on GitHub.
-- **A link marked †** was seen as a **search snippet only**. This session's network blocked every non-GitHub site, including Roblox's newsroom, DevForum and all news outlets. Open the link before relying on a † claim.
+- **A link marked †** was seen as a **search snippet only**. On 27 Dec 2026 every marked claim was rechecked; results are in `scripts/claim-audit-2026-12.csv`. No † marks remain in this folder's topic pages: each claim was confirmed, corrected or cut.
 - **Interpretation** sections, and genre-loop descriptions with no link, are the author's reasoning, not sourced fact.
 - Player counts are snapshots and carry a date. Trackers disagree, and peak numbers during scheduled events run far above normal play.

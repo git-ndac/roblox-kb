@@ -27,7 +27,7 @@ Roblox then explores with small groups and expands if they respond well. The FAQ
 
 Averages are per user, so small games are not penalised for size. Genre tags are not an explicit ranking factor, but wrong tags cause bounces. Analytics benchmarks do not affect ranking either.
 
-**Older guides are out of date.** In June 2026 Roblox widened RFY from a 7-day to a 28-day view ([newsroom](https://about.roblox.com/newsroom/2026/06/optimizing-discovery-great-games-reach-millions-players-roblox), search snippet only). Roblox also replaced qualified play-through rate with play-through rate plus bounce rate ([DevForum](https://devforum.roblox.com/t/recommended-for-you-algorithm-improvements-that-better-value-long-term-retention/4684575), search snippet only).
+**Older guides are out of date.** In June 2026 Roblox widened RFY from a 7-day to a 28-day view ([newsroom](https://about.roblox.com/newsroom/2026/06/optimizing-discovery-great-games-reach-millions-players-roblox)). Roblox also replaced qualified play-through rate with play-through rate plus bounce rate ([DevForum](https://devforum.roblox.com/t/recommended-for-you-algorithm-improvements-that-better-value-long-term-retention/4684575)).
 
 ## What reduces your reach
 Official causes of reduced exposure:
@@ -39,7 +39,7 @@ Official causes of reduced exposure:
 Audience access also limits reach. Until your game passes review for Kids and Select accounts, only age-checked 16+ players and your trusted friends can play. See [policy-and-safety.md](policy-and-safety.md).
 
 ## When impressions fall
-1. Check the date. **12 October 2026** changed how impressions, clicks and plays are counted, which can lower measured play-through rate slightly. Do not compare across it ([DevForum](https://devforum.roblox.com/t/improved-discovery-measurement-in-creator-analytics/4930122), search snippet only).
+1. Check the date. **12 October 2026** changed how impressions, clicks and plays are counted, which can lower measured play-through rate slightly. Do not compare across it ([DevForum](https://devforum.roblox.com/t/improved-discovery-measurement-in-creator-analytics/4930122)).
 2. Check weekday and season. Saturdays usually peak.
 3. Open Analytics > Acquisition > Home Recommendations. Check the four top signals, then the rest, for D1, D2-7 and D8-28.
 4. Match the drop to an update. D1 fell: onboarding or bugs. Only D8-28 fell: not enough long-term content.

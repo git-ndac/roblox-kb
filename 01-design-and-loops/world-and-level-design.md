@@ -86,4 +86,4 @@ Difficulty should rise in waves with rests, not a straight line. Vertical progre
 ## Sources
 Official: greybox tutorials, strategies, streaming (creator-docs, 24 Dec 2026). Community: gamedev-skills level-design guide (Dec 2026; its examples are for Godot, principles only used here). The zone beats, spawn diagram and triangle rule are our synthesis.
 
-**Gaps:** DevForum map-layout guides such as the [Mad Studio guidebook](https://devforum.roblox.com/t/mad-studio-map-layout-design-guidebook/1246963) looked useful for map sizes by player count but could not be opened (search snippet only). No good evidence was found on hub or lobby layouts.
+**Gaps:** The DevForum [Mad Studio guidebook](https://devforum.roblox.com/t/mad-studio-map-layout-design-guidebook/1246963) gives map sizes by mode, not by player count: all assume about 16 players, with roughly 200x200 studs per 16 players as its rule of thumb (lobby 80x80 to 120x120; free-for-all 180x180 to 240x240; capture the flag 250x450). No good evidence was found on hub or lobby layouts.

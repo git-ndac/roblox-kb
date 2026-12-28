@@ -1,6 +1,6 @@
 # Colour and attention: Pixar's approach, applied to the whole game
 
-Researched 28 December 2026. Pixar sources could only be read as search excerpts, marked †. Claims about Roblox come from its docs, read in full. The game system below is this knowledge base's adaptation, not something Pixar published.
+Researched 28 December 2026. Most sources were opened on 27 Dec 2026; the few that could only be read as search excerpts are marked †. Claims about Roblox come from its docs, read in full. The game system below is this knowledge base's adaptation, not something Pixar published.
 
 ## Key takeaways
 - **Contrast guides the eye, not any particular colour.** A bright object only stands out if its surroundings are quiet.
@@ -14,21 +14,21 @@ Researched 28 December 2026. Pixar sources could only be read as search excerpts
 | Idea | Example | Source |
 |---|---|---|
 | Colour has two jobs: set emotion and steer where people look | Taught in Pixar's own lesson, using *Up* | [Khan Academy, Pixar in a Box](https://www.khanacademy.org/partner-content/hass-storytelling/storytelling-pixar-in-a-box/ah-piab-visual-language/v/color-visual)† |
-| Light tells you where to look | Core purpose of lighting | [The Science Behind Pixar](https://sciencebehindpixar.org/pipeline/lighting)† |
-| Plan the whole film's colour first, as small simple paintings | Ralph Eggleston's colour script for *Toy Story* | [ColorSift](https://colorsift.com/articles/pixar-color-scripts-mapping-movie-emotion)† |
+| Light tells you where to look | Core purpose of lighting | [The Science Behind Pixar](https://sciencebehindpixar.org/pipeline/lighting) |
+| Plan the whole film's colour first, as one strip of abstract colour blocks | Ralph Eggleston's colour script for *Toy Story*, in chalk pastel on black paper | [ColorSift](https://colorsift.com/articles/pixar-color-scripts-mapping-movie-emotion) |
 | Plan with shapes, not detail | Lou Romano's *The Incredibles* script used flat, abstract blocks of colour | [MoMA](https://www.moma.org/audio/playlist/192/2575)† |
 | Let one colour belong to one thing | A pink linked to Ellie in *Up* fades with the sunset | [Khan Academy](https://www.khanacademy.org/partner-content/hass-storytelling/storytelling-pixar-in-a-box/ah-piab-visual-language/v/color-visual)† |
-| Saturation follows emotion | *Up* starts rich, drains after Ellie's death, then returns | [SlashFilm](https://www.slashfilm.com/503975/cool-stuff-lou-romanos-color-script-for-pixars-up/)† |
-| Separate worlds by temperature | *Ratatouille*: cool for rats, warm for humans | [Straight](https://www.straight.com/article-150303/expert-lighting-makes-rat-tale)† |
+| Saturation follows emotion | *Up* starts rich, drains after Ellie's death, then returns | [SlashFilm](https://www.slashfilm.com/503975/cool-stuff-lou-romanos-color-script-for-pixars-up/) |
+| Separate worlds by temperature | *Ratatouille*: where the rats live is cool, yet Sharon Calahan kept warm tones in the dark | [AWN](https://www.awn.com/print/animationworld/ratatouille-pixar-style-bon-app-tit) |
 | Hold colour back when it matters | On *Coco*, Danielle Feinberg describes cutting some serious scenes to one or two colours | [CU Independent](https://cuindependent.org/2017/11/13/boulder-shines-pixar-coco-arts/)† |
-| Separate the subject from its background | Bright light behind a character outlines it | [Pixar RenderMan training](https://renderman.pixar.com/only-a-dream)† |
+| Separate the subject from its background | Bright light behind a character outlines it | [Pixar RenderMan training](https://renderman.pixar.com/only-a-dream) |
 
 Fan articles often give exact saturation percentages for Pixar films. No reliable source was found for those, so they are left out.
 
 ### Does it hold up outside film?
-- Vision research finds that one differently coloured item is found quickly even in a crowd, but **the effect weakens when nearby colours are similar** ([review of studies](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00036/full)†). Researchers disagree on how automatic it is.
+- Vision research finds that one differently coloured item is found quickly even in a crowd, but **the effect weakens when nearby colours are similar** ([summary in Frey et al. 2011](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2011.00036/full)). Researchers disagree on how automatic it is.
 - Differences in brightness and size also attract attention ([study](https://link.springer.com/article/10.1007/s00426-006-0077-z)†).
-- Level designers warn that [the more things compete for attention, the less each one gets](https://www.gamedeveloper.com/design/level-design-lesson-17-color-contrast)†.
+- Level designers warn that [the more things compete for attention, the less each one gets](https://www.gamedeveloper.com/design/level-design-lesson-17-color-contrast).
 - Roblox gives the same advice: make a point of interest [contrast with its environment](https://github.com/Roblox/creator-docs/blob/main/content/en-us/tutorials/use-case-tutorials/vfx/create-volcanoes.md), and [movement stands out when everything else is still](https://github.com/Roblox/creator-docs/blob/main/content/en-us/tutorials/curriculums/core/building/create-basic-visual-effects.md) (**Official**).
 
 ## The system
@@ -77,7 +77,7 @@ Paint each row as a simple block of 3-4 colours, side by side. If you can't tell
 - Build in grey first. Then colour **only** what the player needs, and see if a stranger finds the way.
 - Put the strongest contrast at the goal, and make the route to it a series of smaller ones.
 - Give each region one main colour, so players can say "meet in the red canyon".
-- Mark climbable or usable things consistently. A painted ledge is [often criticised](https://en.wikipedia.org/wiki/Yellow_paint_debate)† when it looks out of place, so prefer a believable object: cloth, rope, a lamp or worn edges.
+- Mark climbable or usable things consistently. Yellow paint is highly visible, but [players may find it immersion-breaking](https://en.wikipedia.org/wiki/Yellow_paint_debate), so prefer a believable object: cloth, rope, a lamp or worn edges.
 - Never use a loud colour for decoration. One cyan flower patch weakens every cyan goal.
 
 ### Lighting and weather

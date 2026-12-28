@@ -18,7 +18,7 @@
 
 Sources: [lighting docs](https://github.com/Roblox/creator-docs/blob/main/content/en-us/environment/lighting.md) and [class reference](https://github.com/Roblox/creator-docs/blob/main/content/en-us/reference/engine/classes/Lighting.yaml), **Official**. "Start with" values are this KB's suggestions.
 
-**Reading older tutorials** ([announcement](https://devforum.roblox.com/t/3401512), Jul 2025, search snippet only):
+**Reading older tutorials** ([announcement](https://devforum.roblox.com/t/3401512), Jul 2025):
 
 | Old Technology | New equivalent |
 |---|---|
@@ -80,7 +80,7 @@ Match the lower half of the skybox to the far terrain colour so the horizon blen
 - Keep enough ambient to see walls and floor. Use contrast and sound for fear.
 - Give the flashlight a wide, soft cone; test at arm's length on a phone in a bright room.
 - Add a brightness slider that adjusts ExposureCompensation locally.
-- Do not stack legacy fog, dense Atmosphere and smoke. Developers report [mobile becoming unplayable](https://devforum.roblox.com/t/overloading-fog-makes-mobile-unplayable/4059222) (**Community**, search snippet only).
+- Do not stack legacy fog, dense Atmosphere and smoke. One developer reports an [overloaded fog trick that looks fine on PC but renders completely dark on mobile](https://devforum.roblox.com/t/overloading-fog-makes-mobile-unplayable/4059222) (**Community**); a reply suggests disabling it on mobile and using ColorCorrection instead.
 
 ## Performance
 From the [performance guide](https://github.com/Roblox/creator-docs/blob/main/content/en-us/performance-optimization/improve.md) (**Official**):

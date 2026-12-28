@@ -19,7 +19,7 @@
 
 Claude Code's docs draw a similar line: [skills run in the main conversation, subagents in an isolated one](https://code.claude.com/docs/en/sub-agents). Subagents suit self-contained work with a summary at the end. The main session suits iterative work and phases that share context.
 
-On job titles: a Wharton study found expert personas gave no consistent accuracy benefit on hard factual questions ([report](https://arxiv.org/abs/2512.05858), December 2025, search snippet only). It did not test coding or agents with tools. Write what the role must check, not "you are a senior engineer with 20 years of experience".
+On job titles: a December 2025 study found expert personas gave no consistent accuracy benefit on hard factual questions ([report](https://arxiv.org/abs/2512.05858)). It did not test coding or agents with tools. Write what the role must check, not "you are a senior engineer with 20 years of experience".
 
 ## Recommended roles
 
@@ -98,10 +98,10 @@ Splitting feature and test writing is discouraged by Anthropic, because the feat
 
 | System | Roles | What it shows |
 |---|---|---|
-| [GameGPT](https://arxiv.org/abs/2310.08067) (2023, revised 2025) | Designer, manager, plan and task reviewers, engineers, tester | A framework description. No comparison results found (search snippet only) |
-| [ChatDev, as tested in the MAST study](https://arxiv.org/abs/2503.13657) (2025) | Simulated software company | 33% correctness on one programming benchmark; better prompts and structure helped but were not enough (search snippet only) |
-| [UniGen](https://arxiv.org/html/2509.26161v1) (2025) | Coordinated agents, Unity | Reports 91.4% less development time on three prototypes. No single-agent comparison found (search snippet only) |
-| [AutoUE](https://aclanthology.org/2026.findings-acl.111/) (2026) | Asset, scene, code and playtest agents, Unreal | Reports a dataset and automated playtest pipeline. Results not checked (search snippet only) |
+| [GameGPT](https://arxiv.org/abs/2310.08067) (2023, revised 2025) | Designer, manager, plan and task reviewers, engineers, tester | A framework description. No comparison results found |
+| [ChatDev, as tested in the MAST study](https://arxiv.org/abs/2503.13657) (2025) | Simulated software company | 25% accuracy on ProgramDev; better prompts (34.4%) and a new structure (40.6%) helped but were not enough |
+| [UniGen](https://arxiv.org/html/2509.26161v1) (2025) | Coordinated agents, Unity | Reports 91.4% less development time on three prototypes. No single-agent comparison found |
+| [AutoUE](https://aclanthology.org/2026.findings-acl.111/) (2026) | Asset, scene, code and playtest agents, Unreal | Reports a dataset and automated playtest pipeline. Results not checked |
 | [Anthropic's harness](https://www.anthropic.com/engineering/harness-design-long-running-apps) (March 2026) | Planner, builder, evaluator, in sequence | One game-maker comparison: solo $9 with broken play mode, harness $200 with working play mode. One example, different budgets |
 | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (MIT, read at its 2026-11-09 commit) | 49 agents, 75 skills. Web, Godot, Unity, Unreal; no Roblox set | **Some results.** See below |
 | [roblox-brain](https://github.com/TabooHarmony/roblox-brain) (MIT) | No agents; 23 skills | **Some results.** On 85 cases, tasks fully passed rose from 52% without skills to 79% with them. Author's own test, one model, November 2026 |

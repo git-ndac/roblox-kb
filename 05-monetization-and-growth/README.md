@@ -14,6 +14,6 @@ How Roblox games find players, earn money and operate. Facts were checked on **2
 
 **New here?** Read the first half of policy-and-safety (it limits who can play), then the launch checklist, then discovery.
 
-**Source limits.** Only GitHub could be opened during research. DevForum, Roblox's newsroom, the SEC and third-party sites were read as search extracts and are marked "search snippet only". Verify those before relying on them.
+**Source limits.** During the first research pass only GitHub could be opened, and other claims were marked "search snippet only". On 27 Dec 2026 every marked claim was rechecked; results are in `scripts/claim-audit-2026-12.csv`. No marks remain in this folder's topic pages.
 
 **Recheck first:** DevEx and Wallet dates, the brand-deal fee start (January or March 2027), the May 2027 chat deadline, and the Kids and Select thresholds.

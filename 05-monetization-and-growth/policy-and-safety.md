@@ -10,7 +10,7 @@
 - Using someone else's characters without a licence can remove your game at any time, even if it is free or credited.
 
 ## Who can play your game
-[Kids and Select](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/publishing/kids-and-select.md) launched worldwide in June 2026 ([newsroom](https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available), search snippet only).
+[Kids and Select](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/publishing/kids-and-select.md) launched worldwide in June 2026 ([newsroom](https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available)).
 
 | Account | Age | Ratings allowed | Chat |
 |---|---|---|---|
@@ -74,7 +74,7 @@ From the [chat guidelines](https://github.com/Roblox/creator-docs/blob/main/cont
 - Check `CanUserChatAsync` and hide chat buttons that will not work.
 - **By May 2027**, preset phrases must use Quick Words, and [platform-integrated chat](https://github.com/Roblox/creator-docs/blob/main/content/en-us/chat/platform-integrated-chat.md) will be required for all games. Your code will no longer be able to read message text, so plan replacements for custom chat windows and chat-parsed commands.
 
-Age checks have been required for chat worldwide since January 2026, with people chatting mainly within similar age groups ([Roblox](https://about.roblox.com/newsroom/2026/01/roblox-age-checks-required-to-chat), search snippet only).
+Age checks have been required for chat worldwide since January 2026, with people chatting mainly within similar age groups ([Roblox](https://about.roblox.com/newsroom/2026/01/roblox-age-checks-required-to-chat)).
 
 **Design for silent players:** pings, emotes, contextual markers and clear roles. Test co-op with chat switched off.
 
@@ -90,7 +90,7 @@ Age checks have been required for chat worldwide since January 2026, with people
 - Promoting your own merch can count as advertising too.
 
 ## Regional issues
-- **Availability:** Roblox may [hide a game in one country](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/promotion/regional-content-availability.md) without affecting others. Whole-platform blocks have been reported in countries including Russia, Turkey, Iraq, Qatar and Egypt ([Wikipedia](https://en.wikipedia.org/wiki/Censorship_of_Roblox), search snippet only). Status changes; do not build a plan on one market.
+- **Availability:** Roblox may [hide a game in one country](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/promotion/regional-content-availability.md) without affecting others. Whole-platform blocks have been reported in countries including Russia, Turkey, Iraq, Qatar and Egypt; Russia's block was lifted in June 2026 ([Wikipedia](https://en.wikipedia.org/wiki/Censorship_of_Roblox)). Status changes; do not build a plan on one market.
 - **Loot-box law** (search snippets only, verify locally):
   - Brazil: banned since 17 March 2026 in games aimed at or likely to be used by minors ([overview](https://www.ascjogos.org.br/en/post/brazil-loot-box-ban-eca-digital-kids-games)).
   - Belgium: regulator treated paid loot boxes as illegal gambling in 2018.

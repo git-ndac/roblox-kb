@@ -70,6 +70,6 @@ Split work by *what each worker needs to know*, not by job title. A designer, pr
 
 ## Gaps
 
-- arXiv, DevForum, Cognition and similar sites could not be opened from this environment. Claims from them are marked "(search snippet only)" and should be checked before you rely on them.
+- Claims first read only in search results were marked "(search snippet only)". On 27 Dec 2026 every marked claim was rechecked; results are in `scripts/claim-audit-2026-12.csv`. No marks remain in this folder's topic pages.
 - No controlled comparison of one versus several agents on a complete game was found.
 - No measured limit was found for how many agents one developer can supervise.

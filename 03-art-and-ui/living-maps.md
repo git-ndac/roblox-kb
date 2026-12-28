@@ -1,6 +1,6 @@
 # Living maps: motion, sound and reaction on a budget
 
-Researched 28 December 2026. Nobody has played these games for this page. Community and news sources could only be read as search excerpts, marked †. Roblox docs and sample code were read in full.
+Researched 28 December 2026. Nobody has played these games for this page. Most community and news sources were opened on 27 Dec 2026; those that could only be read as search excerpts are marked †. Roblox docs and sample code were read in full.
 
 ## Key takeaways
 - **Give the world a cause.** The strongest examples let one thing, such as a storm, a fire or nightfall, change sky, light, sound and gameplay together.
@@ -17,9 +17,9 @@ Researched 28 December 2026. Nobody has played these games for this page. Commun
 | **Duvall Drive sound** ([Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/the-mystery-of-duvall-drive/design-dark-soundscapes.md)) | There is always a more interesting sound further away. Rain sounds different on glass, plastic and roofs | Use sound to pull players onward |
 | **Beyond the Dark** (Roblox showcase, [Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/beyond-the-dark/sound-design.md)) | One 2D sound bed plus 50 placed 3D sounds. Walking up to a waterfall turns the general bed down | Local sound replaces the bed; it doesn't pile on top |
 | **DOORS** ([wiki](https://doors-game.fandom.com/wiki/Rush)†) | Lights flicker for about two seconds before Rush arrives | Make the room itself the warning |
-| **99 Nights in the Forest** ([review](https://games.gg/99-nights-in-the-forest/)†) | Bunnies and soft light by day, danger at night. Feeding the fire pushes the fog back | Let the player's action visibly change the world |
-| **Grow a Garden** ([guide](https://beebom.com/grow-a-garden-weather-events/)†) | Rain darkens the sky and changes crops. Lightning strikes individual plants | Weather that matters, not just weather you see |
-| **Fisch** ([wiki](https://fischipedia.org/wiki/Weather)†) | Weather changes each day and night cycle and affects which fish bite | Give players a reason to look up |
+| **99 Nights in the Forest** ([review](https://games.gg/99-nights-in-the-forest/)) | Quiet clearings under bright skies by day; at night shadows deepen and the campfire's glow becomes a safe haven that keeps the Deer away | Let the player's action visibly change the world |
+| **Grow a Garden** ([guide](https://beebom.com/grow-a-garden-weather-events/)) | Rain boosts the Wet mutation (2x sale value); thunderstorms apply the Shocked mutation (100x price) | Weather that matters, not just weather you see |
+| **Fisch** ([wiki](https://fischipedia.org/wiki/Weather)) | Weather changes each day and night cycle and affects which fish bite | Give players a reason to look up |
 | **Adopt Me** ([guide](https://www.bloxb.com/news/how-to-master-the-different-weather-in-adopt-me-weather-needs-update)†) | Rotating weather transforms the whole map | Reuse one map with several moods |
 
 The pattern across them is this page's interpretation: **the world changes, players notice, and it affects what they do.** No source measured how much any of this improves retention.
@@ -30,7 +30,7 @@ Build them in this order and stop when the map feels right.
 ### 1. Sound bed
 - **Bed:** one quiet, looping, non-positional sound per region. The world should never be fully silent.
 - **Spots:** positional loops on things that would make noise, such as a stream, generator or flag.
-- **One-shots:** a bird, creak or distant thunder [at random gaps over the bed](https://devforum.roblox.com/t/ambientsorcery%E2%80%99s-tutorial-1-creating-compelling-environmental-audio/3507022)†. Try 10-30 seconds apart. Vary pitch slightly and never repeat the last clip.
+- **One-shots:** a bird, creak or distant thunder [at random gaps over the bed](https://devforum.roblox.com/t/ambientsorcery%E2%80%99s-tutorial-1-creating-compelling-environmental-audio/3507022). Try 10-30 seconds apart. Vary pitch slightly and never repeat the last clip.
 - **Free variety:** layer two loops of different lengths. A 5-second and a 6-second loop only repeat together every 30 seconds ([Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/beyond-the-dark/sound-design.md)).
 - **Large sources:** turn on `SoundService.VolumetricAudio` and put the sound in an invisible part the size of the source, such as rain across a whole roof.
 - **Priority:** use a sidechain compressor so gameplay sounds turn ambience down ([Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/sound/groups.md)).
@@ -95,7 +95,7 @@ Based on Roblox's [performance guide](https://github.com/Roblox/creator-docs/blo
 5. **Avoid stacked transparency.** Fog cards, leaves and smoke overlapping on screen are a common way to slow a phone.
 6. **Decoration is inert:** anchored, with `CanCollide`, `CanTouch` and `CanQuery` off, and `CastShadow` off on small or moving pieces.
 7. **Change emitters in steps.** Property changes on emitters can be expensive. Roblox's own weather sample changes rain rate in [ten steps](https://github.com/Roblox/resources/blob/main/experiences/weather-island/src/ServerScriptService/WeatherSystem/RainField.luau), not every frame.
-8. **Don't guess a mover.** `BulkMoveTo` helps when moving parts is a proven bottleneck; setting `CFrame` is usually fast enough ([Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/reference/engine/classes/WorldRoot.yaml)). Developers [disagree](https://devforum.roblox.com/t/skinnedgrass-performant-interactive-foliage/3364812)† on whether skinned bones or `BulkMoveTo` is faster for grass.
+8. **Don't guess a mover.** `BulkMoveTo` helps when moving parts is a proven bottleneck; setting `CFrame` is usually fast enough ([Official](https://github.com/Roblox/creator-docs/blob/main/content/en-us/reference/engine/classes/WorldRoot.yaml)). For grass, the SkinnedGrass author [measured bone transforms about 3-4x faster than `BulkMoveTo`](https://devforum.roblox.com/t/skinnedgrass-performant-interactive-foliage/3364812) (2,000 bones 0.99 ms vs 2,000 MeshParts 3.43 ms), though static MeshParts were slightly cheaper than static skinned meshes.
 9. **Respect `GuiService.ReducedMotionEnabled`.**
 
 ### Rain and storms

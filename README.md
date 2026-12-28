@@ -42,7 +42,7 @@ Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](
 | [starter](starter/README.md) | A Luau project to copy into a new game: saving, checked remotes, purchases, settings, HUD, tests |
 
 ## How far to trust it
-- Many non-GitHub pages couldn't be opened during research. Claims read only in search results are marked "search snippet only" or †. Open the source before relying on one.
+- Claims first read only in search results were marked "search snippet only" or †. On 27 Dec 2026 all 157 marked claims in topic pages were rechecked: 104 confirmed, 27 corrected, 18 cut and 8 kept (still unreachable, but a decision rests on them, so the mark stays). Results: `scripts/claim-audit-2026-12.csv`. Three marked claims in [08-release-strategy/README.md](08-release-strategy/README.md) were not rechecked. Open the source before relying on any remaining mark.
 - Nothing was run in Roblox Studio unless a page says so. The starter project's automatic checks (format, lint, types, 40 unit tests, build) pass; its Studio results are in [starter/TESTED.md](starter/TESTED.md). Other code samples, setup steps and agent templates are untested in Studio.
 - Fees, policies and tools change often. Check the date on a page, then the live Roblox docs.
 

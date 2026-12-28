@@ -22,4 +22,4 @@ For examples from real games, see the [reference library](../09-reference-librar
 ## Evidence notes
 - **Official** facts come from the [Roblox creator-docs source](https://github.com/Roblox/creator-docs), updated 24 Dec 2026.
 - **Community** numbers are mostly from GitHub guides whose authors measured their own work. Treat them as starting points.
-- DevForum, the Roblox newsroom and the Creator Hub site could not be opened from the research environment. Claims from them are marked "search snippet only"; open the link before relying on one.
+- Claims whose source could only be read in search results are marked "search snippet only" or †. On 27 Dec 2026 every marked claim was rechecked; results are in `scripts/claim-audit-2026-12.csv`. A few marks remain in `color-and-attention.md`, `living-maps.md` and `art-style-catalogue.md`, where the source still couldn't be opened; open the link before relying on one.

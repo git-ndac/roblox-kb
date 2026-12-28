@@ -34,7 +34,7 @@ Raycer's defaults make a useful baseline: top speed 90 studs/s, acceleration 60,
 - Use one `VehicleSeat` for the driver and plain `Seat`s for crew, all joined to the truck.
 - Clients can fake physics they own, including touches (**Official**, same page). The server should judge: is the truck near the storm, did it stay long enough, did it move at a possible speed?
 - For races where cheating matters, look at Roblox's [Server Authority notes](https://github.com/Roblox/creator-docs/blob/main/content/en-us/projects/server-authority/techniques.md) and Racing template (**Official**).
-- Simulating suspension for every car on the server is a [known cost concern](https://devforum.roblox.com/t/minimising-load-on-server-with-scripted-suspension/479791) (search snippet only).
+- Simulating suspension for every car on the server is a [known cost concern](https://devforum.roblox.com/t/minimising-load-on-server-with-scripted-suspension/479791).
 
 ## Wind on a driven truck
 Apply it on the driver's device, scaled by mass, and reduce tyre grip near the core. Full recipe, formula and tier table: [recipe 4](effect-recipes.md#4-wind-on-a-truck).
@@ -56,7 +56,7 @@ Keep one truck model. Each upgrade changes one or two config values and one visi
 - These values are our suggestions. Cap the top truck so it still fears the biggest tornado.
 
 ## Touch driving
-- Test the default thumbstick and custom pedals. One DevForum poster found the [thumbstick poor for a vehicle](https://devforum.roblox.com/t/mobile-buttons-for-vehicleseat/1791563), and another user moved to on-screen buttons (search snippet only).
+- Test the default thumbstick and custom pedals. One DevForum poster found the [thumbstick poor for a boat](https://devforum.roblox.com/t/mobile-buttons-for-vehicleseat/1791563) and worked on on-screen buttons instead.
 - Send touch, keyboard and gamepad through one [Input Action](https://github.com/Roblox/creator-docs/blob/main/content/en-us/input/input-action-system.md) (**Official**).
 - Our suggestion: steer with the left thumb, pedals under the right, one large action button above them. Accelerate automatically as an option. Passengers get different buttons.
 - Use `ThrottleFloat` and `SteerFloat`. `Throttle` and `Steer` are deprecated.
@@ -67,7 +67,7 @@ Keep one truck model. Each upgrade changes one or two config values and one visi
 
 ## Decks, balls and ropes
 - **Ferry:** a physics deck held by align constraints, with tilt computed from weight, is [recipe 9](effect-recipes.md#9-tilting-ferry-deck). Threads report [characters slipping on boats over time](https://devforum.roblox.com/t/character-starts-slipping-on-boat-at-around-71s/3281079) (title only, page not opened).
-- **Snowball:** one reply suggests [spinning the ball with AngularVelocity and capping its speed](https://devforum.roblox.com/t/smooth-ball-movement/3907481/8) (search snippet only). See [recipe 8](effect-recipes.md#8-growing-snowball).
+- **Snowball:** one reply suggests [spinning the ball with AngularVelocity and capping its speed](https://devforum.roblox.com/t/smooth-ball-movement/3907481/8). See [recipe 8](effect-recipes.md#8-growing-snowball).
 - **Bait line:** RopeConstraint has a [built-in winch](https://github.com/Roblox/creator-docs/blob/main/content/en-us/physics/constraints/rope.md) (**Official**). See [recipe 10](effect-recipes.md#10-bite-and-reel-with-a-player-as-bait).
 
 ## Deprecated names in older tutorials

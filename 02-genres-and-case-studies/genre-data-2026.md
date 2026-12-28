@@ -32,7 +32,7 @@ Games are counted on the 10 charts that rank all genres together (600 games). Pl
 | Party & casual | 4 | 2 | 5,130 |
 | Strategy (includes tower defense) | 3 | 3 | 3,869 |
 
-ROLearn's separate November tracking gives a similar shape: simulation 41.7%, survival 13.5%, roleplay 9.2%, action 7.9%, RPG 4.5% ([ROLearn](https://rolearn.dev/trend-reports/roblox-market-report-2026-11/)†).
+ROLearn's separate November tracking gives a similar shape: simulation 41.7%, survival 13.5%, roleplay 9.2%, action 7.9%, RPG 4.5% ([ROLearn](https://rolearn.dev/trend-reports/roblox-market-report-2026-11/)).
 
 ### What is rising
 From [dataset A's rising/falling test](https://github.com/clipclip-io/roblox-chart-data/blob/main/data/genre_change.csv), comparing chart games made in 2026 with older ones:
@@ -81,19 +81,19 @@ Peaks come from varied sources. "15 Nov 2026" is dataset B.
 
 | Game | Reported peak | 15 Nov 2026 |
 |---|---|---|
-| Steal a Brainrot | about 25.4M, Oct 2025 ([PocketGamer.biz](https://www.pocketgamer.biz/robloxs-steal-a-brainrot-becomes-first-game-to-surpass-25m-concurrent-players/)†); [Guinness](https://www.guinnessworldrecords.com/world-records/503322-most-concurrent-players-for-a-videogame-made-in-roblox)† says 25.87M | 71,592 |
-| Grow a Garden | 22.3M, 23 Aug 2025 ([Wikipedia](https://en.wikipedia.org/wiki/Grow_a_Garden)†) | 19,777 |
-| 99 Nights in the Forest | about 14M ([search summary of the PCGamesN interview and others](https://www.pcgamesn.com/roblox/99-nights-in-the-forest-interview)†) | 236,794 |
-| +1 Speed Keyboard Escape | 7.26M, 18 Jul 2026 ([Rolimons](https://www.rolimons.com/game/95082159892680)†) | 36,658 |
-| Dress to Impress | 1.5M-1.7M, reports vary ([Lootbar](https://www.lootbar.com/blog/en/dress-to-impress-biggest-games-without-combat.html)†) | 103,994 |
-| Brookhaven (2020) | about 0.8M as reported around the 2025 sale† | 599,567 |
+| Steal a Brainrot | about 25.4M, Oct 2025 ([PocketGamer.biz](https://www.pocketgamer.biz/robloxs-steal-a-brainrot-becomes-first-game-to-surpass-25m-concurrent-players/)); [Guinness](https://www.guinnessworldrecords.com/world-records/503322-most-concurrent-players-for-a-videogame-made-in-roblox) says 25.87M | 71,592 |
+| Grow a Garden | 22.3M, 23 Aug 2025 ([Wikipedia](https://en.wikipedia.org/wiki/Grow_a_Garden)) | 19,777 |
+| 99 Nights in the Forest | about 14M ([DevForum spotlight](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)) | 236,794 |
+| +1 Speed Keyboard Escape | 7.26M, 18 Jul 2026 ([Rolimons](https://www.rolimons.com/game/95082159892680)) | 36,658 |
+| Dress to Impress | about 1.5M ([RoWatcher](https://rowatcher.com/news/dress-to-impress-how-a-teen-developer-s-fashion-game-hit-9-7-billion-visits)); [Wikipedia](https://en.wikipedia.org/wiki/Dress_to_Impress_(video_game)) gives 651K as its 2024 high | 103,994 |
+| Brookhaven (2020) | about 0.8M, undated ([Wikipedia](https://en.wikipedia.org/wiki/Doors_(game))) | 599,567 |
 | Blox Fruits (2019) | not found | 404,883 |
 | Adopt Me! (2017) | not found | 238,069 |
 
-Do not read peak-to-now as "lost 99% of its fans". Multi-million peaks are short spikes around scheduled events. Grow a Garden once fell to 7.6M within an hour of a spike ([Wikipedia summary](https://en.wikipedia.org/wiki/Grow_a_Garden)†). Monthly averages are fairer: Max Power Gaming found that among 28 games that had peaked above 1M, the median drop from peak was 90.9%, and 57% averaged at least 90% below their best month by September 2026 ([Max Power Gaming](https://www.maxpowergaming.co/post/the-million-player-curse-why-roblox-s-biggest-hits-struggle-to-last)†).
+Do not read peak-to-now as "lost 99% of its fans". Multi-million peaks are short spikes around scheduled events. Grow a Garden once fell to 7.6M within an hour of a spike ([Wikipedia summary](https://en.wikipedia.org/wiki/Grow_a_Garden)). Monthly averages are fairer: Max Power Gaming found that among 28 games that had peaked above 1M, the median drop from peak was 90.9%, and 57% averaged at least 90% below their best month by September 2026 ([Max Power Gaming](https://www.maxpowergaming.co/post/the-million-player-curse-why-roblox-s-biggest-hits-struggle-to-last)).
 
 ## Other computed facts (dataset B)
-- The top 10 games held 30% of sampled players and the top 100 held 63%. ROLearn, using a wider base and monthly averages, reports 17.4% and 36.9% ([ROLearn](https://rolearn.dev/trend-reports/roblox-market-report-2026-11/)†). Use ROLearn's for "how concentrated is Roblox"; B's sample leans toward known games.
+- The top 10 games held 30% of sampled players and the top 100 held 63%. ROLearn, using a wider base and monthly averages, reports 17.4% and 36.9% ([ROLearn](https://rolearn.dev/trend-reports/roblox-market-report-2026-11/)). Use ROLearn's for "how concentrated is Roblox"; B's sample leans toward known games.
 - 87% of games with 1,000+ players had been updated in the previous 30 days, against 34% of the whole sample. Cause runs both ways: live games get updated because they have players.
 - 39 of 187 games with over 1 billion visits had fewer than 1,000 players. Lifetime visits do not show current health.
 - 105 of 744 games with 1,000+ players (14%) belong to a personal account rather than a group. That is not a count of solo developers, since solo developers often use groups.
@@ -105,4 +105,4 @@ Do not read peak-to-now as "lost 99% of its fans". Multi-million peaks are short
 - Time of day and Halloween events affect the November snapshots.
 
 ## Sources
-Opened: datasets A, B and C above. Everything marked † was a search snippet only.
+Opened: datasets A, B and C above, and the linked sources. Every linked source was rechecked on 27 Dec 2026; outcomes are in `scripts/claim-audit-2026-12.csv`.

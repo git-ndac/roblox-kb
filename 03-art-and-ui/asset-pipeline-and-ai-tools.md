@@ -33,7 +33,7 @@ Source: [texture specs](https://github.com/Roblox/creator-docs/blob/main/content
 
 **Conflict on maximum size**
 - That page says up to 4096×4096 is supported, and also states a 1024×1024 maximum for texture maps.
-- Announcements describe [4K texture rendering](https://devforum.roblox.com/t/4316229) (2026, search snippet only).
+- Announcements describe [4K texture rendering](https://devforum.roblox.com/t/4316229) (Jan 2026).
 - A community guide reports a [2048 map staying gray in its client test](https://github.com/RoDesignerAI/roblox-skills/blob/main/plugins/roblox-skills/skills/roblox-blender-export/SKILL.md).
 - Practical rule: ship 1024 or less. Use more only for a hero asset tested on real devices.
 

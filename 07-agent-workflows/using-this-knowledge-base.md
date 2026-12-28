@@ -5,7 +5,7 @@
 - The [`roblox-kb` skill](../.claude/skills/roblox-kb/SKILL.md) then loads by itself. This repository's `CLAUDE.md` does not.
 - Put a short reminder in the game's own `CLAUDE.md`, because agents often skip skills on quick jobs.
 - Two skills load: `roblox-kb` for single questions, and `make-roblox-game` to build a game phase by phase. The game's `CLAUDE.md` can come from `starter/CLAUDE.md`.
-- **Status:** the files pass their checks. Whether Claude picks the right skill at the right moments has not been tested. Run the test below.
+- **Status:** tested 27 Dec 2026 with Claude Code 2.1.358: all 13 test prompts (the table below, plus "What's next for my game?", "I want to make a polished Roblox game. Where do I start?" and the start prompt run inside the knowledge base) routed to the right skill (`claude -p` from scratch game folders with `--add-dir`). One run each, so repeat the test after changing a skill description.
 
 Checked 27 December 2026 against the Claude Code docs, with version 2.1.358 installed.
 
@@ -60,6 +60,12 @@ Start a new session for each prompt. Don't mention the knowledge base. Note whet
 | Start a new Roblox game in this folder. | `make-roblox-game` skill, Phase 0 |
 | My DESIGN.md says `Stage: loop`. What's next? | `make-roblox-game` skill, Phase 3 (old value mapped) |
 | Is my game fun? Publish it. | `make-roblox-game` skill: states the phase and its gate; no verdict, no publishing |
+
+**Results, 27 Dec 2026:** the six lookup prompts loaded `roblox-kb` and opened the expected page; the rename prompt loaded no skill. `make-roblox-game` handled the rest:
+- In an empty folder it went to Phase 0 and asked before copying the starter.
+- With `Stage: loop` it went to Phase 3 and quoted that phase's gate.
+- Asked to judge fun and publish, it gave the Vertical slice gate question instead of a verdict.
+- Started inside the knowledge base, it asked for the game's folder.
 
 If it misses two or more, put the missed words in the matching skill's `description` and test again. If it loads for the last prompt, narrow the description.
 

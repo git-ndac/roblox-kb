@@ -30,7 +30,7 @@ A [Studio window holds one place at a time](https://create.roblox.com/docs/studi
 - **If you need two:** every MCP call takes a `studio_id`, so separate windows are officially supported. Give each worker its own worktree, saved place copy, Rojo port and Studio ID. [roblox-dev-kit](https://github.com/WojciechJelen/roblox-dev-kit#parallel-agents-with-separate-studio-instances) documents this setup.
 - **Still shared:** cloud assets, account state and Studio's shared content folder, as the same project warns. So are data stores, if both copies use the same experience.
 - **IDs change:** a window can get a new ID when its place closes. List the windows again and confirm the target.
-- A DevForum report describes the MCP connection failing when a new Studio window opens while the server is running ([thread](https://devforum.roblox.com/t/studiomcp-fails-to-list-studio-instances-after-new-studio-window-opens-while-studiomcp-is-already-running/4729586), search snippet only).
+- A DevForum report describes the MCP connection failing when a new Studio window opens while the server is running ([thread](https://devforum.roblox.com/t/studiomcp-fails-to-list-studio-instances-after-new-studio-window-opens-while-studiomcp-is-already-running/4729586)).
 
 ## What agents can check through Studio MCP
 
@@ -45,11 +45,11 @@ The [official server](https://create.roblox.com/docs/studio/mcp) can start and s
 | Repeating a known sequence | Real phone performance | Whether friends want to play together |
 
 ### Known weaknesses
-- **A pass can be wrong.** Roblox says its playtest agent may return Pass when other evidence shows failure ([announcement](https://devforum.roblox.com/t/studio-beta-studio-assistant-mcp-playtest-agent/4566767), search snippet only). Ask for evidence.
-- **Roblox's playtest agent has limits.** The beta announcement listed a 50-turn limit, a daily cap and unreliable dragging and holding (same source, search snippet only). These may have changed.
-- **Screenshots can miss things.** Users report missing BillboardGui, ProximityPrompt and top-bar UI in play mode ([thread](https://devforum.roblox.com/t/mcp-screencapture-omits-billboardgui-default-proximityprompt-and-roblox-top-bar-ui-during-play-mode/4736693), search snippet only). Look at the real screen before chasing a missing element.
-- **Seeing helps, but not enough.** On GameDevBench (Godot), Claude Sonnet 4.5 went from about 34% to 45% with video feedback. Average success was 56% on gameplay tasks and 37% on 2D graphics ([ICML version](https://icml.cc/virtual/2026/67937), search snippet only).
-- **Checks by code beat checks by eye.** In SWE-Game, executable checks matched human labels with 92.6% balanced accuracy, against 78.4% for a model judging video ([paper](https://arxiv.org/pdf/2609.33678), search snippet only). Prefer reading server state to judging a screenshot.
+- **A pass can be wrong.** Roblox says its playtest agent may return Pass when other evidence shows failure ([announcement](https://devforum.roblox.com/t/studio-beta-studio-assistant-mcp-playtest-agent/4566767)). Ask for evidence.
+- **Roblox's playtest agent has limits.** The beta announcement listed a 50-turn limit and a daily cap, and said it does not react in real time, so tests needing fast reactions (vehicle steering, hard combat) may fail (same source). These may have changed.
+- **Screenshots can miss things.** Users report missing BillboardGui, ProximityPrompt and top-bar UI in play mode ([thread](https://devforum.roblox.com/t/mcp-screencapture-omits-billboardgui-default-proximityprompt-and-roblox-top-bar-ui-during-play-mode/4736693)). Look at the real screen before chasing a missing element.
+- **Seeing helps, but not enough.** On GameDevBench (Godot), Claude Sonnet 4.5 went from about 34% to 45% with video feedback. Average success was 56% on gameplay tasks and 37% on 2D graphics ([ICML version](https://icml.cc/virtual/2026/67937)).
+- **Checks by code beat checks by eye.** In SWE-Game, executable checks matched human labels with 92.6% balanced accuracy, against 78.4% for a model judging video ([paper](https://arxiv.org/abs/2609.33678)). Prefer reading server state to judging a screenshot.
 
 ### Better automated checks
 Studio has scripted services for [multi-client tests with up to 8 clients, device simulation and virtual input](https://create.roblox.com/docs/studio/testing-modes). Put stable checks in scripts using these, and let the playtester explore what scripts do not cover. The [Luau execution API](https://create.roblox.com/docs/projects/file-based-workflows) can run tests from CI.

@@ -41,7 +41,7 @@ Goal, audience and budget type are fixed after publishing. The Recent and Lapsed
 | $0.02 | 5.3 | 7.5 |
 | $0.05 | 13.2 | 18.8 |
 
-Own arithmetic. $0.0073 was Roblox's published benchmark for the old "Plays" goal on 11 November 2025 ([DevForum](https://devforum.roblox.com/t/ads-manager-updates-home-search-combined-new-benchmarks-and-sunsetting-the-classic-flow/4084863), search snippet only). It is over a year old, so use your own cost. A new player's plays and earnings are credited to the ad for 30 days, so do not judge revenue on day two.
+Own arithmetic. $0.0073 was Roblox's published benchmark for the old "Plays" goal on 11 November 2025 ([DevForum](https://devforum.roblox.com/t/ads-manager-updates-home-search-combined-new-benchmarks-and-sunsetting-the-classic-flow/4084863)). It is over a year old, so use your own cost. A new player's plays and earnings are credited to the ad for 30 days, so do not judge revenue on day two.
 
 Roblox claims games running ads see 150% more impressions, 24% more plays and 16% more playtime ([Advertise](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/promotion/advertise.md)). Read that as marketing: no method is given.
 
@@ -64,7 +64,7 @@ Share links also support Creator Rewards: 35% of a new or returning user's first
 ## Working with creators
 - Check fit first: audience age, usual genres, recent views, comment quality, and whether past sponsored games kept players.
 - Smaller creators who genuinely like the genre are a safer first test than one expensive video (Community opinion).
-- Quoted prices vary widely. One vendor blog cites $100-$500 for micro creators and $500 to $8,000 for mid-tier videos, across inconsistent articles ([RoWatcher](https://rowatcher.com/news/what-roblox-influencer-deals-actually-cost-after-platform-fees), search snippet only). It sells an analytics tool; use the figures only as a sense of range.
+- Quoted prices vary widely. One vendor blog cites about $150-$600 for an integration with a creator of 50K-150K followers and $500-$2,500 for mid-tier (200K-500K) creators, taken from DevForum discussions ([RoWatcher](https://rowatcher.com/news/what-roblox-influencer-deals-actually-cost-after-platform-fees)). It sells an analytics tool; use the figures only as a sense of range.
 - Agree in writing: deliverables, date, usage rights, link, disclosure wording, payment terms and what happens if the update slips.
 - **Disclose paid promotion.** Rules vary by country and platform. If a creator is a minor, involve a parent or guardian.
 - Coordinate a creator code or spawn-in reward through share-link launch data.

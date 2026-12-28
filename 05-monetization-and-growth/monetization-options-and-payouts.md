@@ -55,7 +55,7 @@ A 500-Robux subscription pays 350 every month. Local currency wins on long-lived
 - Register, label and submit all brand content, including your own off-platform merch promotions. Submit at least 5 days ahead.
 - Only players 13+ may receive ad rewards.
 - From 2027 Roblox will bill you per 1,000 qualified visits: $1.50 US, $0.75 Tier 1, $0.20 Tier 2, $0.05 elsewhere for the first 28 days, then a flat $0.10. Campaigns cap at $400,000.
-- **The start date conflicts.** News reports say a 4 December 2026 DevForum update moved it from 1 January to **1 March 2027** ([GamesBeat](https://gamesbeat.com/roblox-delays-rollout-of-advertising-revenue-share-policy-to-march-2027/), search snippet only). Confirm before signing. Quote brands per visit, not a flat fee.
+- **The start date conflicts.** News reports say a 4 December 2026 DevForum update moved it from 1 January to **1 March 2027** ([Net Influencer](https://www.netinfluencer.com/roblox-delays-creator-brand-deal-fee-to-march-2027-mandates-viewability-tracking/)). Confirm before signing. Quote brands per visit, not a flat fee.
 
 ## Turning Robux into money
 

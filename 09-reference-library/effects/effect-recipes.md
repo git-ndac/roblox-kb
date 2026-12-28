@@ -44,7 +44,7 @@ If finding the storm is part of the game, do not send its exact future to client
 - **Phone budget:** 4 segments in a single layer, dust `Rate` 25, 8 debris parts, no light.
 - **Cheaper fallback:** one funnel mesh, spinning, no debris.
 - **High only:** a second, slower outer shell. Overlapping transparency is the main cost.
-- **Why mesh:** a DevForum poster reports particles are visible [only within about 1,000 studs](https://devforum.roblox.com/t/what-is-the-best-way-to-recreate-a-tornado/723959) (search snippet only). The stacked-mesh idea follows [Duvall Drive](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/the-mystery-of-duvall-drive/develop-a-moving-world.md) (**Official**).
+- **Why mesh:** a DevForum poster reports particles are visible [only within about 1,000 studs](https://devforum.roblox.com/t/what-is-the-best-way-to-recreate-a-tornado/723959). The stacked-mesh idea follows [Duvall Drive](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/the-mystery-of-duvall-drive/develop-a-moving-world.md) (**Official**).
 - **Check:** two test clients must see the funnel in the same place (stand a tagged marker under it). Look from 100, 500 and 1,500 studs at graphics level 1. **Not checked:** how far away a local mesh is still drawn on a weak phone. If it vanishes, use a camera-facing picture for distant storms.
 
 ## 2. Lightning strike with warning

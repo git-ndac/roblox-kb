@@ -31,7 +31,7 @@
 Evidence for several of these:
 - Out of the box, Anthropic's evaluator [found real problems and then talked itself into approving them](https://www.anthropic.com/engineering/harness-design-long-running-apps). It took several rounds of tuning and still missed bugs.
 - Verifiers may run a few tests and [declare victory early](https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them). Name the full set of checks.
-- In CooperBench, agents held wrong assumptions about a partner's work, duplicated effort and overwrote changes ([paper](https://arxiv.org/html/2601.13295), search snippet only).
+- In CooperBench, agents held wrong assumptions about a partner's work, duplicated effort and overwrote changes ([paper](https://arxiv.org/html/2601.13295)).
 - With a weak automatic check, an agent [solves the wrong problem](https://www.anthropic.com/engineering/building-c-compiler).
 
 When something fails twice, ask which is missing: a clear outcome, a fact, a permission limit or a check. Fix that first.
@@ -71,4 +71,3 @@ Track two numbers per accepted feature: your minutes and token use. If an added 
 ## Sources
 Opened: the four Anthropic posts linked above, [Claude Code costs](https://code.claude.com/docs/en/costs), [Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp) (via creator-docs), [roblox-brain](https://github.com/TabooHarmony/roblox-brain).
 
-Search snippet only: CooperBench paper.

@@ -37,18 +37,18 @@ What this suggests (our reading):
 
 Likely causes, each a normal storm feature:
 1. **Transparent layers.** Clouds, rain, dust and funnel overlap across the whole screen.
-2. **Loose physics.** One thread links [more unanchored parts to more server load](https://devforum.roblox.com/t/tornado-doing-minimal-damage/3745986) (search snippet only).
+2. **Loose physics.** One thread links [more unanchored parts to more server load](https://devforum.roblox.com/t/tornado-doing-minimal-damage/3745986).
 3. **Long views.** You must see the storm from far away, so more of the map is drawn.
 4. **Emitter counts.** Roblox's [weather sample](https://github.com/Roblox/resources/tree/main/experiences/weather-island) (MIT) covers its map with rain cells. At its default settings we calculate about 50,000 particles a second across all 625 cells. Treat it as a lesson in structure, not a phone preset.
 
-An [article](https://www.giantfreakinrobot.com/?p=544088) blames Twisted's demands on wind, damage and debris (search snippet only). The causes above are our analysis, not statements by the developers.
+The causes above are our analysis, not statements by the developers.
 
 ## How each effect is built
 
 ### Tornado
 - **Picture:** Roblox's Duvall Drive team [stacked semi-transparent cloud meshes](https://github.com/Roblox/creator-docs/blob/main/content/en-us/resources/the-mystery-of-duvall-drive/develop-a-moving-world.md), modelled a twist into them and spun them from one LocalScript (**Official**).
 - **Pull:** one open repository [checks every 0.2 s and caps orbiting parts at 50](https://github.com/xyxneweraxyx/tornado) (no licence: read, do not copy).
-- **Falloff:** Twisted's 1.16 notes describe wind [weakening with distance from the core](https://devforum.roblox.com/t/twisted-116-changelog/1316554) (search snippet only).
+- **Falloff:** Twisted's 1.16 notes describe wind [weakening with distance from the core](https://devforum.roblox.com/t/twisted-116-changelog/1316554).
 - **Old tutorials:** many use BodyPosition, BodyVelocity or BodyForce. All are deprecated. Use AlignPosition, LinearVelocity and VectorForce ([conversion table](https://github.com/Roblox/creator-docs/blob/main/content/en-us/physics/mover-constraints.md), **Official**).
 
 ### Lightning
@@ -62,7 +62,7 @@ An [article](https://www.giantfreakinrobot.com/?p=544088) blames Twisted's deman
 
 ### Dust storm and fog
 - One Atmosphere object thickens the whole view with no particles. This makes dust the cheapest big storm in this list.
-- A forum reply suggests [dust from an invisible part that follows the player](https://devforum.roblox.com/t/how-do-i-make-world-events-seem-more-threatening/2645710/19) and does not turn with them (search snippet only).
+- A forum reply suggests [dust from an invisible part that follows the player](https://devforum.roblox.com/t/how-do-i-make-world-events-seem-more-threatening/2645710/19) and does not turn with them.
 - [rbxts-weather](https://github.com/Shadercloud/rbxts-weather) (ISC, roblox-ts) attaches a weather zone to a moving part and blends at the edge. That is the right structure for "each storm has its own weather".
 
 ### Wind

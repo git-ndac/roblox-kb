@@ -19,7 +19,7 @@
 | Additive rebirth bonus | `1 + k * bonus` |
 | Multiplicative rebirth bonus | `q^k` |
 
-The price formula is the standard idle-game form in Pecorella's [Math of Idle Games](https://gamedeveloper.com/design/the-math-of-idle-games-part-i) (search snippet only), which cites growth of 1.07 for AdVenture Capitalist's first generator. A Community simulator guide suggests [1.07-1.15 for upgrades bought many times and 1.5-3 for rare large ones](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/other-engines/roblox-simulator-economy/SKILL.md) (Nov 2026). Another handbook found [no source for the common "1.07-1.15 is standard" claim](https://github.com/blushneybusiness-glitch/roblox-game-design/blob/main/foundations/06-progression-and-economy.md), so use it as a starting point only.
+The price formula is the standard idle-game form in Pecorella's [Math of Idle Games](https://gamedeveloper.com/design/the-math-of-idle-games-part-i), which cites growth of 1.07 for AdVenture Capitalist's first generator. A Community simulator guide suggests [1.07-1.15 for upgrades bought many times and 1.5-3 for rare large ones](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/other-engines/roblox-simulator-economy/SKILL.md) (Nov 2026). Another handbook found [no source for the common "1.07-1.15 is standard" claim](https://github.com/blushneybusiness-glitch/roblox-game-design/blob/main/foundations/06-progression-and-economy.md), so use it as a starting point only.
 
 ## Worked example 1: repeatable upgrades
 Base price 10; each copy earns 1 coin/s. "Milestones" doubles income at 10, 25, 50, 75 and 100 copies. Our calculation.

@@ -103,7 +103,7 @@ ProfileStore's docs have a [worked version](https://github.com/MadStudioRoblox/P
 
 `UpdateAsync` counts as a read and a write ([limits](https://github.com/Roblox/creator-docs/blob/main/content/en-us/cloud-services/data-stores/error-codes-and-limits.md)). **Conflict:** Roblox's [extended services page](https://github.com/Roblox/creator-docs/blob/main/content/en-us/cloud-services/extended-services.md) shows lower base numbers for some limits. Plan for the lower. One save every few minutes is nowhere near either.
 
-Reported enforcement dates in April 2026 come from DevForum titles and snippets (search snippet only).
+Roblox's DevForum recap says the new storage limits took effect on 9 April 2026 and access limits rolled out in stages through 23 April ([weekly recap](https://devforum.roblox.com/t/weekly-recap-april-6-10-2026/4568634)).
 
 ## If you must use DataStoreService directly
 Wrap calls in `pcall`; retry with growing, randomised delays and a cap; keep requests for one key in order; prefer `UpdateAsync` to `SetAsync`; remember a call that errored [may still have written](https://github.com/Roblox/creator-docs/blob/main/content/en-us/cloud-services/data-stores/best-practices.md); save players in parallel on shutdown.

@@ -1,7 +1,7 @@
 # Art style catalogue
 
 ## Key takeaways
-- Roblox has no user-written shaders (search snippet only, see Anime). Style comes from shape language, colour, materials and lighting, so pick one that needs little else.
+- Roblox has no user-written shaders ([DevForum feature request](https://devforum.roblox.com/t/236718), see Anime). Style comes from shape language, colour, materials and lighting, so pick one that needs little else.
 - **Lowest-risk default for a small team:** studs/brick or flat-colour low-poly. Both lean on built-in parts, flat colour and few textures.
 - **Realistic and horror** cost most: PBR maps, dynamic shadows and small light sources all hit the low-RAM phones many players use.
 - "Low-poly" is a triangle count, not a style. A clear palette and silhouette do the work.
@@ -47,7 +47,6 @@ Before building, open Roblox's free [templates](https://github.com/Roblox/creato
 
 **Mistakes:** bevelling everything (the same guide shows a box going from 12 to 44 triangles); mixing smooth-shaded and faceted assets; random kits with different palettes.
 
-DevForum builders note that [low-poly is technically a polygon count, not a style](https://devforum.roblox.com/t/3143597) (search snippet only).
 
 ## 3. Cartoony simulator
 **Traits:** saturated colour, oversized props, rounded forms, thick outlines on UI, constant small rewards.
@@ -60,7 +59,7 @@ DevForum builders note that [low-poly is technically a polygon count, not a styl
 
 **Mistakes:** everything glowing at once. Roblox's map-polish video advises [reducing visual noise, especially for younger audiences](https://github.com/Roblox/creator-docs/blob/main/content/en-us/videos/how-to-polish-a-3-lane-fps-map-on-roblox.md) (Feb 2026).
 
-A Roblox newsroom interview calls the blocky, saturated look [relatively approachable to produce](https://about.roblox.com/newsroom/2026/07/roblox-studio-fidelity-creator-interviews-twin-atlas-fluorlite-maximillian-ecos) (Jul 2026, search snippet only).
+A Roblox newsroom article says some creators choose a blocky style with saturated colours [in part because it is relatively easy and approachable](https://about.roblox.com/newsroom/2026/07/roblox-studio-fidelity-creator-interviews-twin-atlas-fluorlite-maximillian-ecos) (1 Jul 2026).
 
 ## 4. Stylized / hand-painted
 **Traits:** painted light and wear in the colour map, chunky silhouettes, little specular shine.

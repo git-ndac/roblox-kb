@@ -35,9 +35,9 @@ Definitions: [Retention](https://github.com/Roblox/creator-docs/blob/main/conten
 |---|---|---|---|
 | Your Creator Dashboard | Games with similar players, 100+ DAU, updated daily | 50th-90th percentile for retention, session time, conversion, ARPPU, ARPDAU, play-through rate | **Best** |
 | [Roblox docs example](https://github.com/Roblox/creator-docs/blob/main/content/en-us/production/analytics/analytics-dashboard.md) | One illustration, not a platform figure | D1 of 12.11% (50th) to 18.73% (90th) | Sense of scale only |
-| [GameAnalytics 2026 report](https://www.gameanalytics.com/reports/2026-roblox-report) | 500+ games on its SDK, Aug 2025 to Jul 2026 | Median D1 10.3%, D7 1.6%, D30 0.5%. Top 1%: 22.2%, 9.1%, 4.7% | Measured, **search snippet only** |
-| Same, [benchmarks hub](https://www.gameanalytics.com/benchmarks-hub) | 538 games, 4.76bn sessions | Median session 7.28 min; 75th percentile 14.85; 95th 37.18 | Measured, **search snippet only** |
-| Same, [via RRQ blog](https://blog.rrqworld.com/roblox-game-retention/) | As above | Median game averages 9.8 min per session; 3.8% of players paid; about $0.70 per paying user | Secondary, **search snippet only** |
+| [GameAnalytics 2026 report](https://www.gameanalytics.com/reports/2026-roblox-report) | 500+ games on its SDK, Aug 2025 to Jul 2026 | Median D1 10.3%, D7 1.6%, D30 0.5%. Top 1%: 22.2%, 9.1%, 4.7% | Measured |
+| Same, [benchmarks hub](https://www.gameanalytics.com/benchmarks-hub) | 538 games with 1M+ MAU, 4.76bn sessions, Aug 2025 to Jul 2026 | Per game: median session 9.8 min; 75th percentile 12.0; 95th 16.6. Per player across all tracked games: median 7.28, 75th 14.85, 95th 37.18 | Measured |
+| Same, [via RRQ blog](https://blog.rrqworld.com/roblox-game-retention/) | As above | Median game averages 9.8 min per session; 3.8% of players paid; about $0.70 per paying user | Secondary |
 
 **Read these carefully:**
 - 7.28 and 9.8 minutes probably differ because one is across sessions and the other across games. That is an inference, but a [third-party research note](https://github.com/VentuZAB1/shall-i-/blob/main/PetsV3/research_notes/Roblox%20simulator%20economy%20progression/roblox_dev_retention_guidance.md) (opened) also labels 9.8 as a per-game median, with 7.3 as its lower quartile.

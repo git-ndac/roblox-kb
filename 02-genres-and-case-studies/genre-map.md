@@ -53,7 +53,7 @@ Unlinked loop, session and difficulty notes are the author's judgement. "Difficu
 - **Session:** 5-20 minutes. Tower obbies without checkpoints create "one more try".
 - **Hooks:** near misses, visible progress, racing friends. Teamwork obbies force players to invite someone.
 - **Examples:** Tower of Hell, Barry's Prison Run. New in late 2026: Dont Splash, with about 29,700 players on 18 Nov at 32 days old ([dataset C](https://github.com/tadjim339-links/roblox-new-games-snapshot)).
-- **Fails when:** difficulty jumps early. One developer reported about 5% day-1 retention after players quit at level 3, and had not playtested before buying ads ([Mandeep Bhutani](https://mandeepbhutani.com/blog/roblox_lessons)†).
+- **Fails when:** difficulty jumps early. One developer reported about 5% day-1 retention after players quit at level 3, and had not playtested before buying ads ([Mandeep Bhutani](https://mandeepbhutani.com/blog/roblox_lessons)).
 - **Solo note:** the best learning project. A twist in movement matters more than stage count.
 
 ## Survival and co-op runs
@@ -94,7 +94,7 @@ Unlinked loop, session and difficulty notes are the author's judgement. "Difficu
 - **Hooks:** identity, friends, showing off.
 - **Examples:** Brookhaven, Berry Avenue, Adopt Me!
 - **Fails when:** the server is empty or the props are bland.
-- **Solo note:** needs many assets and a crowd, and incumbents are entrenched. Since January 2026, players must pass an age check to chat, and can chat only with nearby age groups ([Roblox](https://ir.roblox.com/news/news-details/2026/Roblox-Requires-Users-Worldwide-to-Age-Check-to-Access-Chat/default.aspx)†). Use emotes, props and preset phrases rather than relying on text.
+- **Solo note:** needs many assets and a crowd, and incumbents are entrenched. Since 7 January 2026, players must pass an age check to chat, and can chat only with their own and adjacent age groups ([Roblox](https://about.roblox.com/newsroom/2026/01/roblox-age-checks-required-to-chat)). Use emotes, props and preset phrases rather than relying on text.
 
 ## PvP, fighting and shooters
 - **Loop:** match, fight, learn, unlock, rematch.
@@ -117,7 +117,7 @@ Unlinked loop, session and difficulty notes are the author's judgement. "Difficu
 - **Session:** 30-90 minutes over months.
 - **Hooks:** power fantasy, rare abilities, PvP, big updates.
 - **Examples:** Blox Fruits, King Legacy.
-- **Fails when:** players finish content faster than the team makes it, or a rights holder objects. Blox Fruits itself dropped the name "Blox Piece" ([wiki summary](https://roblox.fandom.com/wiki/Gamer_Robot_Inc/Blox_Fruits)†).
+- **Fails when:** players finish content faster than the team makes it, or a rights holder objects. Blox Fruits itself dropped the name "Blox Piece" ([RoWatcher](https://rowatcher.com/news/the-blox-fruits-timeline-from-2019-launch-to-60-billion-visits-in-2026)).
 - **Solo note:** not a first project.
 
 ## Rules that hold across genres
@@ -129,4 +129,4 @@ From Roblox's [design guidance](https://github.com/Roblox/creator-docs/blob/main
 - Players hop between games ("tourists"). Some convert to regulars ("locals").
 
 ## Sources
-Opened: the Roblox creator-docs pages linked above, and datasets described in [genre-data-2026.md](genre-data-2026.md). † = search snippet only.
+Opened: the Roblox creator-docs pages linked above, and datasets described in [genre-data-2026.md](genre-data-2026.md). Every linked source was rechecked on 27 Dec 2026; outcomes are in `scripts/claim-audit-2026-12.csv`.
