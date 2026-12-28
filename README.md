@@ -2,7 +2,7 @@
 
 Research notes on designing, building, and growing Roblox games, aimed at a solo developer working with Claude Code.
 
-**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December.
+**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps and colour guidance added 28 December.
 
 ## Start here
 1. **[Game concepts](game-concepts.md):** 24 ideas, ranked and checked against existing games.

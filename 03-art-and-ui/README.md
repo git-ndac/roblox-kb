@@ -11,8 +11,11 @@ How Roblox games look, feel and sound. Researched December 2026.
 | [ui-ux.md](ui-ux.md) | Lay out phone-first UI: safe areas, scaling, touch sizes, accessibility |
 | [game-feel-and-vfx.md](game-feel-and-vfx.md) | Add feedback, camera effects, animation and particles |
 | [audio-and-licensing.md](audio-and-licensing.md) | Plan, build and mix sound; source music legally |
+| [living-maps.md](living-maps.md) | Make a map feel alive with motion, sound and reactions, within a phone budget |
+| [color-and-attention.md](color-and-attention.md) | Guide players with colour, using Pixar's approach, across world, UI, effects and store page |
+| [code/](code/) | `AmbientMotion.client.luau` (sway and rustle) and `ColorRoles.luau` (shared colour meanings). Not yet run in Studio |
 
-**New project order:** catalogue → choosing → lighting → pipeline → UI → feel → audio.
+**New project order:** catalogue → choosing → colour → lighting → pipeline → UI → feel → audio → living maps.
 
 ## Evidence notes
 - **Official** facts come from the [Roblox creator-docs source](https://github.com/Roblox/creator-docs), updated 24 Dec 2026.
