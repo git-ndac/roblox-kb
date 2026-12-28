@@ -18,7 +18,7 @@ These files are examples and are deliberately not in a `.claude/` directory, so 
 ## Adapt them
 
 1. Start with `reviewer` only. Add `playtester` when Studio MCP works, `researcher` when searches clutter your main session, and `feature-builder` last, if at all.
-2. Copy the agents you want to `.claude/agents/` and the scripts to `.claude/hooks/` in your game repository. The hooks need `python3` on your PATH; on Windows you may need to change the command.
+2. Copy the agents you want to `.claude/agents/` and the scripts to `.claude/hooks/` in your game repository. The hooks need Python on your PATH. On Windows the command is usually `python`, not `python3`: change it in the hook settings.
 3. Match the playtester's tool names to your connection; check with `/mcp`. They are written for [Roblox's official Claude plugin](https://github.com/Roblox/roblox-studio-agent-plugin) on macOS. On Windows, replace `macos` with `windows`. For a manual entry named `Roblox_Studio`, use `mcp__Roblox_Studio__<tool>`. The names were built from the documented [plugin naming pattern](https://code.claude.com/docs/en/mcp), not seen in a live connection.
 4. Edit `PROTECTED` in the first script to match your folders.
 5. Accept the workspace trust dialog, otherwise [hooks in agent files are skipped](https://code.claude.com/docs/en/sub-agents).

@@ -44,6 +44,7 @@ The knowledge base root is `${CLAUDE_SKILL_DIR}/../../..`. Paths below start fro
 ### Building it
 | Task | Page |
 |---|---|
+| Build a whole game, phase by phase | `BUILD-A-GAME.md` (or the `make-roblox-game` skill) |
 | Start a new game's code: saving, remotes, purchases, settings, HUD, checks | `starter/README.md` |
 | Set up Studio, Rojo and MCP; the game's own CLAUDE.md | `04-engineering-and-tools/claude-code-workflow.md` |
 | Which tools to start with; questions for every AI diff | `04-engineering-and-tools/starter-stacks-and-learning-path.md` |

@@ -2,9 +2,10 @@
 
 Research notes on designing, building, and growing Roblox games, aimed at a solo developer working with Claude Code.
 
-**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps, colour guidance, reference library, worked brief and lookup skill added 28 December.
+**Status:** first full version, researched 25 December 2026. Game concepts and release strategy added 27 December; living maps, colour guidance, reference library, worked brief and lookup skill added 28 December. Build runbook, starter project, game systems, and testing and polish added 27 December 2026.
 
 ## Start here
+0. **[Build a game](BUILD-A-GAME.md):** the route from an empty folder to a live game, phase by phase, with the [starter project](starter/README.md) for the code. The `make-roblox-game` skill runs it.
 1. **[Game concepts](game-concepts.md):** 24 ideas, ranked and checked against existing games.
 2. **[Release strategy](08-release-strategy/README.md):** how many to build, and when to commit to one.
 3. **[Genre selection guide](02-genres-and-case-studies/genre-selection-guide.md):** how to choose, and when to stop.
@@ -42,7 +43,7 @@ Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](
 
 ## How far to trust it
 - Many non-GitHub pages couldn't be opened during research. Claims read only in search results are marked "search snippet only" or †. Open the source before relying on one.
-- Nothing was run in Roblox Studio. Code samples, setup steps and agent templates are untested there.
+- Nothing was run in Roblox Studio unless a page says so. The starter project's automatic checks (format, lint, types, 40 unit tests, build) pass; its Studio results are in [starter/TESTED.md](starter/TESTED.md). Other code samples, setup steps and agent templates are untested in Studio.
 - Fees, policies and tools change often. Check the date on a page, then the live Roblox docs.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for sourcing and format rules.

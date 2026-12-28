@@ -8,3 +8,4 @@ How to check a game works, and when it's polished enough to release. Written 27 
 | [polish-checklist.md](polish-checklist.md) | Must and Should items in 10 areas, each with who checks it and the page that owns it |
 | [live-errors-and-monitoring.md](live-errors-and-monitoring.md) | Error Report, custom rules, `ScriptContext.Error`, what to watch after each update, rolling back |
 
+The route from idea to release, which uses all three, is [BUILD-A-GAME.md](../BUILD-A-GAME.md).

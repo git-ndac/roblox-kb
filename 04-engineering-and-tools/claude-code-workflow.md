@@ -34,10 +34,18 @@ On the computer running Studio, from [Roblox's plugin][plugin] (MIT):
 
 Use the plugin **or** Studio's Quick Connect / a manual entry, not both. Two registrations give duplicate tools ([connect notes][plugin]). If Studio was installed mid-session, reconnect through `/mcp` or start a new session. The connection uses port 13469, so another app on that port breaks it ([troubleshooting][plugintrouble]).
 
+**If `/plugin` doesn't list Roblox Studio** (our experience on Windows, 27 Dec 2026): Studio installs its own MCP launcher, and you can register it by hand. Turn on **Enable Studio as MCP server** in Studio first, then run:
+
+```bash
+claude mcp add --scope user Roblox_Studio -- "%LOCALAPPDATA%\Roblox\mcp.bat"
+```
+
+Expand `%LOCALAPPDATA%` to the full path if your shell doesn't. Then reconnect with `/mcp` or start a new session; the tools appear as `mcp__Roblox_Studio__*`. This is the "manual entry" route, so don't also install the plugin.
+
 Ignore older tutorials using `Roblox/studio-rust-mcp-server`. It is [archived and no longer developed][rustmcp].
 
 ### 2. Create the project
-Install [Rokit][rokit], then per Roblox's [Rojo page][rojo]:
+**Quickest:** copy the [starter project](../starter/README.md). It already has the files below, plus saving, remotes and one command for every check. Otherwise install [Rokit][rokit], then per Roblox's [Rojo page][rojo]:
 
 ```bash
 rojo init my-game && cd my-game
@@ -46,7 +54,7 @@ rojo build -o my-game.rbxl
 rojo serve               # then open the .rbxl and click Connect in the plugin
 ```
 
-Pin tools in `rokit.toml` and run `rokit install`. These were the highest tags seen on 25 Dec 2026:
+Pin tools in `rokit.toml` and run `rokit install`. These were the highest tags seen on 25 Dec 2026 and were rechecked on 27 Dec 2026, when the starter's checks ran with them on Windows:
 
 ```toml
 [tools]
@@ -54,10 +62,11 @@ rojo = "rojo-rbx/rojo@7.8.1"
 StyLua = "JohnnyMorganz/StyLua@2.7.0"
 selene = "Kampfkarren/selene@0.33.0"
 luau-lsp = "JohnnyMorganz/luau-lsp@1.71.0"
+lune = "lune-org/lune@0.11.2"          # runs unit tests and the check script
 wally = "UpliftGames/wally@0.3.2"     # only once you need packages
 ```
 
-Roblox's own docs currently pin Rojo 7.7.1; use that if 7.8.1 misbehaves.
+Roblox's own docs currently pin Rojo 7.7.1; use that if 7.8.1 misbehaves. Rokit only finds these tools when you run them from a folder containing `rokit.toml`, or below one. luau-lsp 1.71 uses Luau's new type solver by default, so its errors can differ from older tutorials.
 
 `default.project.json`, following the *partially managed* pattern ([docs][partial]) and Roblox's [Boneheads][boneheads] project:
 

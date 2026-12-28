@@ -17,7 +17,8 @@
 
 ```markdown
 # DESIGN: <working title>
-Version: __  Date: __  Stage: toy / loop / slice / small release
+Version: __  Date: __  Stage: idea
+<!-- Stage is one of: idea, toy, prototype, slice, production, polish, launch, live. See BUILD-A-GAME.md in the knowledge base. -->
 Mark every claim: DECIDED, GUESS (needs a test) or UNKNOWN.
 
 ## PART A: DESIGN (about one page)

@@ -6,7 +6,7 @@
 - Set the stop condition before starting, so a weak idea does not get endless polish.
 - Pass work through files: a one-page design, task handoffs and commits.
 
-This workflow is our recommendation, built from the evidence in [how-many-agents.md](how-many-agents.md). The time and attempt limits are suggested starting points, not measured values.
+This page owns how many agents and which roles to use in each phase. What to build and read in each phase, and the gate questions, are in [BUILD-A-GAME.md](../BUILD-A-GAME.md). This workflow is our recommendation, built from the evidence in [how-many-agents.md](how-many-agents.md). The time and attempt limits are suggested starting points, not measured values.
 
 | Phase | Writers | Helpers | You decide |
 |---|---|---|---|

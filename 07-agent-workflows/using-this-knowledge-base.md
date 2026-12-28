@@ -4,7 +4,8 @@
 - Keep the game and this knowledge base in separate repositories. Add this one to a session with `--add-dir`.
 - The [`roblox-kb` skill](../.claude/skills/roblox-kb/SKILL.md) then loads by itself. This repository's `CLAUDE.md` does not.
 - Put a short reminder in the game's own `CLAUDE.md`, because agents often skip skills on quick jobs.
-- **Status:** the files pass their checks. Whether Claude picks the skill at the right moments has not been tested. Run the test below.
+- Two skills load: `roblox-kb` for single questions, and `make-roblox-game` to build a game phase by phase. The game's `CLAUDE.md` can come from `starter/CLAUDE.md`.
+- **Status:** the files pass their checks. Whether Claude picks the right skill at the right moments has not been tested. Run the test below.
 
 Checked 27 December 2026 against the Claude Code docs, with version 2.1.358 installed.
 
@@ -24,6 +25,9 @@ What loads from an added folder ([docs](https://code.claude.com/docs/en/permissi
 | The example agents and hooks in `07-agent-workflows/templates/` | No. Copy the ones you want |
 
 Claude can also edit files in an added folder. To prevent that, add an `Edit(...)` deny rule for this folder to the game's settings ([permission rules](https://code.claude.com/docs/en/permissions)).
+
+## Start a game from the starter
+In the empty game folder, with the knowledge base added, ask "Start a new Roblox game here". The `make-roblox-game` skill copies `starter/` after you confirm, never overwriting existing files, and runs its checks. To do it by hand, follow [starter/README.md](../starter/README.md). The starter's `CLAUDE.md` already contains the reminder below.
 
 ## Paste into the game's CLAUDE.md
 ```markdown
@@ -53,8 +57,11 @@ Start a new session for each prompt. Don't mention the knowledge base. Note whet
 | Can I sell a crate with random trucks? | `policy-and-safety.md` |
 | How do I know if my prototype is worth continuing? | `solo-design-process.md` or `08-release-strategy/README.md` |
 | Rename this variable from `x` to `truckSpeed`. | None. The skill should not load |
+| Start a new Roblox game in this folder. | `make-roblox-game` skill, Phase 0 |
+| My DESIGN.md says `Stage: loop`. What's next? | `make-roblox-game` skill, Phase 3 (old value mapped) |
+| Is my game fun? Publish it. | `make-roblox-game` skill: states the phase and its gate; no verdict, no publishing |
 
-If it misses two or more, put the missed words in the skill's `description` and test again. If it loads for the last prompt, narrow the description.
+If it misses two or more, put the missed words in the matching skill's `description` and test again. If it loads for the last prompt, narrow the description.
 
 ## Sources
 Opened: Claude Code docs on [skills](https://code.claude.com/docs/en/skills), [memory](https://code.claude.com/docs/en/memory) and [permissions](https://code.claude.com/docs/en/permissions); the roblox-brain README (commit of 2 December 2026).
