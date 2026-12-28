@@ -11,6 +11,11 @@ What 25 of Roblox's most-played games look like in play: HUDs, menus, rewards, e
 ## Games
 | # | Game | Genre | Players (27 Dec 2026) | Page |
 |---|---|---|---|---|
+| 1 | Blox Fruits | Action RPG | 722.7K | [blox-fruits.md](blox-fruits.md) |
+| 2 | Murder Mystery 2 | Social deduction | 563.8K | [murder-mystery-2.md](murder-mystery-2.md) |
+| 3 | Brookhaven RP | Town roleplay | 441.2K | [brookhaven.md](brookhaven.md) |
+| 4 | Adopt Me! | Pet care roleplay | 413.9K | [adopt-me.md](adopt-me.md) |
+| 5 | Fisch | Fishing simulation | 227.4K | [fisch.md](fisch.md) |
 
 ## How these were captured
 1. Claude, driving the owner's Chrome while they watched, opened each game's store page once and one or two 2026 gameplay videos on YouTube.

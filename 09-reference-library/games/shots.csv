@@ -1,1 +1,30 @@
 file,game,shot,area,source_url,timestamp,video_date,captured,caption
+img/blox-fruits/01-hud.jpg,Blox Fruits,hud,ui,https://www.youtube.com/watch?v=dlAb6YwM18w,35:00,2026-11-18,2026-12-27,"Quest card with progress and rewards stacked above menu buttons, money, level and vitals; moves panel with keys bottom right"
+img/blox-fruits/03-reward.jpg,Blox Fruits,reward,ui,https://www.youtube.com/watch?v=g0nDgFa0ato,3:20,2026-06-21,2026-12-27,Top-centre bounty earned line and score; red 'bounty at risk' warning near the hotbar; names blurred
+img/blox-fruits/04-effect.jpg,Blox Fruits,effect,fx,https://www.youtube.com/watch?v=g0nDgFa0ato,7:00,2026-06-21,2026-12-27,"One-hue green ability: solid sphere, swirl rings, ground blades; big white damage number; leaderboard blurred"
+img/blox-fruits/05-world.jpg,Blox Fruits,world,art,https://www.youtube.com/watch?v=dlAb6YwM18w,26:00,2026-11-18,2026-12-27,Bright low-poly town against open sea; quest NPC with green ground ring and floating $
+img/blox-fruits/06-first-minute.jpg,Blox Fruits,first-minute,ui,https://www.youtube.com/watch?v=dlAb6YwM18w,0:30,2026-11-18,2026-12-27,"Level 1 spawn: one quest marker with distance, safe-zone label; leaderboard blurred"
+img/blox-fruits/07-store.jpg,Blox Fruits,store,art,https://www.roblox.com/games/2753915549,,,2026-12-27,"Store image: two-character face-off, red on night blue, logo bottom-left"
+img/murder-mystery-2/01-hud.jpg,Murder Mystery 2,hud,ui,https://www.youtube.com/watch?v=q01g5GSi67k,11:40,2026-05-21,2026-12-27,"Minimal round HUD: three labelled icon buttons left, Survival XP top, coin counter bottom right; player list blurred"
+img/murder-mystery-2/02-menu.jpg,Murder Mystery 2,menu,ui,https://www.youtube.com/watch?v=q01g5GSi67k,1:58,2026-05-21,2026-12-27,Lobby map vote: framed map posters with vote pads; names and chat blurred
+img/murder-mystery-2/03-reward.jpg,Murder Mystery 2,reward,ui,https://www.youtube.com/watch?v=q01g5GSi67k,21:10,2026-05-21,2026-12-27,"Single green VICTORY! banner, upper middle"
+img/murder-mystery-2/04-effect.jpg,Murder Mystery 2,effect,fx,https://www.youtube.com/watch?v=q01g5GSi67k,1:25,2026-05-21,2026-12-27,Cosmetic flame trails on knife and gun seen while spectating; Q/E to switch player
+img/murder-mystery-2/05-world.jpg,Murder Mystery 2,world,art,https://www.youtube.com/watch?v=q01g5GSi67k,2:30,2026-05-21,2026-12-27,House map hallway with many doors and a Game starts in countdown
+img/murder-mystery-2/06-first-minute.jpg,Murder Mystery 2,first-minute,ui,https://www.youtube.com/watch?v=q01g5GSi67k,2:16,2026-05-21,2026-12-27,Hand-lettered LOADING MAP... phase text over the lobby
+img/murder-mystery-2/07-store.jpg,Murder Mystery 2,store,art,https://www.roblox.com/games/142823291,,,2026-12-27,"Store image: the three roles side by side, one prop each, logo below"
+img/brookhaven/01-hud.jpg,Brookhaven RP,hud,ui,https://www.youtube.com/watch?v=MKDPMqqNsdU,12:40,2026-05-22,2026-12-27,"Sandbox HUD: top grid of round tool icons, clock, shop cart, four-slot hotbar"
+img/brookhaven/02-menu.jpg,Brookhaven RP,menu,ui,https://www.youtube.com/watch?v=MKDPMqqNsdU,6:40,2026-05-22,2026-12-27,Need Help? job grid with round icons and live Workers counts
+img/brookhaven/03-social.jpg,Brookhaven RP,social,ui,https://www.youtube.com/watch?v=MKDPMqqNsdU,1:30,2026-05-22,2026-12-27,Postcard invite with Decline/Teleport and Hide Invites; inviter name blurred
+img/brookhaven/05-world.jpg,Brookhaven RP,world,art,https://www.youtube.com/watch?v=MKDPMqqNsdU,10:00,2026-05-22,2026-12-27,Modern house interior with warm lamps; right column of picture buttons
+img/brookhaven/07-store.jpg,Brookhaven RP,store,art,https://www.roblox.com/games/4924922222,,,2026-12-27,Store video frame: top-down street and shop; player controls cropped off
+img/adopt-me/01-hud.jpg,Adopt Me!,hud,ui,https://www.youtube.com/watch?v=-tF65FBhMJk,0:30,2026-10-30,2026-12-27,"Event town HUD: currency banners top right, picture buttons right, pet hotbar bottom, event countdowns left; names blurred"
+img/adopt-me/02-menu.jpg,Adopt Me!,menu,ui,https://www.youtube.com/watch?v=-tF65FBhMJk,24:10,2026-10-30,2026-12-27,"Pet action wheel: need bubbles with +200 reward tags, numbered action cards"
+img/adopt-me/03-inventory.jpg,Adopt Me!,inventory,ui,https://www.youtube.com/watch?v=-tF65FBhMJk,14:10,2026-10-30,2026-12-27,"Backpack: category tabs, pet portraits coloured by rarity, x2 stack badges, search box; house signs blurred"
+img/adopt-me/04-effect.jpg,Adopt Me!,effect,fx,https://www.youtube.com/watch?v=-tF65FBhMJk,10:50,2026-10-30,2026-12-27,"Ghost Gallery minigame: green and red beams, one top banner with time, title and score; name blurred"
+img/adopt-me/07-store.jpg,Adopt Me!,store,art,https://www.roblox.com/games/920587237,,,2026-12-27,Event card art: big-eyed pets in front of the logo
+img/fisch/01-hud.jpg,Fisch,hud,ui,https://www.youtube.com/watch?v=6dVS9jkRPFA,6:55,2026-01-20,2026-12-27,"Night fishing HUD: framed SHAKE button, compass with Shop/Menu, nine-slot hotbar, level and money; nametag blurred"
+img/fisch/02-menu.jpg,Fisch,menu,ui,https://www.youtube.com/watch?v=6dVS9jkRPFA,21:40,2026-01-20,2026-12-27,Merchant stall with speech line and reply option; $ markers over rods for sale
+img/fisch/03-reward.jpg,Fisch,reward,ui,https://www.youtube.com/watch?v=6dVS9jkRPFA,0:20,2026-01-20,2026-12-27,Cast rating word Amazing!! over the player; nametag blurred
+img/fisch/04-effect.jpg,Fisch,effect,ui,https://www.youtube.com/watch?v=6dVS9jkRPFA,7:10,2026-01-20,2026-12-27,"Reel minigame: white zone over the fish, progress bar below; nametag blurred"
+img/fisch/05-world.jpg,Fisch,world,art,https://www.youtube.com/watch?v=6dVS9jkRPFA,46:40,2026-01-20,2026-12-27,Rowboat on hazy open sea with island markers on the horizon
+img/fisch/07-store.jpg,Fisch,store,art,https://www.roblox.com/games/16732694052,,,2026-12-27,"Winter store image: rare ice-blue fish leaping, yellow logo"
