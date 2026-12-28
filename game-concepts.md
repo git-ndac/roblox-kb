@@ -1,5 +1,11 @@
 # Game concepts
 
+## Key takeaways
+- Prototype these first: **Last Ferry**, **You Are the Bait** and **Snowball**. Each has a one-line pitch, a small first version and a stop rule.
+- Six strong alternatives follow. Ten more ideas are lower priority or mostly taken by existing games.
+- The rankings are judgement scores on eight filters, not predictions. None of the ideas has been tested.
+- Next step: follow the [release strategy](08-release-strategy/README.md).
+
 24 ideas for a solo developer using Claude Code: 19 added 27 December 2026, plus the original five. **None has been tested.** They are prompts to react to, not predictions. For how to test them, see [release strategy](08-release-strategy/README.md).
 
 All aim to work with one player and be better with two to four, suit a 16+ first audience at a Moderate rating or milder, and need no typed chat. Names are placeholders and have not been checked for conflicts.

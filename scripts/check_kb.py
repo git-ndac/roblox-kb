@@ -4,9 +4,12 @@
     python3 scripts/check_kb.py [root]
 
 Reports broken relative links and anchors, topic pages missing from the lookup
-skill, paths in the skill that don't exist, uneven CSV rows, and instruction
-files that have grown too long. It doesn't open web links or judge content.
-Exit code 0 means clean, 1 means problems were printed. Python 3.9+, no packages.
+skill, paths in the skill that don't exist, topic pages without "Key takeaways",
+unverified claims (marked with a dagger or "search snippet only") that have no
+row in the claim audit, uneven CSV rows, instruction files that have grown too
+long, and skill descriptions over the length limit. It doesn't open web links or
+judge content. Exit code 0 means clean, 1 means problems were printed.
+Python 3.9+, no packages.
 """
 import csv
 import pathlib
@@ -14,11 +17,25 @@ import re
 import sys
 
 SKILL = ".claude/skills/roblox-kb/SKILL.md"
-SKIP_FOLDERS = {".git", "node_modules", "__pycache__", "_cache"}
+SKILLS_FOLDER = ".claude/skills/"
+SKIP_FOLDERS = {".git", "node_modules", "__pycache__", "_cache", "master-plans"}
 GENERATED_SOURCES = "scripts/templates/"  # links there only work after rendering
 NOT_ROUTED = ("README.md", "CLAUDE.md", "CONTRIBUTING.md")
-NOT_ROUTED_FOLDERS = ("07-agent-workflows/templates/", "09-reference-library/", ".claude/")
-MAX_LINES = {"CLAUDE.md": 200, SKILL: 500}  # limits from the Claude Code docs
+NOT_ROUTED_FOLDERS = ("07-agent-workflows/templates/", "09-reference-library/", ".claude/", "starter/")
+NO_TAKEAWAYS_NEEDED = ("README.md", "CLAUDE.md", "CONTRIBUTING.md", "BUILD-A-GAME.md")
+NO_TAKEAWAYS_FOLDERS = ("07-agent-workflows/templates/", ".claude/", "starter/")
+MAX_LINES = {  # limits from the Claude Code docs, and this KB's own for the runbook skill
+    "CLAUDE.md": 200,
+    SKILL: 500,
+    ".claude/skills/make-roblox-game/SKILL.md": 150,
+}
+MAX_DESCRIPTION = 1024  # Agent Skills limit on a skill's description
+AUDIT = "scripts/claim-audit-2026-12.csv"
+UNVERIFIED_MARK = re.compile(r"†|search snippet only", re.I)
+# Pages that explain the marks rather than use them.
+AUDIT_EXEMPT_NAMES = ("README.md", "CLAUDE.md", "CONTRIBUTING.md", "BUILD-A-GAME.md")
+AUDIT_EXEMPT_PATHS = ("11-testing-and-polish/testing-and-qa.md",)
+AUDIT_EXEMPT_FOLDERS = ("starter/", ".claude/")
 
 
 def without_code(text):
@@ -78,6 +95,47 @@ def check(root):
                 problems.append(f"{SKILL}: {name[page]} is not listed, so Claude may never find it")
     else:
         problems.append(f"{SKILL}: missing")
+
+    for page in pages:
+        if page.name in NO_TAKEAWAYS_NEEDED or name[page].startswith(NO_TAKEAWAYS_FOLDERS):
+            continue
+        head = "\n".join(text[page].splitlines()[:12]).lower()
+        if "key takeaways" not in head:
+            problems.append(f"{name[page]}: no \"Key takeaways\" in the first 12 lines")
+
+    audit = root / AUDIT
+    if audit.exists():
+        kept = {}
+        with audit.open(encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                if (row.get("outcome") or "").strip() == "kept":
+                    kept.setdefault(row["file"].strip(), []).append(row)
+        for page in pages:
+            if (page.name in AUDIT_EXEMPT_NAMES or name[page] in AUDIT_EXEMPT_PATHS
+                    or name[page].startswith(AUDIT_EXEMPT_FOLDERS)):
+                continue
+            for number, line in enumerate(text[page].split("\n"), 1):
+                if not UNVERIFIED_MARK.search(line):
+                    continue
+                rows = kept.get(name[page], [])
+                covered = any(
+                    (row["url"].strip() and row["url"].strip() in line)
+                    or (not row["url"].strip() and row["excerpt"].strip() and row["excerpt"].strip() in line)
+                    for row in rows
+                )
+                if not covered:
+                    problems.append(f"{name[page]}:{number}: unverified claim with no 'kept' row in {AUDIT}")
+
+    for skill_file in sorted((root / SKILLS_FOLDER).glob("*/SKILL.md")):
+        match = re.match(r"---\n(.*?)\n---", skill_file.read_text(encoding="utf-8").replace("\r\n", "\n"), re.S)
+        description = ""
+        if match:
+            found = re.search(r"^description:\s*(.+)$", match.group(1), re.M)
+            description = found.group(1).strip() if found else ""
+        if not description:
+            problems.append(f"{skill_file.relative_to(root).as_posix()}: no description in front matter")
+        elif len(description) > MAX_DESCRIPTION:
+            problems.append(f"{skill_file.relative_to(root).as_posix()}: description is {len(description)} characters, over {MAX_DESCRIPTION}")
 
     for path, limit in MAX_LINES.items():
         if (root / path).exists():

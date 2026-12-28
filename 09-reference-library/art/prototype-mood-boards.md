@@ -1,5 +1,11 @@
 # Prototype mood boards
 
+## Key takeaways
+- Four starting looks for the top concepts: storm chasing, ferry balancing, a player as bait, and snowball.
+- Each board has one main colour, one hero colour, a camera height and a feeling, so the four prototypes stay visibly different.
+- All use flat low-poly shapes, Soft lighting and small palettes, to suit a solo developer and weak phones.
+- They are untested suggestions. Check each in a small beauty corner on a cheap phone before committing.
+
 **These are suggestions, not findings.** Nothing here has been built or tested in Studio. Colours are starting points as RGB. Contrast figures use the web accessibility formula on the flat colours, before any lighting. Try each one in a small [beauty corner](../../03-art-and-ui/choosing-and-documenting-a-style.md) on a cheap phone.
 
 All four use flat low-poly shapes, Soft lighting and small palettes, because those suit a solo developer and weak phones. IDs refer to [index.csv](index.csv).
