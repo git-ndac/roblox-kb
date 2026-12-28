@@ -14,6 +14,14 @@ Audience: someone building Roblox games, and AI assistants helping them. Write t
 - Where sources disagree, say so. Where nothing good was found, say so under "Gaps". Never invent statistics, quotes or links.
 - Paraphrase; keep quotes short. Do not copy whole articles or code from repos without a permissive licence; link instead and note the licence.
 
+## Images and video evidence (`09-reference-library/`)
+- A screenshot from a video needs its video link, timestamp, upload date and capture date in `games/shots.csv`. Say "video" in the evidence column, not "played".
+- Blur or crop other players' names, chat, leaderboards, facecams and party codes before committing. Captions never name players.
+- Shrink every image with `games/shrink_shots.py` (at most 960 px wide, 200 KB). Keep `games/img/` under 30 MB.
+- Images belong to their creators: private study only, no reuse. Follow the [rights notice](09-reference-library/games/README.md#rights-notice).
+- Don't automate capture from Roblox, YouTube or Fandom; their terms restrict automated access.
+- Claude can't hear video audio. Sound rows say "not heard" and rest on a source or a visible cue.
+
 ## Access tips
 - Roblox's official docs are open source: https://github.com/Roblox/creator-docs (markdown under `content/en-us/`). Use raw.githubusercontent.com or a shallow clone in your own new scratch directory.
 - Shell network access is limited to an allowlist including GitHub. For other sites use WebSearch and WebFetch (load via ToolSearch), or the web-fetch agent if WebFetch is unavailable. If a site refuses, move on to another source.

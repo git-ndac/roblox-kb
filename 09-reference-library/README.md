@@ -3,22 +3,39 @@
 What real Roblox games and samples do, in a form Claude Code can search. Researched 27-28 December 2026.
 
 ## Key takeaways
-- **185 entries** in three areas, plus UI specs, effect recipes and mood boards made from them.
-- **Notes and links only.** Images, sounds and models belong to their creators, so none are stored here. A [download tool](art/README.md#get-the-images) saves store images to a private folder that git ignores.
-- **Nobody played these games.** Most evidence is store images, descriptions and documentation. Your own screenshots and notes are the most valuable thing you can add.
+- **335 entries** in four indexes, plus **25 top-game pages with 128 screenshots**, UI specs, effect recipes and mood boards.
+- **Start with the pictures:** [games/patterns.md](games/patterns.md) shows 12 patterns the top 25 games share, each with screenshots.
+- **Screenshots are private study copies.** They belong to their creators; see the [rights notice](games/README.md#rights-notice). Keep this repository private.
+- **Nobody played these games.** Evidence is gameplay videos, store pages, guides and documentation. Sound was never heard. Your own play notes are the most valuable thing you can add.
 - Specs, recipes and mood boards are untested suggestions.
 
 ## Areas
 | Folder | Entries | Start with |
 |---|---|---|
-| [ui](ui/README.md) | 51 | [Screen patterns](ui/screen-patterns.md), then the [build specs](ui/ui-specs.md) |
-| [art](art/README.md) | 70 | [Mood boards](art/prototype-mood-boards.md), then [icon patterns](art/icon-and-thumbnail-patterns.md) |
-| [effects](effects/README.md) | 64 | [Effect recipes](effects/effect-recipes.md), then [weather](effects/weather-and-disasters.md) |
+| [ui](ui/README.md) | 127 | [Screen patterns](ui/screen-patterns.md), then the [build specs](ui/ui-specs.md) |
+| [art](art/README.md) | 100 | [Mood boards](art/prototype-mood-boards.md), then [icon patterns](art/icon-and-thumbnail-patterns.md) |
+| [effects](effects/README.md) | 83 | [Effect recipes](effects/effect-recipes.md), then [weather](effects/weather-and-disasters.md) |
+| [games](games/README.md) | 25 pages, 128 screenshots | [Patterns](games/patterns.md), then one game's page |
+| [sound](sound/README.md) | 25 | [Soundscape patterns](sound/soundscape-patterns.md) |
 
 ## Search it
 Each area has an `index.csv` with the same columns:
 
-`id, area, game_or_source, place_id, category, pattern, what_to_borrow, what_to_avoid, evidence, link, checked`
+`id, area, game_or_source, place_id, category, pattern, what_to_borrow, what_to_avoid, evidence, link, checked, image`
+
+`image` points at a screenshot under `games/img/` (empty for older rows).
+
+### Evidence labels
+| Label | Meaning |
+|---|---|
+| `video` | Seen in a gameplay video we watched; the link has the timestamp |
+| `image` | Seen in a store image or screenshot |
+| `page` | Read on an opened page (docs, wiki, guide, developer post) |
+| `snippet` | Search snippet only; the page was not opened |
+| `description` | From the game's own store description |
+| `data` | From a store page's listed details or a stated data source |
+| `not-heard` | A sound fact from a source or the screen; nobody listened (said in the row's text) |
+| `played` | Someone played the game and checked it |
 
 > Search the `index.csv` files under `09-reference-library/` for `minimap` or `radar`. Show the three most useful entries, what to borrow, what to avoid and how strong the evidence is. Don't build anything yet.
 

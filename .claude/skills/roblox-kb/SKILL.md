@@ -80,7 +80,9 @@ The knowledge base root is `${CLAUDE_SKILL_DIR}/../../..`. Paths below start fro
 | Build a minimap, vehicle HUD, warning, seat picker, upgrade or results screen | `09-reference-library/ui/ui-specs.md` |
 | Build a tornado, lightning, dust, rain, reward, tilting deck, snowball or reeling effect | `09-reference-library/effects/effect-recipes.md` |
 | Choose a vehicle chassis; wind, crew seats | `09-reference-library/effects/vehicles-and-physics.md` |
-| Examples from real games | Grep the `index.csv` files under `09-reference-library/` for the genre or pattern |
+| What top games look like: HUDs, menus, rewards, effects, store images | `09-reference-library/games/patterns.md`, then `09-reference-library/games/<game>.md` |
+| How top games use music, warnings and voice | `09-reference-library/sound/soundscape-patterns.md` |
+| Examples from real games | Grep the `index.csv` files under `09-reference-library/` (ui, art, effects, sound) for the genre or pattern; the `image` column links a screenshot |
 
 ### Launching and running it
 | Task | Page |

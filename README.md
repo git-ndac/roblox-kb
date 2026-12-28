@@ -36,7 +36,7 @@ Read [data saving](04-engineering-and-tools/data-persistence.md) and [security](
 | [06-analytics-and-success-traits](06-analytics-and-success-traits/README.md) | Cross-game dataset and the map of success traits |
 | [07-agent-workflows](07-agent-workflows/README.md) | Agent roles, how many to run, workflow by phase, templates |
 | [08-release-strategy](08-release-strategy/README.md) | Many small games or one full game, with tracker data and a test funnel |
-| [09-reference-library](09-reference-library/README.md) | 185 references from real games and samples: UI, art and effects, with build specs |
+| [09-reference-library](09-reference-library/README.md) | 335 references from real games and samples (UI, art, effects, sound), 25 top-game pages with 128 screenshots, cross-game patterns and build specs |
 | [10-game-systems](10-game-systems/README.md) | Input, accessibility and translation, audio wiring, NPCs, teleports and cross-server services |
 | [11-testing-and-polish](11-testing-and-polish/README.md) | Test layers, the polish checklist, live errors |
 | [starter](starter/README.md) | A Luau project to copy into a new game: saving, checked remotes, purchases, settings, HUD, tests |
